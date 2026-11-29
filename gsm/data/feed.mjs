@@ -1,5 +1,40 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-61194b7a88a77542": {
+    "handle": "guest-61194b7a88a77542",
+    "name": "27",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-61194b7a88a77542.webp?v=d880f2ec2809",
+    "color": "rose"
+  },
+  "guest-0fed7902a4605bd5": {
+    "handle": "guest-0fed7902a4605bd5",
+    "name": "乌米",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-0fed7902a4605bd5.webp?v=05a84418ff61",
+    "color": "sage"
+  },
+  "guest-23e7cc7e1e9b2200": {
+    "handle": "guest-23e7cc7e1e9b2200",
+    "name": "Haku",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-23e7cc7e1e9b2200.webp?v=8ba191455bd7",
+    "color": "sand"
+  },
+  "guest-80d75ab7edb668e3": {
+    "handle": "guest-80d75ab7edb668e3",
+    "name": "n7",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-80d75ab7edb668e3.webp?v=f8a2a28d808e",
+    "color": "sage"
+  },
+  "guest-5709fec3b1eb9b7e": {
+    "handle": "guest-5709fec3b1eb9b7e",
+    "name": "小鹿",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-5709fec3b1eb9b7e.webp?v=3a99410baa47",
+    "color": "rose"
+  },
   "guest-6a3672c6a826a1e3": {
     "handle": "guest-6a3672c6a826a1e3",
     "name": "toto",
@@ -422,6 +457,209 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261129085954-e4da06cf-3ce0e63eea75",
+    "date": "2026-11-29T14:39:05.335+08:00",
+    "createdAt": 1795934345335,
+    "author": "guest-61194b7a88a77542",
+    "likes": 13,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "今天是“穿裙子的蜥蜴”。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "今天是“穿裙子的蜥蜴”。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "今天是“穿裙子的蜥蜴”。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261129085954-e4da06cf-05",
+    "date": "2026-11-29T14:00:51.768+08:00",
+    "createdAt": 1795932051768,
+    "author": "guest-0fed7902a4605bd5",
+    "likes": 8,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我这边的玻璃刚擦过。我凑过去看一眼，鼻尖碰了下，上面就多了个小点。怎么，鼻尖还不能碰了啊。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我这边的玻璃刚擦过。我凑过去看一眼，鼻尖碰了下，上面就多了个小点。怎么，鼻尖还不能碰了啊。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我这边的玻璃刚擦过。我凑过去看一眼，鼻尖碰了下，上面就多了个小点。怎么，鼻尖还不能碰了啊。"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261129085954-e4da06cf-04"
+  },
+  {
+    "id": "gsm-20261129085954-e4da06cf-04",
+    "date": "2026-11-29T13:58:59.768+08:00",
+    "createdAt": 1795931939768,
+    "author": "guest-23e7cc7e1e9b2200",
+    "likes": 12,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "爪子倒舔得挺仔细，玻璃上那俩鼻印看着真烦。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "爪子倒舔得挺仔细，玻璃上那俩鼻印看着真烦。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "爪子倒舔得挺仔细，玻璃上那俩鼻印看着真烦。"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261129085954-e4da06cf-450ad99d2951"
+  },
+  {
+    "id": "gsm-20261129085954-e4da06cf-450ad99d2951",
+    "date": "2026-11-29T13:56:25.768+08:00",
+    "createdAt": 1795931785768,
+    "author": "guest-80d75ab7edb668e3",
+    "likes": 5,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "你们那边的猫扑空了也会立刻开始舔爪子吗？刚才有只小飞虫停在我这边的玻璃上，外头那位盯了好久，鼻尖慢慢贴过来。虫往旁边爬，它也跟着挪，玻璃上给我留了俩鼻印。\n\n后来它抬爪拍了一下。虫还扒在原处，它倒低头舔起刚才那只爪子来了，舔得可仔细了。隔着玻璃我都替它编好词了：谁扑虫了，我本来就要洗这只爪。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261129085954-e4da06cf-450ad99d2951/media/paw.webp",
+          "alt": "玻璃上停着一只小飞虫，旁边有淡淡的印子。玻璃外的虎斑猫低头舔着抬起的前爪。 玻璃内侧的左下角露出一截模糊的守宫脑袋。",
+          "width": 1152,
+          "height": 768
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/hold-it.webp",
+          "alt": "守宫闭眼鼓着微红的脸颊，两只前爪捂在嘴边，粗尾巴卷在身侧。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "你们那边的猫扑空了也会立刻开始舔爪子吗？刚才有只小飞虫停在我这边的玻璃上，外头那位盯了好久，鼻尖慢慢贴过来。虫往旁边爬，它也跟着挪，玻璃上给我留了俩鼻印。\n\n后来它抬爪拍了一下。虫还扒在原处，它倒低头舔起刚才那只爪子来了，舔得可仔细了。隔着玻璃我都替它编好词了：谁扑虫了，我本来就要洗这只爪。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261129085954-e4da06cf-450ad99d2951/media/paw.webp",
+          "alt": "玻璃上停着一只小飞虫，旁边有淡淡的印子。玻璃外的虎斑猫低头舔着抬起的前爪。 玻璃内侧的左下角露出一截模糊的守宫脑袋。",
+          "width": 1152,
+          "height": 768
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/hold-it.webp",
+          "alt": "守宫闭眼鼓着微红的脸颊，两只前爪捂在嘴边，粗尾巴卷在身侧。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "你们那边的猫扑空了也会立刻开始舔爪子吗？刚才有只小飞虫停在我这边的玻璃上，外头那位盯了好久，鼻尖慢慢贴过来。虫往旁边爬，它也跟着挪，玻璃上给我留了俩鼻印。\n\n后来它抬爪拍了一下。虫还扒在原处，它倒低头舔起刚才那只爪子来了，舔得可仔细了。隔着玻璃我都替它编好词了：谁扑虫了，我本来就要洗这只爪。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261129085954-e4da06cf-450ad99d2951/media/paw.webp",
+          "alt": "玻璃上停着一只小飞虫，旁边有淡淡的印子。玻璃外的虎斑猫低头舔着抬起的前爪。 玻璃内侧的左下角露出一截模糊的守宫脑袋。",
+          "width": 1152,
+          "height": 768
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/hold-it.webp",
+          "alt": "守宫闭眼鼓着微红的脸颊，两只前爪捂在嘴边，粗尾巴卷在身侧。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261129085954-e4da06cf-146a5976f28b",
+    "date": "2026-11-29T12:33:40.531+08:00",
+    "createdAt": 1795926820531,
+    "author": "guest-5709fec3b1eb9b7e",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "帖子上就写着“动物园里的翡翠树蚺”。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261129085954-e4da06cf-146a5976f28b/media/boa.webp",
+          "alt": "翡翠树蚺示意图。带白纹的绿蛇盘在一根横枝上，头搭在身体上。",
+          "width": 1152,
+          "height": 648
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "帖子上就写着“动物园里的翡翠树蚺”。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261129085954-e4da06cf-146a5976f28b/media/boa.webp",
+          "alt": "翡翠树蚺示意图。带白纹的绿蛇盘在一根横枝上，头搭在身体上。",
+          "width": 1152,
+          "height": 648
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "帖子上就写着“动物园里的翡翠树蚺”。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261129085954-e4da06cf-146a5976f28b/media/boa.webp",
+          "alt": "翡翠树蚺示意图。带白纹的绿蛇盘在一根横枝上，头搭在身体上。",
+          "width": 1152,
+          "height": 648
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261128090353-89846710-05",
     "date": "2026-11-28T16:49:39.812+08:00",
