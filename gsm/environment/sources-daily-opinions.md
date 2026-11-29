@@ -57,25 +57,9 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-11-28 12:57:12（北京时间）
+采集时间：2026-11-29 11:56:19（北京时间）
 
 ### 讨论 1
-
-1. **发言者 1**：Location-Accurate Weather For Your Gecko  
-     
-   \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 2
-
-1. **发言者 1**：A colorful fellow.  
-     
-   Slender lizard \(\*Liolaemus tenuis\*\). Endemic to Chile; very common in Santiago and the Central Valley—especially in sclerophyllous forests, though also found in parks, on walls, and in urban gardens.  
-     
-   LiolaemusTenuis, slenderlizard, herpetology, SantiagoDeChile, sclerophyllousforest, NaturePhotography, Travel  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 3
 
 RSS 摘要。
 
@@ -83,32 +67,23 @@ RSS 摘要。
      
    From a pink iguana living on a single volcano to a lizard smaller than a coin, meet seven rare and unusual lizards and discover what makes each one truly special.
 
-### 讨论 4
+### 讨论 2
 
-父回复关系未提供。
+1. **发言者 1**：RE: \[链接隐去\]  
+   Today, it's "lizard in a dress"
 
-1. **发言者 1**：Non Lilly Solid Back  
-     
-   I have a gecko that is not Lilly white but she does have a solid white back. Looking at morphmedia, solid back appears to only include lillys and sables?  
-     
-   Edited to add pics of her, nvm, they won’t upload :'\)
+### 讨论 3
 
-2. **发言者 2**：Solid backs are not related to sables or lillies, plenty of lillies don’t have solid backs, and plenty of normals do. MM actually has solid back listed as a separate trait, although it’s a visual trait rather than a genetic trait.
-
-### 讨论 5
-
-1. **发言者 1**：A 100-year Scottish land restoration project is showing significant progress in only three years 🏴󠁧󠁢󠁳󠁣󠁴󠁿  
-   tiny electric cars are saving on fossil fuels in Europe 🚗  
-   New Zealand’s longest lizard returns to Aotea Great Barrier Island 🇳🇿  
-   and much more - in our new issue 👇  
-   \[链接隐去\]
-
-### 讨论 6
-
-1. **发言者 1**：Seen leaving our yard yesterday morning. Rather full stomach. Someone’s pussy cat perhaps ? goldcoast python reptiles  
+1. **发言者 1**：reptiles ,  animales . Cuidando mi ecosistema. Preciosa culebra de herradura, en Huelva, España.  
+   Esta tranquila bebé me permitió trasladarla para esconderla antes de que los gatos que viven en la misma parcela la atacaran.  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 7
+### 讨论 4
+
+1. **发言者 1**：Emerald tree boa at the zoo  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 5
 
 RSS 摘要。
 
@@ -116,48 +91,19 @@ RSS 摘要。
      
    2027 Reptiles Media Kit-reduced5
 
-### 讨论 8
+### 讨论 6
 
-父回复关系未提供。
-
-1. **发言者 1**：Is this scale rot or long shed cycle?  
-     
-   Hi there I’ve had my Hognose snake since mid August . He just turned a year old in September . When I first got him he was about 20ish grams and today 11/27 he is about 50ish grams no shed yet . I was handling him today cause I cleaned out his enclosure and couldn’t help but notice his tail being all flaky . I looked on the underside and noticed this \! It felt dry and I guess crusty . Compared to my other hognose this tail felt way more rough . Is he about to shed or is this early signs of scale rot ?  
-     
-   \[图片省略，未读取画面\]  
-     
-   \[图片省略，未读取画面\]  
-     
-   \[图片省略，未读取画面\]  
-     
-   \[图片省略，未读取画面\]
-
-2. **发言者 2**：I am tagging \[某参与者\] Erin.  This is definitely a question for you\!  
-     
-   In the meantime, are you keeping this hog the same as your other one?
-
-3. **发言者 1**：No I just got the other one so I have her in a quarantine tank with just paper towel and aspen she was shipped with
-
-### 讨论 9
-
-1. **发言者 1**：reptiles ,  animales . Cuidando mi ecosistema. Preciosa culebra de herradura, en Huelva, España.  
-   Esta tranquila bebé me permitió trasladarla para esconderla antes de que los gatos que viven en la misma parcela la atacaran.  
+1. **发言者 1**：It's Jerry's 6th birthday one week from now. What do you buy a lizard who has everything? He already has a hollow log, which is apparently all he needs most of the time.  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 10
+2. **发言者 1**（回复第 1 条）：Maybe I will make another effort to find a place that sells fresh quail eggs and get some for him.
 
-RSS 摘要。
+### 讨论 7
 
-1. **发言者 1**：New Species of Egg-Eating Snake Discovered In Ethiopia  
-     
-   The discovery occurred when a local field assistant brought a young female snake to the research team.
+1. **发言者 1**：Seen leaving our yard yesterday morning. Rather full stomach. Someone’s pussy cat perhaps ? goldcoast python reptiles  
+   \[图片或视频省略，未读取画面\]
 
-### 讨论 11
-
-1. **发言者 1**：My best friend as a child \+ teenie was a boy. We were very close \+ also had a fallout, bt nt over reptiles. Bt despite the fallout he was the only one lending me a shoulder to lean on when I needed it most; I\`ll be grateful to him for the rest of my life, when everyone else \(especially my own family\) had abandoned me. friendship   
-   New Christmas story in December:
-
-### 讨论 12
+### 讨论 8
 
 父回复关系未提供。
 
@@ -174,5 +120,33 @@ RSS 摘要。
 2. **发言者 2**：Get a Ceramic Heat Emitter, and a good UV light. As they need sunlight. Make sure the dragon can’t reach either.  
      
    \[链接隐去\]
+
+### 讨论 9
+
+1. **发言者 1**：The world’s largest skink 🌍🦎 is the Solomon Islands Skink, a lizard endemic to Melanesia 🇸🇧 They are ‘Near Threatened’ from palmoil and other threats, help them to survive 🌴☠️⛔️ Boycottpalmoil Boycott4Wildlife 发言者 1 \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 10
+
+父回复关系未提供。
+
+1. **发言者 1**：Non Lilly Solid Back  
+     
+   I have a gecko that is not Lilly white but she does have a solid white back. Looking at morphmedia, solid back appears to only include lillys and sables?  
+     
+   Edited to add pics of her, nvm, they won’t upload :'\)
+
+2. **发言者 2**：Solid backs are not related to sables or lillies, plenty of lillies don’t have solid backs, and plenty of normals do. MM actually has solid back listed as a separate trait, although it’s a visual trait rather than a genetic trait.
+
+### 讨论 11
+
+1. **发言者 1**：Baby spiny lizard\! lizard wildlife texas nature  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 12
+
+1. **发言者 1**：my baby, backstory on my spacehey \(it’s sad\)  
+   \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
