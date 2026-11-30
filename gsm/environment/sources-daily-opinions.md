@@ -57,33 +57,15 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-11-29 11:56:19（北京时间）
+采集时间：2026-11-30 12:30:55（北京时间）
 
 ### 讨论 1
-
-RSS 摘要。
-
-1. **发言者 1**：Seven Rare Lizards Most People Have Never Seen  
-     
-   From a pink iguana living on a single volcano to a lizard smaller than a coin, meet seven rare and unusual lizards and discover what makes each one truly special.
-
-### 讨论 2
-
-1. **发言者 1**：RE: \[链接隐去\]  
-   Today, it's "lizard in a dress"
-
-### 讨论 3
 
 1. **发言者 1**：reptiles ,  animales . Cuidando mi ecosistema. Preciosa culebra de herradura, en Huelva, España.  
    Esta tranquila bebé me permitió trasladarla para esconderla antes de que los gatos que viven en la misma parcela la atacaran.  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 4
-
-1. **发言者 1**：Emerald tree boa at the zoo  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 5
+### 讨论 2
 
 RSS 摘要。
 
@@ -91,12 +73,39 @@ RSS 摘要。
      
    2027 Reptiles Media Kit-reduced5
 
-### 讨论 6
+### 讨论 3
 
-1. **发言者 1**：It's Jerry's 6th birthday one week from now. What do you buy a lizard who has everything? He already has a hollow log, which is apparently all he needs most of the time.  
+1. **发言者 1**：I like big lizards and I cannot lie but it's also important to appreciate the little things in life, like this tiny Elegant Snake-eyed Skink, a.k.a. Fence Skink, or Cryptoblepharus pulcher if you're being formal.  
+   They are absolutely tiny, only about 8 cm long, most of which is tail, but are definitely worth taking a closer look at.  
    \[图片或视频省略，未读取画面\]
 
-2. **发言者 1**（回复第 1 条）：Maybe I will make another effort to find a place that sells fresh quail eggs and get some for him.
+2. **发言者 1**（回复第 1 条）：The cream go-faster stripes running from their nose over their eyes and down either side of their back are rather stylish. Their scales are mildly iridescent too, which looks great in direct sunlight if you can get close enough to see.
+
+### 讨论 4
+
+1. **发言者 1**：my baby, backstory on my spacehey \(it’s sad\)  
+   \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 5
+
+父回复关系未提供。
+
+1. **发言者 1**：Non Lilly Solid Back  
+     
+   I have a gecko that is not Lilly white but she does have a solid white back. Looking at morphmedia, solid back appears to only include lillys and sables?  
+     
+   Edited to add pics of her, nvm, they won’t upload :'\)
+
+2. **发言者 2**：Solid backs are not related to sables or lillies, plenty of lillies don’t have solid backs, and plenty of normals do. MM actually has solid back listed as a separate trait, although it’s a visual trait rather than a genetic trait.
+
+### 讨论 6
+
+RSS 摘要。
+
+1. **发言者 1**：Seven Rare Lizards Most People Have Never Seen  
+     
+   From a pink iguana living on a single volcano to a lizard smaller than a coin, meet seven rare and unusual lizards and discover what makes each one truly special.
 
 ### 讨论 7
 
@@ -123,29 +132,44 @@ RSS 摘要。
 
 ### 讨论 9
 
-1. **发言者 1**：The world’s largest skink 🌍🦎 is the Solomon Islands Skink, a lizard endemic to Melanesia 🇸🇧 They are ‘Near Threatened’ from palmoil and other threats, help them to survive 🌴☠️⛔️ Boycottpalmoil Boycott4Wildlife 发言者 1 \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
+父回复关系未提供。
+
+1. **发言者 1**：Is this scale rot or long shed cycle?  
+     
+   Hi there I’ve had my Hognose snake since mid August . He just turned a year old in September . When I first got him he was about 20ish grams and today 11/27 he is about 50ish grams no shed yet . I was handling him today cause I cleaned out his enclosure and couldn’t help but notice his tail being all flaky . I looked on the underside and noticed this \! It felt dry and I guess crusty . Compared to my other hognose this tail felt way more rough . Is he about to shed or is this early signs of scale rot ?  
+     
+   \[图片省略，未读取画面\]  
+     
+   \[图片省略，未读取画面\]  
+     
+   \[图片省略，未读取画面\]  
+     
+   \[图片省略，未读取画面\]
+
+2. **发言者 2**：I am tagging 发言者 3 Erin.  This is definitely a question for you\!  
+     
+   In the meantime, are you keeping this hog the same as your other one?
+
+3. **发言者 1**：No I just got the other one so I have her in a quarantine tank with just paper towel and aspen she was shipped with
+
+4. **发言者 3**：I don’t see anything that looks like scale rot to me. It just looks super dry and crusty. If you are worried you can wipe down the tail with diluted chlorhex but otherwise just monitor. I’ve had some of my hogs’ tails get like that when going blue, though I don’t see any signs of that from the belly color. As long as it doesn’t get worse it’ll clear once he does eventually shed.
 
 ### 讨论 10
 
-父回复关系未提供。
+1. **发言者 1**：It's Jerry's 6th birthday one week from now. What do you buy a lizard who has everything? He already has a hollow log, which is apparently all he needs most of the time.  
+   \[图片或视频省略，未读取画面\]
 
-1. **发言者 1**：Non Lilly Solid Back  
-     
-   I have a gecko that is not Lilly white but she does have a solid white back. Looking at morphmedia, solid back appears to only include lillys and sables?  
-     
-   Edited to add pics of her, nvm, they won’t upload :'\)
-
-2. **发言者 2**：Solid backs are not related to sables or lillies, plenty of lillies don’t have solid backs, and plenty of normals do. MM actually has solid back listed as a separate trait, although it’s a visual trait rather than a genetic trait.
+2. **发言者 1**（回复第 1 条）：Maybe I will make another effort to find a place that sells fresh quail eggs and get some for him.
 
 ### 讨论 11
 
-1. **发言者 1**：Baby spiny lizard\! lizard wildlife texas nature  
+1. **发言者 1**：Collared lizard at the zoo  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 12
 
-1. **发言者 1**：my baby, backstory on my spacehey \(it’s sad\)  
+1. **发言者 1**：Location-Accurate Weather For Your Gecko  
+     
    \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
