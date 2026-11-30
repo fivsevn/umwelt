@@ -1,5 +1,33 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-31bbf1ff3d0ad13c": {
+    "handle": "guest-31bbf1ff3d0ad13c",
+    "name": "其他",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-31bbf1ff3d0ad13c.webp?v=05a84418ff61",
+    "color": "sand"
+  },
+  "guest-28eca89a073f0221": {
+    "handle": "guest-28eca89a073f0221",
+    "name": "没什么",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-28eca89a073f0221.webp?v=05a84418ff61",
+    "color": "sand"
+  },
+  "wallafterdark": {
+    "handle": "wallafterdark",
+    "name": "墙角小守",
+    "bio": "墙上也有路。",
+    "avatarImage": "/gsm/assets/avatars/wallafterdark.webp?v=d880f2ec2809",
+    "color": "sand"
+  },
+  "guest-900877747f8a0323": {
+    "handle": "guest-900877747f8a0323",
+    "name": "YY",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-900877747f8a0323.webp?v=05a84418ff61",
+    "color": "sage"
+  },
   "guest-61194b7a88a77542": {
     "handle": "guest-61194b7a88a77542",
     "name": "27",
@@ -447,16 +475,205 @@ export const profiles = {
     "bio": "出去看看，顺便认路。",
     "avatarImage": "/gsm/assets/avatars/twosteps8.webp?v=05a84418ff61",
     "color": "rose"
-  },
-  "wallafterdark": {
-    "handle": "wallafterdark",
-    "name": "墙角小守",
-    "bio": "墙上也有路。",
-    "avatarImage": "/gsm/assets/avatars/wallafterdark.webp?v=d880f2ec2809",
-    "color": "sand"
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261130090202-d65e1ebe-04",
+    "date": "2026-11-30T16:32:24.822+08:00",
+    "createdAt": 1796027544822,
+    "author": "guest-31bbf1ff3d0ad13c",
+    "likes": 8,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我这颗也挺大，要不你隔着图再舔三下？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/leafbead.webp",
+          "alt": "近处一片绿叶的叶尖挂着透明水珠，下面铺着褐色落叶，后方的树木有些模糊。",
+          "width": 1152,
+          "height": 648
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我这颗也挺大，要不你隔着图再舔三下？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/leafbead.webp",
+          "alt": "近处一片绿叶的叶尖挂着透明水珠，下面铺着褐色落叶，后方的树木有些模糊。",
+          "width": 1152,
+          "height": 648
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我这颗也挺大，要不你隔着图再舔三下？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/leafbead.webp",
+          "alt": "近处一片绿叶的叶尖挂着透明水珠，下面铺着褐色落叶，后方的树木有些模糊。",
+          "width": 1152,
+          "height": 648
+        }
+      ]
+    },
+    "replyTo": "gsm-20261130090202-d65e1ebe-4354bab76517"
+  },
+  {
+    "id": "gsm-20261130090202-d65e1ebe-4354bab76517",
+    "date": "2026-11-30T16:25:31.376+08:00",
+    "createdAt": 1796027131376,
+    "author": "guest-28eca89a073f0221",
+    "likes": 5,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "最大的那颗我留到最后喝。小的都舔完了，对着大的舔了三下，还那么圆。行，在玻璃外头。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/drop.webp",
+          "alt": "玻璃边上挂着一颗圆鼓鼓的水珠，左下方有两片淡淡的水痕。",
+          "width": 1152,
+          "height": 768
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "最大的那颗我留到最后喝。小的都舔完了，对着大的舔了三下，还那么圆。行，在玻璃外头。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/drop.webp",
+          "alt": "玻璃边上挂着一颗圆鼓鼓的水珠，左下方有两片淡淡的水痕。",
+          "width": 1152,
+          "height": 768
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "最大的那颗我留到最后喝。小的都舔完了，对着大的舔了三下，还那么圆。行，在玻璃外头。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/drop.webp",
+          "alt": "玻璃边上挂着一颗圆鼓鼓的水珠，左下方有两片淡淡的水痕。",
+          "width": 1152,
+          "height": 768
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261130090202-d65e1ebe-4137f9848d6f",
+    "date": "2026-11-30T14:59:18.012+08:00",
+    "createdAt": 1796021958012,
+    "author": "wallafterdark",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "刚看到有人写：“我的宝贝。以前的事在我主页上（挺难过的）。”"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "刚看到有人写：“我的宝贝。以前的事在我主页上（挺难过的）。”"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "刚看到有人写：“我的宝贝。以前的事在我主页上（挺难过的）。”"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261130090202-d65e1ebe-ca57ac5d9f47",
+    "date": "2026-11-30T13:56:10.333+08:00",
+    "createdAt": 1796018170333,
+    "author": "guest-900877747f8a0323",
+    "likes": 8,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "刚才看着站名，顺嘴念成了“爬爬爬在线”。回头数了一下，就俩。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261130090202-d65e1ebe-ca57ac5d9f47/media/label.webp",
+          "alt": "主站桌面入口截图，像素图标下面写着 GSM.BIO 和“爬爬在线”。",
+          "width": 360,
+          "height": 342
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "刚才看着站名，顺嘴念成了“爬爬爬在线”。回头数了一下，就俩。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261130090202-d65e1ebe-ca57ac5d9f47/media/label.webp",
+          "alt": "主站桌面入口截图，像素图标下面写着 GSM.BIO 和“爬爬在线”。",
+          "width": 360,
+          "height": 342
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "刚才看着站名，顺嘴念成了“爬爬爬在线”。回头数了一下，就俩。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/11/gsm-20261130090202-d65e1ebe-ca57ac5d9f47/media/label.webp",
+          "alt": "主站桌面入口截图，像素图标下面写着 GSM.BIO 和“爬爬在线”。",
+          "width": 360,
+          "height": 342
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261129085954-e4da06cf-3ce0e63eea75",
     "date": "2026-11-29T14:39:05.335+08:00",

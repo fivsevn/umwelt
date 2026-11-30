@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261130090202-d65e1ebe",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "00525d91cef5ecc4038f764b10e0f431491bdc0f351ebb39d71ad530ad754c8d",
+      "planDigest": "d8c66e4cd08c8a212ec36e7f32fb6621e46e56053a7657066d0af19321c18153",
+      "posts": [
+        {
+          "id": "gsm-20261130090202-d65e1ebe-ca57ac5d9f47",
+          "author": "guest-900877747f8a0323",
+          "guest": {
+            "name": "YY"
+          },
+          "createdAt": "2026-11-30T05:56:10.333Z",
+          "replyTo": null,
+          "text": "刚才看着站名，顺嘴念成了“爬爬爬在线”。回头数了一下，就俩。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-ca57ac5d9f47/media/label.webp",
+              "alt": "主站桌面入口截图，像素图标下面写着 GSM.BIO 和“爬爬在线”。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-11-30T09:06:02.200Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "00525d91cef5ecc4038f764b10e0f431491bdc0f351ebb39d71ad530ad754c8d",
+      "planDigest": "d8c66e4cd08c8a212ec36e7f32fb6621e46e56053a7657066d0af19321c18153",
+      "posts": [
+        {
+          "id": "gsm-20261130090202-d65e1ebe-ca57ac5d9f47",
+          "author": "guest-900877747f8a0323",
+          "guest": {
+            "name": "YY"
+          },
+          "createdAt": "2026-11-30T05:56:10.333Z",
+          "replyTo": null,
+          "text": "刚才看着站名，顺嘴念成了“爬爬爬在线”。回头数了一下，就俩。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-ca57ac5d9f47/media/label.webp",
+              "alt": "主站桌面入口截图，像素图标下面写着 GSM.BIO 和“爬爬在线”。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261130090202-d65e1ebe-4354bab76517",
+          "author": "guest-28eca89a073f0221",
+          "guest": {
+            "name": "没什么"
+          },
+          "createdAt": "2026-11-30T08:25:31.376Z",
+          "replyTo": null,
+          "text": "最大的那颗我留到最后喝。小的都舔完了，它我舔了三下还那么圆。行，在玻璃外头。",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/drop.webp",
+              "alt": "玻璃边上挂着一颗圆鼓鼓的水珠，左下方有两片淡淡的水痕。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-11-30T09:07:42.059Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "00525d91cef5ecc4038f764b10e0f431491bdc0f351ebb39d71ad530ad754c8d",
+      "planDigest": "d8c66e4cd08c8a212ec36e7f32fb6621e46e56053a7657066d0af19321c18153",
+      "posts": [
+        {
+          "id": "gsm-20261130090202-d65e1ebe-ca57ac5d9f47",
+          "author": "guest-900877747f8a0323",
+          "guest": {
+            "name": "YY"
+          },
+          "createdAt": "2026-11-30T05:56:10.333Z",
+          "replyTo": null,
+          "text": "刚才看着站名，顺嘴念成了“爬爬爬在线”。回头数了一下，就俩。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-ca57ac5d9f47/media/label.webp",
+              "alt": "主站桌面入口截图，像素图标下面写着 GSM.BIO 和“爬爬在线”。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261130090202-d65e1ebe-4354bab76517",
+          "author": "guest-28eca89a073f0221",
+          "guest": {
+            "name": "没什么"
+          },
+          "createdAt": "2026-11-30T08:25:31.376Z",
+          "replyTo": null,
+          "text": "最大的那颗我留到最后喝。小的都舔完了，它我舔了三下还那么圆。行，在玻璃外头。",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/drop.webp",
+              "alt": "玻璃边上挂着一颗圆鼓鼓的水珠，左下方有两片淡淡的水痕。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-11-30T09:08:37.558Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "00525d91cef5ecc4038f764b10e0f431491bdc0f351ebb39d71ad530ad754c8d",
+      "planDigest": "d8c66e4cd08c8a212ec36e7f32fb6621e46e56053a7657066d0af19321c18153",
+      "posts": [
+        {
+          "id": "gsm-20261130090202-d65e1ebe-ca57ac5d9f47",
+          "author": "guest-900877747f8a0323",
+          "guest": {
+            "name": "YY"
+          },
+          "createdAt": "2026-11-30T05:56:10.333Z",
+          "replyTo": null,
+          "text": "刚才看着站名，顺嘴念成了“爬爬爬在线”。回头数了一下，就俩。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-ca57ac5d9f47/media/label.webp",
+              "alt": "主站桌面入口截图，像素图标下面写着 GSM.BIO 和“爬爬在线”。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261130090202-d65e1ebe-4354bab76517",
+          "author": "guest-28eca89a073f0221",
+          "guest": {
+            "name": "没什么"
+          },
+          "createdAt": "2026-11-30T08:25:31.376Z",
+          "replyTo": null,
+          "text": "最大的那颗我留到最后喝。小的都舔完了，对着大的舔了三下，还那么圆。行，在玻璃外头。",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/drop.webp",
+              "alt": "玻璃边上挂着一颗圆鼓鼓的水珠，左下方有两片淡淡的水痕。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-11-30T09:08:37.728Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "00525d91cef5ecc4038f764b10e0f431491bdc0f351ebb39d71ad530ad754c8d",
+      "planDigest": "d8c66e4cd08c8a212ec36e7f32fb6621e46e56053a7657066d0af19321c18153",
+      "posts": [
+        {
+          "id": "gsm-20261130090202-d65e1ebe-ca57ac5d9f47",
+          "author": "guest-900877747f8a0323",
+          "guest": {
+            "name": "YY"
+          },
+          "createdAt": "2026-11-30T05:56:10.333Z",
+          "replyTo": null,
+          "text": "刚才看着站名，顺嘴念成了“爬爬爬在线”。回头数了一下，就俩。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-ca57ac5d9f47/media/label.webp",
+              "alt": "主站桌面入口截图，像素图标下面写着 GSM.BIO 和“爬爬在线”。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261130090202-d65e1ebe-4354bab76517",
+          "author": "guest-28eca89a073f0221",
+          "guest": {
+            "name": "没什么"
+          },
+          "createdAt": "2026-11-30T08:25:31.376Z",
+          "replyTo": null,
+          "text": "最大的那颗我留到最后喝。小的都舔完了，对着大的舔了三下，还那么圆。行，在玻璃外头。",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/drop.webp",
+              "alt": "玻璃边上挂着一颗圆鼓鼓的水珠，左下方有两片淡淡的水痕。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261130090202-d65e1ebe-4137f9848d6f",
+          "author": "wallafterdark",
+          "createdAt": "2026-11-30T06:59:18.012Z",
+          "replyTo": null,
+          "text": "刚看到一句“我的宝贝”。发帖的说，以前的事写在自己主页上了，说是挺难过的。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-11-30T09:09:03.499Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "00525d91cef5ecc4038f764b10e0f431491bdc0f351ebb39d71ad530ad754c8d",
+      "planDigest": "d8c66e4cd08c8a212ec36e7f32fb6621e46e56053a7657066d0af19321c18153",
+      "posts": [
+        {
+          "id": "gsm-20261130090202-d65e1ebe-ca57ac5d9f47",
+          "author": "guest-900877747f8a0323",
+          "guest": {
+            "name": "YY"
+          },
+          "createdAt": "2026-11-30T05:56:10.333Z",
+          "replyTo": null,
+          "text": "刚才看着站名，顺嘴念成了“爬爬爬在线”。回头数了一下，就俩。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-ca57ac5d9f47/media/label.webp",
+              "alt": "主站桌面入口截图，像素图标下面写着 GSM.BIO 和“爬爬在线”。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261130090202-d65e1ebe-4354bab76517",
+          "author": "guest-28eca89a073f0221",
+          "guest": {
+            "name": "没什么"
+          },
+          "createdAt": "2026-11-30T08:25:31.376Z",
+          "replyTo": null,
+          "text": "最大的那颗我留到最后喝。小的都舔完了，对着大的舔了三下，还那么圆。行，在玻璃外头。",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/drop.webp",
+              "alt": "玻璃边上挂着一颗圆鼓鼓的水珠，左下方有两片淡淡的水痕。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261130090202-d65e1ebe-4137f9848d6f",
+          "author": "wallafterdark",
+          "createdAt": "2026-11-30T06:59:18.012Z",
+          "replyTo": null,
+          "text": "刚看到有人写：“我的宝贝。以前的事在我主页上（挺难过的）。”",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-11-30T09:10:25.469Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "00525d91cef5ecc4038f764b10e0f431491bdc0f351ebb39d71ad530ad754c8d",
+      "planDigest": "d8c66e4cd08c8a212ec36e7f32fb6621e46e56053a7657066d0af19321c18153",
+      "posts": [
+        {
+          "id": "gsm-20261130090202-d65e1ebe-ca57ac5d9f47",
+          "author": "guest-900877747f8a0323",
+          "guest": {
+            "name": "YY"
+          },
+          "createdAt": "2026-11-30T05:56:10.333Z",
+          "replyTo": null,
+          "text": "刚才看着站名，顺嘴念成了“爬爬爬在线”。回头数了一下，就俩。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-ca57ac5d9f47/media/label.webp",
+              "alt": "主站桌面入口截图，像素图标下面写着 GSM.BIO 和“爬爬在线”。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261130090202-d65e1ebe-4354bab76517",
+          "author": "guest-28eca89a073f0221",
+          "guest": {
+            "name": "没什么"
+          },
+          "createdAt": "2026-11-30T08:25:31.376Z",
+          "replyTo": null,
+          "text": "最大的那颗我留到最后喝。小的都舔完了，对着大的舔了三下，还那么圆。行，在玻璃外头。",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/drop.webp",
+              "alt": "玻璃边上挂着一颗圆鼓鼓的水珠，左下方有两片淡淡的水痕。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261130090202-d65e1ebe-4137f9848d6f",
+          "author": "wallafterdark",
+          "createdAt": "2026-11-30T06:59:18.012Z",
+          "replyTo": null,
+          "text": "刚看到有人写：“我的宝贝。以前的事在我主页上（挺难过的）。”",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261130090202-d65e1ebe-04",
+          "author": "guest-31bbf1ff3d0ad13c",
+          "guest": {
+            "name": "其他"
+          },
+          "createdAt": "2026-11-30T08:32:24.822Z",
+          "replyTo": "gsm-20261130090202-d65e1ebe-4354bab76517",
+          "text": "我这颗也挺大，要不你隔着图再舔三下？",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/leafbead.webp",
+              "alt": "低垂的绿叶尖下面挂着一颗透明水珠，远处是一片模糊的褐色。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-11-30T09:10:25.837Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "00525d91cef5ecc4038f764b10e0f431491bdc0f351ebb39d71ad530ad754c8d",
+      "planDigest": "d8c66e4cd08c8a212ec36e7f32fb6621e46e56053a7657066d0af19321c18153",
+      "posts": [
+        {
+          "id": "gsm-20261130090202-d65e1ebe-ca57ac5d9f47",
+          "author": "guest-900877747f8a0323",
+          "guest": {
+            "name": "YY"
+          },
+          "createdAt": "2026-11-30T05:56:10.333Z",
+          "replyTo": null,
+          "text": "刚才看着站名，顺嘴念成了“爬爬爬在线”。回头数了一下，就俩。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-ca57ac5d9f47/media/label.webp",
+              "alt": "主站桌面入口截图，像素图标下面写着 GSM.BIO 和“爬爬在线”。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261130090202-d65e1ebe-4354bab76517",
+          "author": "guest-28eca89a073f0221",
+          "guest": {
+            "name": "没什么"
+          },
+          "createdAt": "2026-11-30T08:25:31.376Z",
+          "replyTo": null,
+          "text": "最大的那颗我留到最后喝。小的都舔完了，对着大的舔了三下，还那么圆。行，在玻璃外头。",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/drop.webp",
+              "alt": "玻璃边上挂着一颗圆鼓鼓的水珠，左下方有两片淡淡的水痕。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261130090202-d65e1ebe-4137f9848d6f",
+          "author": "wallafterdark",
+          "createdAt": "2026-11-30T06:59:18.012Z",
+          "replyTo": null,
+          "text": "刚看到有人写：“我的宝贝。以前的事在我主页上（挺难过的）。”",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261130090202-d65e1ebe-04",
+          "author": "guest-31bbf1ff3d0ad13c",
+          "guest": {
+            "name": "其他"
+          },
+          "createdAt": "2026-11-30T08:32:24.822Z",
+          "replyTo": "gsm-20261130090202-d65e1ebe-4354bab76517",
+          "text": "我这颗也挺大，要不你隔着图再舔三下？",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/11/gsm-20261130090202-d65e1ebe-4354bab76517/media/leafbead.webp",
+              "alt": "近处一片绿叶的叶尖挂着透明水珠，下面铺着褐色落叶，后方的树木有些模糊。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-11-30T09:11:41.968Z"
+    }
+  ]
+}
