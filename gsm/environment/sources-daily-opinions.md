@@ -57,49 +57,14 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-11-30 12:30:55（北京时间）
+采集时间：2026-12-01 17:04:52（北京时间）
 
 ### 讨论 1
 
-1. **发言者 1**：reptiles ,  animales . Cuidando mi ecosistema. Preciosa culebra de herradura, en Huelva, España.  
-   Esta tranquila bebé me permitió trasladarla para esconderla antes de que los gatos que viven en la misma parcela la atacaran.  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**："\[T\]his study aims to identify and characterize amphibian- and reptile-inspired Pokémon by establishing morphological, ecological, and behavioral correspondences with real zoological groups."  
+   \[链接隐去\]
 
 ### 讨论 2
-
-RSS 摘要。
-
-1. **发言者 1**：发言者 1 2027 Media Kit  
-     
-   2027 Reptiles Media Kit-reduced5
-
-### 讨论 3
-
-1. **发言者 1**：I like big lizards and I cannot lie but it's also important to appreciate the little things in life, like this tiny Elegant Snake-eyed Skink, a.k.a. Fence Skink, or Cryptoblepharus pulcher if you're being formal.  
-   They are absolutely tiny, only about 8 cm long, most of which is tail, but are definitely worth taking a closer look at.  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 1**（回复第 1 条）：The cream go-faster stripes running from their nose over their eyes and down either side of their back are rather stylish. Their scales are mildly iridescent too, which looks great in direct sunlight if you can get close enough to see.
-
-### 讨论 4
-
-1. **发言者 1**：my baby, backstory on my spacehey \(it’s sad\)  
-   \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 5
-
-父回复关系未提供。
-
-1. **发言者 1**：Non Lilly Solid Back  
-     
-   I have a gecko that is not Lilly white but she does have a solid white back. Looking at morphmedia, solid back appears to only include lillys and sables?  
-     
-   Edited to add pics of her, nvm, they won’t upload :'\)
-
-2. **发言者 2**：Solid backs are not related to sables or lillies, plenty of lillies don’t have solid backs, and plenty of normals do. MM actually has solid back listed as a separate trait, although it’s a visual trait rather than a genetic trait.
-
-### 讨论 6
 
 RSS 摘要。
 
@@ -107,12 +72,15 @@ RSS 摘要。
      
    From a pink iguana living on a single volcano to a lizard smaller than a coin, meet seven rare and unusual lizards and discover what makes each one truly special.
 
-### 讨论 7
+### 讨论 3
 
-1. **发言者 1**：Seen leaving our yard yesterday morning. Rather full stomach. Someone’s pussy cat perhaps ? goldcoast python reptiles  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**：The world's largest skink 🌍🦎 is the Solomon Islands Skink, a lizard endemic to Melanesia 🇸🇧 They are 'Near Threatened' from palmoil and other threats, help them to survive 🌴☠️⛔️ Boycottpalmoil Boycott4Wildlife @\[联系方式隐去\] \[链接隐去\]
 
-### 讨论 8
+### 讨论 4
+
+1. **发言者 1**：🐍 Did you know the Black-headed Python uses its glossy, jet-black head to absorb morning heat? Spotting this uncommon beauty is a rare treat\! Check out community logs at \[链接隐去\] BlackHeadedPython Reptiles wildlife 发言者 1
+
+### 讨论 5
 
 父回复关系未提供。
 
@@ -129,6 +97,27 @@ RSS 摘要。
 2. **发言者 2**：Get a Ceramic Heat Emitter, and a good UV light. As they need sunlight. Make sure the dragon can’t reach either.  
      
    \[链接隐去\]
+
+### 讨论 6
+
+RSS 摘要。
+
+1. **发言者 1**：Venomous Yellow-bellied Sea Snake Washes Ashore at SoCal’s Bolsa Chica State Beach  
+     
+   The snake was alive when discovered but was reportedly lethargic and in poor condition.
+
+### 讨论 7
+
+1. **发言者 1**：Australian Water Dragon Portrait by 发言者 1 Wide variety Prints &amp; lovely Products at:   
+   \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 8
+
+1. **发言者 1**：@\[链接隐去\] Black Royalty, shared the text and video below.  
+   just saw a video of a snake farting and i’ll never be embarrassed about my own again, actually  
+   Source of video: \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 9
 
@@ -156,21 +145,21 @@ RSS 摘要。
 
 ### 讨论 10
 
-1. **发言者 1**：It's Jerry's 6th birthday one week from now. What do you buy a lizard who has everything? He already has a hollow log, which is apparently all he needs most of the time.  
+1. **发言者 1**：Seen leaving our yard yesterday morning. Rather full stomach. Someone’s pussy cat perhaps ? goldcoast python reptiles  
    \[图片或视频省略，未读取画面\]
-
-2. **发言者 1**（回复第 1 条）：Maybe I will make another effort to find a place that sells fresh quail eggs and get some for him.
 
 ### 讨论 11
-
-1. **发言者 1**：Collared lizard at the zoo  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 12
 
 1. **发言者 1**：Location-Accurate Weather For Your Gecko  
      
    \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 12
+
+1. **发言者 1**：Excited to be in Bengaluru right now and for our recording with Priyanka Swamy: herpetologist, conservationist, educator and science communicator. We had an amazing chat with her about King Cobras, vipers and working in the field.  
+   Pic 2: a brown Malabar pit viper; photo taken by L. Shyamal, CC BY-SA 2.5, via Wikimedia Commons.  
+   Pic 3: a King Cobra; photo taken by Michael Allen Smith from Seattle, USA, CC BY-SA 2.0, via Wikimedia Commons  
    \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
