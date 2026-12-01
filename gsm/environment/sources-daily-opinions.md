@@ -57,14 +57,9 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-01 17:04:52（北京时间）
+采集时间：2026-12-01 20:11:49（北京时间）
 
 ### 讨论 1
-
-1. **发言者 1**："\[T\]his study aims to identify and characterize amphibian- and reptile-inspired Pokémon by establishing morphological, ecological, and behavioral correspondences with real zoological groups."  
-   \[链接隐去\]
-
-### 讨论 2
 
 RSS 摘要。
 
@@ -72,33 +67,24 @@ RSS 摘要。
      
    From a pink iguana living on a single volcano to a lizard smaller than a coin, meet seven rare and unusual lizards and discover what makes each one truly special.
 
-### 讨论 3
-
-1. **发言者 1**：The world's largest skink 🌍🦎 is the Solomon Islands Skink, a lizard endemic to Melanesia 🇸🇧 They are 'Near Threatened' from palmoil and other threats, help them to survive 🌴☠️⛔️ Boycottpalmoil Boycott4Wildlife @\[联系方式隐去\] \[链接隐去\]
-
-### 讨论 4
+### 讨论 2
 
 1. **发言者 1**：🐍 Did you know the Black-headed Python uses its glossy, jet-black head to absorb morning heat? Spotting this uncommon beauty is a rare treat\! Check out community logs at \[链接隐去\] BlackHeadedPython Reptiles wildlife 发言者 1
 
+### 讨论 3
+
+1. **发言者 1**：Australian Water Dragon Portrait by 发言者 1 Wide variety Prints &amp; lovely Products at:   
+   \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 4
+
+1. **发言者 1**：Excited to be in Bengaluru right now and for our recording with Priyanka Swamy: herpetologist, conservationist, educator and science communicator. We had an amazing chat with her about King Cobras, vipers and working in the field.  
+   Pic 2: a brown Malabar pit viper; photo taken by L. Shyamal, CC BY-SA 2.5, via Wikimedia Commons.  
+   Pic 3: a King Cobra; photo taken by Michael Allen Smith from Seattle, USA, CC BY-SA 2.0, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
+
 ### 讨论 5
-
-父回复关系未提供。
-
-1. **发言者 1**：Heat bulbs that last longer?  
-     
-   Hello\!  
-     
-   So I’m in need of heating suggestions for a bearded dragon. The owner of this dragon \(Rizendo\) is older, and not great with technology, so I am posting for him.  
-     
-   I’m not sure exactly what type Rizendo is, but I’ll provide as much other information as I can.  
-     
-   We live in Southern Oregon, and it gets cold here. We’re looking for one that will keep his tank warm but won’t burn out quick like his have been \(we are also open to tips on extending the life of heat bulbs\), within a decent price range.
-
-2. **发言者 2**：Get a Ceramic Heat Emitter, and a good UV light. As they need sunlight. Make sure the dragon can’t reach either.  
-     
-   \[链接隐去\]
-
-### 讨论 6
 
 RSS 摘要。
 
@@ -106,60 +92,61 @@ RSS 摘要。
      
    The snake was alive when discovered but was reportedly lethargic and in poor condition.
 
+### 讨论 6
+
+1. **发言者 1**：Collared lizard at the zoo  
+   \[图片或视频省略，未读取画面\]
+
 ### 讨论 7
 
-1. **发言者 1**：Australian Water Dragon Portrait by 发言者 1 Wide variety Prints &amp; lovely Products at:   
-   \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**："\[T\]his study aims to identify and characterize amphibian- and reptile-inspired Pokémon by establishing morphological, ecological, and behavioral correspondences with real zoological groups."  
+   \[链接隐去\]
 
 ### 讨论 8
 
-1. **发言者 1**：@\[链接隐去\] Black Royalty, shared the text and video below.  
-   just saw a video of a snake farting and i’ll never be embarrassed about my own again, actually  
-   Source of video: \[链接隐去\]  
+1. **发言者 1**：Lizard in rock lizard WildLifePhotography Wildlife photography  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 9
 
-父回复关系未提供。
-
-1. **发言者 1**：Is this scale rot or long shed cycle?  
-     
-   Hi there I’ve had my Hognose snake since mid August . He just turned a year old in September . When I first got him he was about 20ish grams and today 11/27 he is about 50ish grams no shed yet . I was handling him today cause I cleaned out his enclosure and couldn’t help but notice his tail being all flaky . I looked on the underside and noticed this \! It felt dry and I guess crusty . Compared to my other hognose this tail felt way more rough . Is he about to shed or is this early signs of scale rot ?  
-     
-   \[图片省略，未读取画面\]  
-     
-   \[图片省略，未读取画面\]  
-     
-   \[图片省略，未读取画面\]  
-     
-   \[图片省略，未读取画面\]
-
-2. **发言者 2**：I am tagging 发言者 3 Erin.  This is definitely a question for you\!  
-     
-   In the meantime, are you keeping this hog the same as your other one?
-
-3. **发言者 1**：No I just got the other one so I have her in a quarantine tank with just paper towel and aspen she was shipped with
-
-4. **发言者 3**：I don’t see anything that looks like scale rot to me. It just looks super dry and crusty. If you are worried you can wipe down the tail with diluted chlorhex but otherwise just monitor. I’ve had some of my hogs’ tails get like that when going blue, though I don’t see any signs of that from the belly color. As long as it doesn’t get worse it’ll clear once he does eventually shed.
-
-### 讨论 10
-
-1. **发言者 1**：Seen leaving our yard yesterday morning. Rather full stomach. Someone’s pussy cat perhaps ? goldcoast python reptiles  
+1. **发言者 1**：lizard （2026-12-1）  
+   說要陪伴，要怎麼陪伴？  
+   說不要下海相處要給模板引導？到底？  
+   然後說翠上看到酸言很不高興  
+   現在在大放厥詞 文組懂理好帥好帥   
+   難道是因為平常都在拉票  
+   今天才有空出來喔 = =  
+   我覺得他還是別用脆去睡覺吧…  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 11
+2. **发言者 2**（回复第 1 条）：发言者 1 誰呀？好糊
 
-1. **发言者 1**：Location-Accurate Weather For Your Gecko  
-     
-   \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
+3. **发言者 1**（回复第 1 条）：順便說M發起的討論  
+   1. 我覺得會影響「最大因素」的戰場   
+   例如把女性議題擺在台海危機之前 都會造成失焦  
+   所以我不想擅入那些耳語  
+   這是我會在那邊說「你覺得有必要交戰就去」  
+   我的意圖有認同但不鼓動  
+   2.  
+   m自己說有激進的必要   
+   因為那對他而言可能是生死存亡 這我肯認  
+   我只是不想cook 讓奇怪的思想例如阿虎輸出   
+   3.  
+   大家說的都很好 很對  
+   我沒有什麼要反駁的  
+   這是我說懂的都懂的原因  
+   一直在不是板機性質的議題上cook   
+   我覺得對阿虎這種人會有反效果  
+   甚至我主張不要用翠了   
+   看那些垃圾話真的對人生意義有限 除非那是你的工作  
+   否則會失去彈性  
+   \(以上先放在自己心理\)
 
-### 讨论 12
+4. **发言者 2**（回复第 3 条）：发言者 1 講話和態度不夠有彈性真的會造成反效果，我是連吵都比想吵，各種形式的己願他力我都選擇看戲，知得自己的格局和平時能推的力道到哪比較實際，別浪費時間在無效的人身上我贊成
 
-1. **发言者 1**：Excited to be in Bengaluru right now and for our recording with Priyanka Swamy: herpetologist, conservationist, educator and science communicator. We had an amazing chat with her about King Cobras, vipers and working in the field.  
-   Pic 2: a brown Malabar pit viper; photo taken by L. Shyamal, CC BY-SA 2.5, via Wikimedia Commons.  
-   Pic 3: a King Cobra; photo taken by Michael Allen Smith from Seattle, USA, CC BY-SA 2.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
+5. **发言者 1**（回复第 2 条）：发言者 2 維克多 不過我覺得不用深究也沒關係
+
+6. **发言者 2**（回复第 3 条）：发言者 1 想了想，不如當作小型讀書會看待吧～  
+   每個人的能量和關注的時間是有限的，別人怎麼分配也管不著
 
 <!-- samples:end -->
