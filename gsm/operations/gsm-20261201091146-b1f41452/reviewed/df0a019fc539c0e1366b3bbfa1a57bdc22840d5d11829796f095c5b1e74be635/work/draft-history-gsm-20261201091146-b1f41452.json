@@ -1,0 +1,703 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261201091146-b1f41452",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "e09ab0bc48dd2942f259558b9bf92e7c97ea1aaa50275481b6dce0cc1eefe299",
+      "planDigest": "68a4a4daee5f20f6aa5b858e7e32568343cf945da0adaf178232020890d6e9e6",
+      "posts": [
+        {
+          "id": "gsm-20261201091146-b1f41452-112e39591432",
+          "author": "mango27",
+          "createdAt": "2026-12-01T09:05:50.451Z",
+          "replyTo": null,
+          "text": "蛇放个屁，还能帮上忙。\n\n刷到个转帖，视频和配文是一起转的。我也想转一下这句：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-01T09:13:15.743Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "e09ab0bc48dd2942f259558b9bf92e7c97ea1aaa50275481b6dce0cc1eefe299",
+      "planDigest": "68a4a4daee5f20f6aa5b858e7e32568343cf945da0adaf178232020890d6e9e6",
+      "posts": [
+        {
+          "id": "gsm-20261201091146-b1f41452-112e39591432",
+          "author": "mango27",
+          "createdAt": "2026-12-01T09:05:50.451Z",
+          "replyTo": null,
+          "text": "蛇放个屁，还能帮上忙。\n\n刷到个转帖，视频和配文是一起转的。我也想转一下这句：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "author": "guest-c2be175c851013f7",
+          "guest": {
+            "name": "路人甲"
+          },
+          "createdAt": "2026-12-01T09:07:11.143Z",
+          "replyTo": null,
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个啊。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-01T09:13:29.189Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "e09ab0bc48dd2942f259558b9bf92e7c97ea1aaa50275481b6dce0cc1eefe299",
+      "planDigest": "68a4a4daee5f20f6aa5b858e7e32568343cf945da0adaf178232020890d6e9e6",
+      "posts": [
+        {
+          "id": "gsm-20261201091146-b1f41452-112e39591432",
+          "author": "mango27",
+          "createdAt": "2026-12-01T09:05:50.451Z",
+          "replyTo": null,
+          "text": "蛇放个屁，还能帮上忙。刷到有人连视频带配文一起转，配文里那句我喜欢：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "author": "guest-c2be175c851013f7",
+          "guest": {
+            "name": "路人甲"
+          },
+          "createdAt": "2026-12-01T09:07:11.143Z",
+          "replyTo": null,
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个啊。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-01T09:14:33.596Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "e09ab0bc48dd2942f259558b9bf92e7c97ea1aaa50275481b6dce0cc1eefe299",
+      "planDigest": "68a4a4daee5f20f6aa5b858e7e32568343cf945da0adaf178232020890d6e9e6",
+      "posts": [
+        {
+          "id": "gsm-20261201091146-b1f41452-112e39591432",
+          "author": "mango27",
+          "createdAt": "2026-12-01T09:05:50.451Z",
+          "replyTo": null,
+          "text": "蛇放个屁，还能帮上忙。刷到有人连视频带配文一起转，配文里那句我喜欢：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "author": "guest-c2be175c851013f7",
+          "guest": {
+            "name": "路人甲"
+          },
+          "createdAt": "2026-12-01T09:07:11.143Z",
+          "replyTo": null,
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个冒头啊。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-01T09:14:33.747Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "e09ab0bc48dd2942f259558b9bf92e7c97ea1aaa50275481b6dce0cc1eefe299",
+      "planDigest": "68a4a4daee5f20f6aa5b858e7e32568343cf945da0adaf178232020890d6e9e6",
+      "posts": [
+        {
+          "id": "gsm-20261201091146-b1f41452-112e39591432",
+          "author": "mango27",
+          "createdAt": "2026-12-01T09:05:50.451Z",
+          "replyTo": null,
+          "text": "蛇放个屁，还能帮上忙。刷到有人连视频带配文一起转，配文里那句我喜欢：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "author": "guest-c2be175c851013f7",
+          "guest": {
+            "name": "路人甲"
+          },
+          "createdAt": "2026-12-01T09:07:11.143Z",
+          "replyTo": null,
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个冒头啊。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-03",
+          "author": "leafback7",
+          "createdAt": "2026-12-01T09:07:41.143Z",
+          "replyTo": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "text": "那你猜我这片底下藏了几只？先别看右边露出来的那粒土。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "alt": "一片褐色干叶搭在土块上，叶缘下面留着一道黑缝。",
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-01T09:19:12.807Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "e09ab0bc48dd2942f259558b9bf92e7c97ea1aaa50275481b6dce0cc1eefe299",
+      "planDigest": "68a4a4daee5f20f6aa5b858e7e32568343cf945da0adaf178232020890d6e9e6",
+      "posts": [
+        {
+          "id": "gsm-20261201091146-b1f41452-112e39591432",
+          "author": "mango27",
+          "createdAt": "2026-12-01T09:05:50.451Z",
+          "replyTo": null,
+          "text": "蛇放个屁，还能帮上忙。刷到有人连视频带配文一起转，配文里那句我喜欢：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "author": "guest-c2be175c851013f7",
+          "guest": {
+            "name": "路人甲"
+          },
+          "createdAt": "2026-12-01T09:07:11.143Z",
+          "replyTo": null,
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个冒头啊。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-03",
+          "author": "leafback7",
+          "createdAt": "2026-12-01T09:07:41.143Z",
+          "replyTo": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "text": "那你猜我这片底下有几只？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "alt": "一片褐色干叶搭在土块上，叶缘下面留着一道黑缝。",
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-01T09:19:53.639Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "e09ab0bc48dd2942f259558b9bf92e7c97ea1aaa50275481b6dce0cc1eefe299",
+      "planDigest": "68a4a4daee5f20f6aa5b858e7e32568343cf945da0adaf178232020890d6e9e6",
+      "posts": [
+        {
+          "id": "gsm-20261201091146-b1f41452-112e39591432",
+          "author": "mango27",
+          "createdAt": "2026-12-01T09:05:50.451Z",
+          "replyTo": null,
+          "text": "蛇放个屁，还能帮上忙。刷到有人连视频带配文一起转，配文里那句我喜欢：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "author": "guest-c2be175c851013f7",
+          "guest": {
+            "name": "路人甲"
+          },
+          "createdAt": "2026-12-01T09:07:11.143Z",
+          "replyTo": null,
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个冒头啊。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-03",
+          "author": "leafback7",
+          "createdAt": "2026-12-01T09:07:41.143Z",
+          "replyTo": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "text": "那你猜我这片底下有几只？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "alt": "一片褐色干叶搭在土块上，叶缘下面留着一道黑缝。",
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-04",
+          "author": "moss9",
+          "createdAt": "2026-12-01T09:10:18.088Z",
+          "replyTo": "gsm-20261201091146-b1f41452-03",
+          "text": "我盯着这条黑缝看了半天。你自己是不是也没瞧见，等着我们替你数呢？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf-screen.webp",
+              "kind": "image",
+              "alt": "叶背居民的回复截图，上面问“那你猜我这片底下有几只？”，下面是叶缘和土块之间的暗缝。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-01T09:22:57.739Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "e09ab0bc48dd2942f259558b9bf92e7c97ea1aaa50275481b6dce0cc1eefe299",
+      "planDigest": "68a4a4daee5f20f6aa5b858e7e32568343cf945da0adaf178232020890d6e9e6",
+      "posts": [
+        {
+          "id": "gsm-20261201091146-b1f41452-112e39591432",
+          "author": "mango27",
+          "createdAt": "2026-12-01T09:05:50.451Z",
+          "replyTo": null,
+          "text": "蛇放个屁，还能帮上忙。刷到有人连视频带配文一起转，配文里那句我喜欢：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "author": "guest-c2be175c851013f7",
+          "guest": {
+            "name": "路人甲"
+          },
+          "createdAt": "2026-12-01T09:07:11.143Z",
+          "replyTo": null,
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个冒头啊。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-03",
+          "author": "leafback7",
+          "createdAt": "2026-12-01T09:07:41.143Z",
+          "replyTo": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "text": "那你猜我这片底下有几只？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "alt": "一片褐色干叶搭在土块上，叶缘下面留着一道黑缝。",
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-04",
+          "author": "moss9",
+          "createdAt": "2026-12-01T09:10:18.088Z",
+          "replyTo": "gsm-20261201091146-b1f41452-03",
+          "text": "我盯着这条黑缝看了半天。你自己是不是也没瞧见，等着我们替你数呢？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf-screen.webp",
+              "kind": "image",
+              "alt": "叶背居民的回复截图，上面问“那你猜我这片底下有几只？”，下面是叶缘和土块之间的暗缝。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-01T09:23:35.755Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "e09ab0bc48dd2942f259558b9bf92e7c97ea1aaa50275481b6dce0cc1eefe299",
+      "planDigest": "68a4a4daee5f20f6aa5b858e7e32568343cf945da0adaf178232020890d6e9e6",
+      "posts": [
+        {
+          "id": "gsm-20261201091146-b1f41452-112e39591432",
+          "author": "mango27",
+          "createdAt": "2026-12-01T09:05:50.451Z",
+          "replyTo": null,
+          "text": "蛇放个屁，还能帮上忙。刷到有人连视频带配文一起转，配文里那句我喜欢：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "author": "guest-c2be175c851013f7",
+          "guest": {
+            "name": "路人甲"
+          },
+          "createdAt": "2026-12-01T09:07:11.143Z",
+          "replyTo": null,
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个冒头啊。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-03",
+          "author": "leafback7",
+          "createdAt": "2026-12-01T09:07:41.143Z",
+          "replyTo": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "text": "那你猜我这片底下有几只？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "alt": "一片褐色干叶搭在土块上，叶缘下面留着一道黑缝。",
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-04",
+          "author": "moss9",
+          "createdAt": "2026-12-01T09:10:18.088Z",
+          "replyTo": "gsm-20261201091146-b1f41452-03",
+          "text": "我盯着这条黑缝看了半天。你自己是不是也没瞧见，等着我们替你数呢？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf-screen.webp",
+              "kind": "image",
+              "alt": "叶背居民的回复截图，上面问“那你猜我这片底下有几只？”，下面是叶缘和土块之间的暗缝。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-05",
+          "author": "guest-23fb3e72ce0fa544",
+          "guest": {
+            "name": "momo"
+          },
+          "createdAt": "2026-12-01T09:11:31.484Z",
+          "replyTo": "gsm-20261201091146-b1f41452-04",
+          "text": "给你圈出来了。人家让你猜，你还真趴那儿数了半天啊。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/circle.webp",
+              "kind": "image",
+              "alt": "纸上手写“那你猜我这片底下有几只？”，红笔在“猜”字上绕了几圈。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-01T09:25:39.755Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "e09ab0bc48dd2942f259558b9bf92e7c97ea1aaa50275481b6dce0cc1eefe299",
+      "planDigest": "68a4a4daee5f20f6aa5b858e7e32568343cf945da0adaf178232020890d6e9e6",
+      "posts": [
+        {
+          "id": "gsm-20261201091146-b1f41452-112e39591432",
+          "author": "mango27",
+          "createdAt": "2026-12-01T09:05:50.451Z",
+          "replyTo": null,
+          "text": "蛇放个屁，还能帮上忙。刷到有人连视频带配文一起转，配文里那句我喜欢：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "author": "guest-c2be175c851013f7",
+          "guest": {
+            "name": "路人甲"
+          },
+          "createdAt": "2026-12-01T09:07:11.143Z",
+          "replyTo": null,
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个冒头啊。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-03",
+          "author": "leafback7",
+          "createdAt": "2026-12-01T09:07:41.143Z",
+          "replyTo": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "text": "那你猜我这片底下有几只？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "alt": "一片褐色干叶搭在土块上，叶缘下面留着一道黑缝。",
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-04",
+          "author": "moss9",
+          "createdAt": "2026-12-01T09:10:18.088Z",
+          "replyTo": "gsm-20261201091146-b1f41452-03",
+          "text": "我盯着这条黑缝看了半天。你自己是不是也没瞧见，等着我们替你数呢？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf-screen.webp",
+              "kind": "image",
+              "alt": "叶背居民的回复截图，上面问“那你猜我这片底下有几只？”，下面是叶缘和土块之间的暗缝。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-05",
+          "author": "guest-23fb3e72ce0fa544",
+          "guest": {
+            "name": "momo"
+          },
+          "createdAt": "2026-12-01T09:11:31.484Z",
+          "replyTo": "gsm-20261201091146-b1f41452-04",
+          "text": "圈里那个“猜”看见没？你盯了半天，倒怪人家让你数。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/circle.webp",
+              "kind": "image",
+              "alt": "纸上手写“那你猜我这片底下有几只？”，红笔在“猜”字上绕了几圈。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-01T09:26:30.758Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "e09ab0bc48dd2942f259558b9bf92e7c97ea1aaa50275481b6dce0cc1eefe299",
+      "planDigest": "68a4a4daee5f20f6aa5b858e7e32568343cf945da0adaf178232020890d6e9e6",
+      "posts": [
+        {
+          "id": "gsm-20261201091146-b1f41452-112e39591432",
+          "author": "mango27",
+          "createdAt": "2026-12-01T09:05:50.451Z",
+          "replyTo": null,
+          "text": "蛇放个屁，还能帮上忙。刷到有人连视频带配文一起转，配文里那句我喜欢：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "author": "guest-c2be175c851013f7",
+          "guest": {
+            "name": "路人甲"
+          },
+          "createdAt": "2026-12-01T09:07:11.143Z",
+          "replyTo": null,
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个冒头啊。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-03",
+          "author": "leafback7",
+          "createdAt": "2026-12-01T09:07:41.143Z",
+          "replyTo": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "text": "那你猜我这片底下有几只？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "alt": "一片褐色干叶搭在土块上，叶缘下面留着一道黑缝。",
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-04",
+          "author": "moss9",
+          "createdAt": "2026-12-01T09:10:18.088Z",
+          "replyTo": "gsm-20261201091146-b1f41452-03",
+          "text": "我盯着这条黑缝看了半天。你自己是不是也没瞧见，等着我们替你数呢？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf-screen.webp",
+              "kind": "image",
+              "alt": "叶背居民的回复截图，上面问“那你猜我这片底下有几只？”，下面是叶缘和土块之间的暗缝。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-05",
+          "author": "guest-23fb3e72ce0fa544",
+          "guest": {
+            "name": "momo"
+          },
+          "createdAt": "2026-12-01T09:11:31.484Z",
+          "replyTo": "gsm-20261201091146-b1f41452-04",
+          "text": "圈里那个“猜”看见没？你盯了半天，倒怪人家让你数。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/circle.webp",
+              "kind": "image",
+              "alt": "纸上手写“那你猜我这片底下有几只？”，红笔在“猜”字上绕了几圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-06",
+          "author": "guest-23fb3e72ce0fa544",
+          "guest": {
+            "name": "momo"
+          },
+          "createdAt": "2026-12-01T09:11:38.884Z",
+          "replyTo": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "text": "再说我刚也盯了半天，土块边上那一点，我横看竖看都像条腿。那我就猜一只呗。怎么你多看两眼，还成了给人家白数了？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+              "src": "assets/emotes/gsm/doubt.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-01T09:27:16.699Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "e09ab0bc48dd2942f259558b9bf92e7c97ea1aaa50275481b6dce0cc1eefe299",
+      "planDigest": "68a4a4daee5f20f6aa5b858e7e32568343cf945da0adaf178232020890d6e9e6",
+      "posts": [
+        {
+          "id": "gsm-20261201091146-b1f41452-112e39591432",
+          "author": "mango27",
+          "createdAt": "2026-12-01T09:05:50.451Z",
+          "replyTo": null,
+          "text": "蛇放个屁，还能帮上忙。刷到有人连视频带配文一起转，配文里那句我喜欢：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "author": "guest-c2be175c851013f7",
+          "guest": {
+            "name": "路人甲"
+          },
+          "createdAt": "2026-12-01T09:07:11.143Z",
+          "replyTo": null,
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个冒头啊。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-03",
+          "author": "leafback7",
+          "createdAt": "2026-12-01T09:07:41.143Z",
+          "replyTo": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "text": "那你猜我这片底下有几只？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "alt": "一片褐色干叶搭在土块上，叶缘下面留着一道黑缝。",
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-04",
+          "author": "moss9",
+          "createdAt": "2026-12-01T09:10:18.088Z",
+          "replyTo": "gsm-20261201091146-b1f41452-03",
+          "text": "我盯着这条黑缝看了半天。你自己是不是也没瞧见，等着我们替你数呢？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf-screen.webp",
+              "kind": "image",
+              "alt": "叶背居民的回复截图，上面问“那你猜我这片底下有几只？”，下面是叶缘和土块之间的暗缝。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-05",
+          "author": "guest-23fb3e72ce0fa544",
+          "guest": {
+            "name": "momo"
+          },
+          "createdAt": "2026-12-01T09:11:31.484Z",
+          "replyTo": "gsm-20261201091146-b1f41452-04",
+          "text": "圈里那个“猜”看见没？你盯了半天，倒怪人家让你数。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "src": "posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/circle.webp",
+              "kind": "image",
+              "alt": "纸上手写“那你猜我这片底下有几只？”，红笔在“猜”字上绕了几圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261201091146-b1f41452-06",
+          "author": "guest-23fb3e72ce0fa544",
+          "guest": {
+            "name": "momo"
+          },
+          "createdAt": "2026-12-01T09:11:38.884Z",
+          "replyTo": "gsm-20261201091146-b1f41452-7597d20eaa49",
+          "text": "冒出来一只还不够啊，你还盼着再拱出来几只？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+              "src": "assets/emotes/gsm/huh.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-01T09:28:38.487Z"
+    }
+  ]
+}

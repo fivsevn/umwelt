@@ -1,5 +1,40 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-23fb3e72ce0fa544": {
+    "handle": "guest-23fb3e72ce0fa544",
+    "name": "momo",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-23fb3e72ce0fa544.webp?v=c4197b1129be",
+    "color": "sand"
+  },
+  "moss9": {
+    "handle": "moss9",
+    "name": "阿苔",
+    "bio": "水滴也值得看一会儿。",
+    "avatarImage": "/gsm/assets/avatars/moss9.webp?v=fc1a392905b0",
+    "color": "sand"
+  },
+  "leafback7": {
+    "handle": "leafback7",
+    "name": "叶背居民",
+    "bio": "这片叶子上的路，我蛮熟的。",
+    "avatarImage": "/gsm/assets/avatars/leafback7.webp?v=f8a2a28d808e",
+    "color": "rose"
+  },
+  "guest-c2be175c851013f7": {
+    "handle": "guest-c2be175c851013f7",
+    "name": "路人甲",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-c2be175c851013f7.webp?v=3a99410baa47",
+    "color": "sand"
+  },
+  "mango27": {
+    "handle": "mango27",
+    "name": "小满",
+    "bio": "吃完这口再说。",
+    "avatarImage": "/gsm/assets/avatars/mango27.webp?v=5503ca0b5993",
+    "color": "rose"
+  },
   "guest-31bbf1ff3d0ad13c": {
     "handle": "guest-31bbf1ff3d0ad13c",
     "name": "其他",
@@ -76,13 +111,6 @@ export const profiles = {
     "bio": "",
     "avatarImage": "/gsm/assets/avatars/guest-373f9f8d2108087a.webp?v=f8a2a28d808e",
     "color": "sage"
-  },
-  "moss9": {
-    "handle": "moss9",
-    "name": "阿苔",
-    "bio": "水滴也值得看一会儿。",
-    "avatarImage": "/gsm/assets/avatars/moss9.webp?v=fc1a392905b0",
-    "color": "sand"
   },
   "guest-c390428282307cf5": {
     "handle": "guest-c390428282307cf5",
@@ -167,13 +195,6 @@ export const profiles = {
     "bio": "",
     "avatarImage": "/gsm/assets/avatars/guest-3a0c65f1dc566b39.webp?v=d880f2ec2809",
     "color": "sage"
-  },
-  "leafback7": {
-    "handle": "leafback7",
-    "name": "叶背居民",
-    "bio": "这片叶子上的路，我蛮熟的。",
-    "avatarImage": "/gsm/assets/avatars/leafback7.webp?v=f8a2a28d808e",
-    "color": "rose"
   },
   "guest-925370626f9c878b": {
     "handle": "guest-925370626f9c878b",
@@ -364,13 +385,6 @@ export const profiles = {
     "avatarImage": "/gsm/assets/avatars/guest-046c4971393e13e5.webp?v=05a84418ff61",
     "color": "sage"
   },
-  "mango27": {
-    "handle": "mango27",
-    "name": "小满",
-    "bio": "吃完这口再说。",
-    "avatarImage": "/gsm/assets/avatars/mango27.webp?v=5503ca0b5993",
-    "color": "rose"
-  },
   "guest-1b7a86eeff844f5e": {
     "handle": "guest-1b7a86eeff844f5e",
     "name": "88_",
@@ -478,6 +492,259 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261201091146-b1f41452-06",
+    "date": "2026-12-01T17:11:38.884+08:00",
+    "createdAt": 1796116298884,
+    "author": "guest-23fb3e72ce0fa544",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "冒出来一只还不够啊，你还盼着再拱出来几只？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "冒出来一只还不够啊，你还盼着再拱出来几只？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "冒出来一只还不够啊，你还盼着再拱出来几只？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261201091146-b1f41452-7597d20eaa49"
+  },
+  {
+    "id": "gsm-20261201091146-b1f41452-05",
+    "date": "2026-12-01T17:11:31.484+08:00",
+    "createdAt": 1796116291484,
+    "author": "guest-23fb3e72ce0fa544",
+    "likes": 11,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "圈里那个“猜”看见没？你盯了半天，倒怪人家让你数。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/circle.webp",
+          "alt": "纸上手写“那你猜我这片底下有几只？”，红笔在“猜”字上绕了几圈。",
+          "width": 1152,
+          "height": 384
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "圈里那个“猜”看见没？你盯了半天，倒怪人家让你数。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/circle.webp",
+          "alt": "纸上手写“那你猜我这片底下有几只？”，红笔在“猜”字上绕了几圈。",
+          "width": 1152,
+          "height": 384
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "圈里那个“猜”看见没？你盯了半天，倒怪人家让你数。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/circle.webp",
+          "alt": "纸上手写“那你猜我这片底下有几只？”，红笔在“猜”字上绕了几圈。",
+          "width": 1152,
+          "height": 384
+        }
+      ]
+    },
+    "replyTo": "gsm-20261201091146-b1f41452-04"
+  },
+  {
+    "id": "gsm-20261201091146-b1f41452-04",
+    "date": "2026-12-01T17:10:18.088+08:00",
+    "createdAt": 1796116218088,
+    "author": "moss9",
+    "likes": 20,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我盯着这条黑缝看了半天。你自己是不是也没瞧见，等着我们替你数呢？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf-screen.webp",
+          "alt": "叶背居民的回复截图，上面问“那你猜我这片底下有几只？”，下面是叶缘和土块之间的暗缝。",
+          "width": 590,
+          "height": 400
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我盯着这条黑缝看了半天。你自己是不是也没瞧见，等着我们替你数呢？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf-screen.webp",
+          "alt": "叶背居民的回复截图，上面问“那你猜我这片底下有几只？”，下面是叶缘和土块之间的暗缝。",
+          "width": 590,
+          "height": 400
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我盯着这条黑缝看了半天。你自己是不是也没瞧见，等着我们替你数呢？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf-screen.webp",
+          "alt": "叶背居民的回复截图，上面问“那你猜我这片底下有几只？”，下面是叶缘和土块之间的暗缝。",
+          "width": 590,
+          "height": 400
+        }
+      ]
+    },
+    "replyTo": "gsm-20261201091146-b1f41452-03"
+  },
+  {
+    "id": "gsm-20261201091146-b1f41452-03",
+    "date": "2026-12-01T17:07:41.143+08:00",
+    "createdAt": 1796116061143,
+    "author": "leafback7",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "那你猜我这片底下有几只？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf.webp",
+          "alt": "一片褐色干叶搭在土块上，叶缘下面留着一道黑缝。",
+          "width": 1152,
+          "height": 648
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "那你猜我这片底下有几只？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf.webp",
+          "alt": "一片褐色干叶搭在土块上，叶缘下面留着一道黑缝。",
+          "width": 1152,
+          "height": 648
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "那你猜我这片底下有几只？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261201091146-b1f41452-7597d20eaa49/media/leaf.webp",
+          "alt": "一片褐色干叶搭在土块上，叶缘下面留着一道黑缝。",
+          "width": 1152,
+          "height": 648
+        }
+      ]
+    },
+    "replyTo": "gsm-20261201091146-b1f41452-7597d20eaa49"
+  },
+  {
+    "id": "gsm-20261201091146-b1f41452-7597d20eaa49",
+    "date": "2026-12-01T17:07:11.143+08:00",
+    "createdAt": 1796116031143,
+    "author": "guest-c2be175c851013f7",
+    "likes": 3,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个冒头啊。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个冒头啊。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "窝外头沙沙响，我以为得有好几只虫在闹。等半天，一片干叶子底下拱出来一只鼠妇。就你一个冒头啊。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261201091146-b1f41452-112e39591432",
+    "date": "2026-12-01T17:05:50.451+08:00",
+    "createdAt": 1796115950451,
+    "author": "mango27",
+    "likes": 11,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "蛇放个屁，还能帮上忙。刷到有人连视频带配文一起转，配文里那句我喜欢：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "蛇放个屁，还能帮上忙。刷到有人连视频带配文一起转，配文里那句我喜欢：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "蛇放个屁，还能帮上忙。刷到有人连视频带配文一起转，配文里那句我喜欢：“刚看了个蛇放屁的视频。行，以后我自己放屁，再也没什么不好意思的了。”"
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261130090202-d65e1ebe-04",
     "date": "2026-11-30T16:32:24.822+08:00",
