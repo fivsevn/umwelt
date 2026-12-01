@@ -6,24 +6,18 @@
 
 ```sh
 BASE_URL=http://127.0.0.1:8788 node ophidia/tests/browser/check-local.cjs
-BASE_URL=http://127.0.0.1:8788 node ophidia/tests/browser/check-model-review.cjs
-BASE_URL=http://127.0.0.1:8788 node ophidia/tests/browser/check-pixel-comparison.cjs
 ```
 
 | 脚本 | 覆盖范围 |
 | --- | --- |
-| `check-local.cjs` | 两种浏览器、四种宽高、三语切换、一次完整航程的三次选择、角色姿态、设置、返回与减少动态效果的实时切换 |
-| `check-model-review.cjs` | [模型预览](../art/ophidia-01/preview/model-review.html)的视图、模型图片和来源入口 |
-| `check-pixel-comparison.cjs` | [像素对照](../art/ophidia-01/preview/pixel-style/index.html)的图层、尺寸与显示 |
+| `check-local.cjs` | 两种浏览器、四种宽高、三语切换、当前占位航程的三次选择、角色姿态、设置、返回与减少动态效果的实时切换 |
 
-完整试玩检查没有遍历所有分支组合；修改分支时还需逐条核对受影响路线。网页预览不能替代 Blender 原稿检查。
+试玩检查没有遍历所有分支组合；修改分支时还需逐条核对受影响路线。通过该检查只说明当前占位实现可运行，不代表最终故事或游戏机制已确定。
 
-原稿分卷工具的 11 项检查使用 Python 标准库，不需要浏览器：
+## 本地制作检查
 
-```sh
-python3 -m unittest discover -s ophidia/tests -p 'test_*.py' -v
-```
+Blender 原稿、制作预览、模型与像素对照检查，以及原稿归档工具的检查随仓库外的本地制作包保存。开始工作前先确认作者当前保存的包位置，再按包内说明检查；仓库与 Pages 不再提供旧的模型预览页面或原稿还原入口。
 
-检查覆盖单独还原、逐卷与完整文件校验、本地编辑保护及失败回滚。模型直接打开[Blender 原稿](../art/snakes/boaedon-capensis/README.md)检查，游戏素材通过上述浏览器检查核对。
+迁移或移动制作包时，核对原稿散列、内嵌纹理与相对库链接，并用 Blender 打开场景、角色和组合工程。更新游戏图片时，保留本地原稿检查结果，再通过上述浏览器检查核对导出图片。制作与交付边界见[维护指南](../docs/maintenance.md#本地建模与图片交付)。
 
-本游戏目前没有独立的 Node 测试文件；三个浏览器专项脚本尚未接入 CI。运行 `node tools/check-all.mjs` 检查共享结构，Pages 成品检查另行覆盖游戏入口。
+本游戏目前没有独立的 Node 测试文件；`check-local.cjs` 尚未接入 CI。运行 `node tools/check-all.mjs` 检查共享结构，Pages 成品检查另行覆盖游戏入口。

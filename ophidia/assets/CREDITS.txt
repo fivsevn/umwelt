@@ -1,0 +1,48 @@
+Thermoregulation / 体温调节 — current CG asset sources
+
+The current cabin and snake images are rendered from locally maintained
+Blender models. Scene dimensions, character scale, clothes and staging are
+creative choices. Editable models, full references and production tools are
+kept in the local authoring package; this file accompanies the runtime images.
+
+Knitted hat
+The knitted yarn curves reference Keenan Crane (2023),
+A Simple Parametric Model of Plain-Knit Yarns:
+https://www.cs.cmu.edu/~kmcrane/Projects/Other/YarnCurve.pdf
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+The curve reference is adapted for the project's olive-coloured knitted hat.
+
+Scarf textile
+Poly Wool Herringbone, Poly Haven:
+https://polyhaven.com/a/poly_wool_herringbone
+Photography: colormass. Processing: Rico Cilliers.
+Licence: CC0-1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+https://polyhaven.com/license
+The diffuse, OpenGL normal and roughness maps are packed in the local snake
+model. The Blender shader applies a rust-coloured tint to the measured detail.
+The local authoring package retains the original texture checksums and licence.
+Powered by Poly Haven: https://polyhaven.com/
+
+Ferry cabin references
+The cabin is a fictional dining saloon. Photos and deck plans guide spatial
+relationships; dimensions and hidden spaces are artistic estimates.
+- M/S Aino: dining saloon, aisle, service area and side deck
+  https://ainosaimaa.fi/
+- S/S Suomi: deck plan, circulation and functional areas
+  https://www.paijanne-risteilythilden.fi/media/suomi-1.pdf
+- Blidosundsbolaget: onboard service area
+  https://blidosundsbolaget.se/servering-ombord/
+- Norrskar: booths and table supports
+  https://www.bokabord.se/restaurang/s-s-norrskar
+- Rhone: window frames, armrests and booths
+  https://www.cgn.ch/fr/rhone.html
+Reference photographs remain in the local authoring package and are not
+included in the runtime image assets.
+
+Snake reference
+The current character is based on Boaedon capensis (Brown House Snake),
+with creative adjustments. The four poses depict one snake character.
+Species and narrative source notes are retained at:
+https://github.com/fivsevn/umwelt/blob/main/ophidia/docs/reference/species.md
