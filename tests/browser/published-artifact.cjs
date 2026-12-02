@@ -7,7 +7,7 @@ const output = process.env.QA_OUTPUT || "/tmp/umwelt-artifact-screenshots";
 const routes = [
   ["/", ".desktop-icon"],
   ["/tick/", "#tick"],
-  ["/ophidia/", "#startButton"],
+  ["/ophidia/", ".ticket"],
   ["/gtb/", ".placeholder-icon"],
   ["/gsm/", ".post"],
   ["/gsm/settings/", "#languageButton"],

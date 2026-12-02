@@ -1,418 +1,397 @@
 import {gameTitle, gameDocumentTitle} from '../shared/games.mjs';
-(() => {
-  'use strict';
+import {stories} from './stories.mjs';
 
-  const $ = (id) => document.getElementById(id);
-  const languages = ['zh', 'en', 'ja'];
-  let language = 'zh';
-  try {
-    const saved = localStorage.getItem('umwelt-ophidia-language');
-    const inherited = localStorage.getItem('isopoda-ui-language-v1');
-    if (languages.includes(saved)) language = saved;
-    else if (languages.includes(inherited)) language = inherited;
-  } catch { /* A private window can still play the whole story. */ }
+const $ = id => document.getElementById(id);
+const languages = ['zh', 'en', 'ja'];
+let language = 'zh';
+try {
+  const saved = localStorage.getItem('umwelt-ophidia-language');
+  const inherited = localStorage.getItem('isopoda-ui-language-v1');
+  if (languages.includes(saved)) language = saved;
+  else if (languages.includes(inherited)) language = inherited;
+} catch { /* Language storage is optional. */ }
+const copy = {
+  zh: {error:'图像未能加载。', retry:'重试', next:'继续', restart:'重新开始', home:'返回主页', settings:'设置', language:'语言', tickets:'选择一张票', returnTickets:'返回选票', dialogue:'对话', choices:'选择', you:'你', snake:'蛇'},
+  en: {error:'The images could not load.', retry:'Try again', next:'Continue', restart:'Start again', home:'Home', settings:'Settings', language:'Language', tickets:'Choose a ticket', returnTickets:'Back to the tickets', dialogue:'Conversation', choices:'Choose', you:'YOU', snake:'SNAKE'},
+  ja: {error:'画像を読み込めませんでした。', retry:'再試行', next:'つづく', restart:'最初から', home:'ホームへ', settings:'設定', language:'言語', tickets:'切符を選ぶ', returnTickets:'切符に戻る', dialogue:'会話', choices:'選択', you:'あなた', snake:'蛇'},
+};
+let activeStory = stories[0];
+let started = false;
+let current = null;
+let queue = [];
+let decisions = [];
+let typingTimer = null;
+let typing = false;
+let settingsOpen = false;
+let currentShot = 'main';
+let currentPose = 'normal';
+let imageUrls = {};
+let loadGeneration = 0;
+let retryCount = 0;
+let errorTarget = 'story';
+const loadedImages = new Map();
+const pendingImages = new Map();
+let viewGeneration = 0;
+let viewPending = false;
 
-  const copy = {
-    zh: {
-      title: gameTitle('ophidia', 'zh'), subtitle: '窗边有一个空座位。', start: '坐下', wait: '稍候',
-      loading: '正在靠岸', error: '场景图像未能加载。',
-      retry: '重试', next: '继续', restart: '重新开始', home: '返回主页', settings: '设置', language: '语言', launch: '开始航程',
-      scene: '渡轮的窗边卡座，一条戴着帽子与围巾的蛇', dialogue: '对话', choices: '选择',
-      speakers: { you: '你', snake: '蛇', scene: '窗边', end: '余温' },
-    },
-    en: {
-      title: gameTitle('ophidia', 'en'), subtitle: 'There is a seat by the window.', start: 'Take a seat', wait: 'One moment',
-      loading: 'Coming alongside', error: 'The scene images could not load.',
-      retry: 'Try again', next: 'Continue', restart: 'Start again', home: 'Home', settings: 'Settings', language: 'Language', launch: 'Begin crossing',
-      scene: 'A ferry booth by the window, with a snake wearing a hat and scarf', dialogue: 'Conversation', choices: 'Choose',
-      speakers: { you: 'YOU', snake: 'SNAKE', scene: 'BY THE WINDOW', end: 'AFTERWARMTH' },
-    },
-    ja: {
-      title: gameTitle('ophidia', 'ja'), subtitle: '窓辺に、空いた席がひとつ。', start: '座る', wait: '少しお待ちください',
-      loading: '接岸中', error: '風景の画像を読み込めませんでした。',
-      retry: '再試行', next: 'つづく', restart: '最初から', home: 'ホームへ', settings: '設定', language: '言語', launch: '航程を始める',
-      scene: 'フェリーの窓辺の席。帽子とマフラーをつけた蛇がいる', dialogue: '会話', choices: '選択',
-      speakers: { you: 'あなた', snake: '蛇', scene: '窓辺', end: '余熱' },
-    },
-  };
-
-  // Each choice is remembered in this crossing and changes the following scene.
-  const line = (speaker, pose, zh, en, ja) => ({ speaker, pose, text: { zh, en, ja } });
-  const choice = (speaker, pose, zh, en, ja, options) => ({ ...line(speaker, pose, zh, en, ja), options });
-  const option = (value, zh, en, ja) => ({ value, text: { zh, en, ja } });
-  const story = {
-    opening: [
-      line('scene', 'normal', '玻璃上有一层薄雾。\n渡轮还没有离开岸边。', 'A thin mist covers the glass.\nThe ferry is still beside the quay.', 'ガラスに薄い曇り。\nフェリーはまだ岸にいる。'),
-      line('scene', 'normal', '一条蛇盘在窗边。\n旧围巾搭在它的身上。', 'A snake is coiled by the window.\nAn old scarf lies along its body.', '蛇が窓辺でとぐろを巻いている。\n古いマフラーを身にまとっている。'),
-      line('you', 'curious', '这里有人坐吗？', 'Is this seat taken?', 'ここ、誰か座りますか？'),
-      line('snake', 'curious', '刚才有。', 'Someone did, a moment ago.', 'さっきまで、いた。'),
-      line('you', 'normal', '他去哪儿了？', 'Where did they go?', 'どこへ行ったの？'),
-      line('snake', 'normal', '不知道。\n座垫还记得。', 'I do not know.\nThe cushion remembers.', 'わからない。\n座布団は覚えている。'),
-      line('scene', 'normal', '你坐下。\n座垫的温度慢慢变得难以分辨。', 'You sit down.\nThe warmth in the cushion slowly becomes difficult to place.', 'あなたは座る。\n座布団の温かさの出どころが、だんだんわからなくなる。'),
-      line('you', 'tongue', '你在等开船？', 'Are you waiting for departure?', '出航を待っているの？'),
-      line('snake', 'normal', '等这盏灯暖起来。', 'For this lamp to warm up.', 'この灯りが温まるのを。'),
-      choice('scene', 'normal', '你的杯子还温着。\n蛇靠近桌面较亮的那一小块。', 'Your cup is still warm.\nThe snake rests near the small bright patch on the table.', 'あなたのカップはまだ温かい。\n蛇はテーブルの明るい小さな場所に近づく。', [
-        option('cup', '把杯子挪近一点', 'Move the cup a little closer', 'カップを少し近づける'),
-        option('space', '挪开自己的行李', 'Move your bag aside', '自分の荷物をよける'),
-      ]),
-    ],
-    cup: [
-      line('scene', 'curious', '杯子移动时，留下一圈水。\n蛇把下颌放在那一圈旁边。', 'The cup leaves a ring of water.\nThe snake rests its jaw beside it.', 'カップを動かすと、水の輪が残る。\n蛇はそのそばに顎を置く。'),
-      line('snake', 'normal', '你的水，走得比我们快。', 'Your water travels faster than we do.', 'あなたの水は、私たちより早く進む。'),
-      line('you', 'normal', '它已经到桌子那头了。', 'It has reached the other side of the table.', 'もうテーブルの向こうまで着いた。'),
-    ],
-    space: [
-      line('scene', 'away', '你把行李收到脚边。\n空出来的座位上，有一道斜斜的灯光。', 'You put your bag by your feet.\nA slant of lamplight crosses the cleared seat.', '荷物を足元に置く。\n空いた席を、灯りが斜めに横切る。'),
-      line('snake', 'curious', '这边也可以买票吗？', 'Can this side have a ticket too?', 'こちらの席にも、切符を買える？'),
-      line('you', 'normal', '这张票包含整个位子。', 'The ticket includes the whole seat.', 'この切符で、席ひとつ分だよ。'),
-    ],
-    crossing: [
-      line('scene', 'normal', '窗外的栏杆缓缓往后走。\n船舱里，杯子和蛇都留在原处。', 'The railing outside moves slowly backward.\nInside, the cup and the snake stay where they are.', '窓の外の手すりが、ゆっくり後ろへ進む。\n船内では、カップも蛇も同じ場所にいる。'),
-      line('you', 'curious', '开船了。', 'We are moving.', '動き出した。'),
-      line('snake', 'curious', '我看见了。\n岸边的人正在离开我们。', 'I can see.\nThe people on shore are leaving us.', '見えた。\n岸の人たちが、こちらから離れていく。'),
-      line('scene', 'tongue', '蛇的舌尖在空气里停了片刻。', 'The tip of its tongue pauses in the air.', '舌の先が、空気の中に一瞬とまる。'),
-      line('snake', 'normal', '刚才那个人，带着橘子的味道。', 'The person before you carried the smell of oranges.', 'さっきの人は、みかんの匂いがした。'),
-      line('you', 'normal', '我没有看见他。', 'I did not see them.', '私は、その人を見ていない。'),
-      line('snake', 'curious', '你坐在这里。\n已经遇见一点了。', 'You are sitting here.\nYou have met a little of them.', 'ここに座っている。\nもう、少しは会っている。'),
-      choice('you', 'curious', '水面很灰。\n两边的岸，看起来差不多。', 'The water is grey.\nThe two shores look much alike.', '水面は灰色。\n両岸は、よく似て見える。', [
-        option('destination', '问它要去哪里', 'Ask where it is going', '行き先を聞く'),
-        option('origin', '问它从哪里来', 'Ask where it came from', 'どこから来たか聞く'),
-      ]),
-    ],
-    destination: [
-      line('you', 'curious', '你要去哪一站？', 'Which stop are you going to?', 'どの停留所まで行くの？'),
-      line('snake', 'normal', '有晒得到太阳的墙。\n门底下的缝，不太紧。', 'A wall that catches the sun.\nA gap beneath a door that is not too tight.', '日が当たる壁。\n戸の下の隙間が、狭すぎないところ。'),
-      line('you', 'normal', '地图上恐怕找不到。', 'I doubt it is on the map.', '地図では見つからなそう。'),
-      line('snake', 'tongue', '到了附近，我会知道。', 'When I am close, I will know.', '近くに着けば、わかる。'),
-    ],
-    origin: [
-      line('you', 'curious', '你从哪里来？', 'Where did you come from?', 'どこから来たの？'),
-      line('snake', 'away', '一堆旧砖。\n夏天的时候，缝隙很合适。', 'A pile of old bricks.\nIn summer, the gaps fitted well.', '古いレンガの山。\n夏には、隙間がちょうどよかった。'),
-      line('you', 'normal', '现在呢？', 'And now?', '今は？'),
-      line('snake', 'normal', '砖还在那里。\n合适的季节走了。', 'The bricks are still there.\nThe season that fitted has gone.', 'レンガはまだそこにある。\nちょうどよかった季節が、去った。'),
-    ],
-    cooling: [
-      line('scene', 'normal', '你把手搭在杯壁上。\n温热只剩在掌心下面。', 'You put your hand against the cup.\nA little warmth remains beneath your palm.', 'カップに手を添える。\n手のひらの下にだけ、温かさが残っている。'),
-      line('you', 'curious', '你会觉得冷吗？', 'Do you feel cold?', '寒いと感じる？'),
-      line('snake', 'normal', '会慢下来。\n有些地方，要多待一会。', 'I slow down.\nSome places need a longer stay.', 'ゆっくりになる。\n少し長くいる必要のある場所もある。'),
-      line('you', 'normal', '我冷的时候，会想回家。', 'When I am cold, I want to go home.', '寒いときは、家に帰りたくなる。'),
-      line('snake', 'curious', '你的家，现在也冷吗？', 'Is your home cold right now too?', 'あなたの家も、今は寒い？'),
-      line('scene', 'away', '你想了一会。\n窗上的雾，又厚了一点。', 'You think for a while.\nThe mist on the window grows a little thicker.', '少し考える。\n窓の曇りが、また少し厚くなる。'),
-      choice('scene', 'normal', '围巾的一角落在座位中间。\n它下面的绒布被压得很平。', 'A corner of the scarf lies between you.\nThe velvet beneath it is pressed flat.', 'マフラーの端が、席の真ん中に落ちている。\n下の布は、平たく押されている。', [
-        option('shared', '把围巾铺在中间', 'Spread the scarf between you', 'マフラーを真ん中に広げる'),
-        option('edge', '把围巾放回它身边', 'Fold the scarf back beside it', 'マフラーを蛇のそばに戻す'),
-      ]),
-    ],
-    shared: [
-      line('scene', 'curious', '围巾只占了很窄的一条。\n两边还各有一点空余。', 'The scarf makes a narrow strip.\nThere is still a little room on either side.', 'マフラーは細い帯になる。\n両側にはまだ少し余りがある。'),
-      line('snake', 'normal', '现在，这里有三个地方。', 'Now there are three places here.', 'ここに、場所が三つできた。'),
-      line('you', 'normal', '你的，我的，和这一条。', 'Yours, mine, and this strip.', 'あなたの、私の、それからこの帯。'),
-    ],
-    edge: [
-      line('scene', 'normal', '你把围巾的一角折回去。\n桌边露出一道旧旧的缝。', 'You fold the corner back.\nAn old seam appears beside the table.', 'マフラーの端を折り返す。\nテーブルのそばに、古い縫い目が現れる。'),
-      line('snake', 'curious', '这里原来就有一条线。', 'There was a line here all along.', 'ここには、もともと線があった。'),
-      line('you', 'normal', '有人把两块布缝在一起。', 'Someone sewed two pieces of cloth together.', '誰かが、布を二枚縫い合わせた。'),
-    ],
-    arrival: [
-      line('scene', 'away', '窗外又出现栏杆。\n这次它们慢慢停下来。', 'Railings appear outside again.\nThis time they slowly come to rest.', '窓の外に、また手すり。\n今度は、ゆっくり止まっていく。'),
-      line('you', 'curious', '你要下船吗？', 'Are you getting off?', 'ここで降りる？'),
-      line('snake', 'tongue', '先闻一闻。', 'I will smell first.', 'まず、匂いを確かめる。'),
-    ],
-    finalShared: [
-      line('snake', 'normal', '这里可以再坐一会。', 'We can sit here a little longer.', 'ここで、もう少し座れる。'),
-      line('end', 'normal', '杯子已经凉了。\n围巾中间还留着一条温暖的地方。', 'The cup has cooled.\nA narrow place in the scarf still holds some warmth.', 'カップは冷めた。\nマフラーの真ん中には、まだ細く温かい場所が残っている。'),
-    ],
-    finalCup: [
-      line('snake', 'curious', '谢谢你的杯子。\n下一段，我去找那盏灯。', 'Thank you for your cup.\nFor the next stretch, I will find that lamp.', 'カップをありがとう。\n次の区間は、あの灯りを探す。'),
-      line('end', 'away', '桌上那一圈水慢慢干了。\n你把凉下来的杯子，收回手边。', 'The ring of water slowly dries.\nYou bring the cool cup back beside your hand.', 'テーブルの水の輪が、ゆっくり乾く。\n冷めたカップを、自分の手元へ戻す。'),
-    ],
-    finalSpace: [
-      line('snake', 'away', '那边闻起来，有砖。', 'Over there, I can smell bricks.', '向こうから、レンガの匂いがする。'),
-      line('end', 'away', '它离开后，你没有马上挪回行李。\n空位还暖着。', 'After it leaves, you do not move your bag back straight away.\nThe empty seat is still warm.', '蛇が去っても、荷物はすぐに戻さなかった。\n空いた席には、まだ温かさがある。'),
-    ],
-  };
-
-  let ready = false;
-  let started = false;
-  let current = null;
-  let queue = [];
-  let typingTimer = null;
-  let typing = false;
-  let settingsOpen = false;
-  let decisionCount = 0;
-  let decisions = {};
-  let currentPose = 'normal';
-  let imageUrls = {};
-  let loadGeneration = 0;
-  const assetPaths = {
-    cabin: './assets/cabin.webp',
-    'snake-normal': './assets/snake-normal.webp',
-    'snake-curious': './assets/snake-curious.webp',
-    'snake-away': './assets/snake-away.webp',
-    'snake-tongue': './assets/snake-tongue.webp',
-  };
-  const assetNames = Object.keys(assetPaths);
-
-  function applyLanguage(next) {
-    if (!languages.includes(next)) return;
-    language = next;
-    const ui = copy[language];
-    document.documentElement.lang = { zh: 'zh-CN', en: 'en', ja: 'ja' }[language];
-    document.documentElement.dataset.language = language;
-    document.title = gameDocumentTitle('ophidia', language);
-    $('game').setAttribute('aria-label', ui.title);
-    $('viewport').setAttribute('aria-label', ui.scene);
-    $('dialoguePanel').setAttribute('aria-label', ui.dialogue);
-    $('choices').setAttribute('aria-label', ui.choices);
-    $('launchPanel').setAttribute('aria-label', ui.launch);
-    $('launchSubtitle').textContent = ui.subtitle;
-    $('startButton').textContent = ready ? ui.start : ui.wait;
-    $('loadingStatus').replaceChildren(document.createTextNode(ui.loading), Object.assign(document.createElement('span'), { textContent: '···' }));
-    $('assetErrorText').textContent = ui.error;
-    $('retryButton').textContent = ui.retry;
-    $('continueButton').setAttribute('aria-label', ui.next);
-    $('restartButton').textContent = ui.restart;
-    $('homeLink').textContent = ui.home;
-    $('settingsToggle').title = ui.settings;
-    $('settingsToggle').setAttribute('aria-label', ui.settings);
-    $('settingsMenu').setAttribute('aria-label', ui.settings);
-    $('languageLabel').textContent = ui.language;
-    document.querySelectorAll('.languages button').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.language === language)));
-    try { localStorage.setItem('umwelt-ophidia-language', language); } catch { /* Language storage is optional. */ }
-    if (current) renderCurrent(false);
+function speakerName(speaker) {
+  return activeStory.speakers[speaker]?.[language] || copy[language][speaker];
+}
+for (const [index, story] of stories.entries()) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'ticket';
+  button.dataset.story = story.id;
+  button.setAttribute('aria-keyshortcuts', String(index + 1));
+  button.style.setProperty('--ticket-width', `${story.ticket.width / 360 * 100}%`);
+  const image = document.createElement('img');
+  image.width = story.ticket.width;
+  image.height = story.ticket.height;
+  image.alt = '';
+  image.draggable = false;
+  button.append(image);
+  button.addEventListener('click', () => enterStory(story.id));
+  $('ticketChoices').append(button);
+}
+function applyLanguage(next, updateLine = true) {
+  if (!languages.includes(next)) return;
+  language = next;
+  const ui = copy[language];
+  document.documentElement.lang = {zh:'zh-CN', en:'en', ja:'ja'}[language];
+  document.documentElement.dataset.language = language;
+  document.title = gameDocumentTitle('ophidia', language);
+  $('game').setAttribute('aria-label', gameTitle('ophidia', language));
+  $('viewport').setAttribute('aria-label', started ? activeStory.scene[language] : ui.tickets);
+  $('ticketPanel').setAttribute('aria-label', ui.tickets);
+  $('ticketChoices').setAttribute('aria-label', ui.tickets);
+  $('dialoguePanel').setAttribute('aria-label', ui.dialogue);
+  $('choices').setAttribute('aria-label', ui.choices);
+  $('assetErrorText').textContent = ui.error;
+  $('retryButton').textContent = ui.retry;
+  $('cancelLoadButton').textContent = ui.returnTickets;
+  $('continueButton').setAttribute('aria-label', $('game').dataset.state === 'ending' ? ui.returnTickets : ui.next);
+  $('restartButton').textContent = ui.restart;
+  $('returnTicketsButton').textContent = ui.returnTickets;
+  $('homeLink').textContent = ui.home;
+  $('settingsToggle').title = ui.settings;
+  $('settingsToggle').setAttribute('aria-label', ui.settings);
+  $('settingsMenu').setAttribute('aria-label', ui.settings);
+  $('languageLabel').textContent = ui.language;
+  document.querySelectorAll('.ticket').forEach(button => {
+    const story = stories.find(item => item.id === button.dataset.story);
+    button.setAttribute('aria-label', {zh:`${story.label.zh}票`, en:`${story.label.en} ticket`, ja:`${story.label.ja}の切符`}[language]);
+  });
+  document.querySelectorAll('.languages button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.language === language)));
+  try { localStorage.setItem('umwelt-ophidia-language', language); } catch { /* Optional. */ }
+  if (current && updateLine) renderCurrent(false);
+}
+function imageURL(source, retry = 0) {
+  if (!retry) return source;
+  const url = new URL(source, document.baseURI);
+  url.searchParams.set('retry', String(retry));
+  return url.href;
+}
+function loadImage(source, dimensions, retry = 0, priority = 'high') {
+  const url = imageURL(source, retry);
+  if (loadedImages.has(url)) return Promise.resolve(url);
+  if (pendingImages.has(url)) {
+    const pending = pendingImages.get(url);
+    if (priority === 'high') pending.image.fetchPriority = 'high';
+    return pending.promise;
   }
-
-  function loadImage(name, generation) {
-    return new Promise((resolve, reject) => {
-      const image = new Image();
-      const source = assetPaths[name];
-      const url = generation > 1 ? `${source}${source.includes('?') ? '&' : '?'}retry=${generation}` : source;
-      const timeout = window.setTimeout(() => reject(new Error(`Timed out: ${name}`)), 15000);
-      image.onload = () => {
-        window.clearTimeout(timeout);
-        if (image.naturalWidth !== 360 || image.naturalHeight !== 640) {
-          reject(new Error(`Unexpected scene dimensions: ${name}`));
-          return;
-        }
-        resolve([name, url]);
-      };
-      image.onerror = () => { window.clearTimeout(timeout); reject(new Error(`Could not load: ${name}`)); };
-      image.src = url;
-    });
-  }
-
-  async function loadAssets() {
-    const generation = ++loadGeneration;
-    ready = false;
-    $('startButton').disabled = true;
-    $('startButton').textContent = copy[language].wait;
-    $('loadingStatus').hidden = false;
-    $('assetError').hidden = true;
-    try {
-      const loaded = await Promise.all(assetNames.map((name) => loadImage(name, generation)));
-      if (generation !== loadGeneration) return;
-      imageUrls = Object.fromEntries(loaded);
-      document.querySelector('.cabin').src = imageUrls.cabin;
-      $('snakeImage').src = imageUrls[`snake-${currentPose}`];
-      ready = true;
-      $('startButton').disabled = false;
-      $('startButton').textContent = copy[language].start;
-      $('loadingStatus').hidden = true;
-    } catch (error) {
-      if (generation !== loadGeneration) return;
-      $('loadingStatus').hidden = true;
-      $('assetError').hidden = false;
-      console.warn('[OPHIDIA]', error.message);
-    }
-  }
-
-  function stopTyping() {
-    if (typingTimer !== null) window.clearTimeout(typingTimer);
-    typingTimer = null;
-    typing = false;
-    $('dialoguePanel').classList.remove('is-typing');
-  }
-
-  function finishTyping() {
-    stopTyping();
-    $('dialogueText').textContent = current.text[language];
-    showActions();
-  }
-
-  function setPose(pose) {
-    currentPose = pose;
-    const source = imageUrls[`snake-${pose}`];
-    if (source && $('snakeImage').getAttribute('src') !== source) $('snakeImage').src = source;
-  }
-
-  function showActions() {
-    const isEnding = queue.length === 0 && !current.options && decisionCount === 3;
-    $('continueButton').hidden = Boolean(current.options) || isEnding;
-    $('choices').hidden = !current.options;
-    $('game').dataset.state = isEnding ? 'ending' : current.options ? 'choice' : 'dialogue';
-    $('dialoguePanel').classList.toggle('is-ending', isEnding);
-    $('dialoguePanel').classList.toggle('has-choices', Boolean(current.options));
-    if (current.options) {
-      $('choices').replaceChildren(...current.options.map((item, index) => {
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.className = 'choice-button';
-        button.textContent = item.text[language];
-        button.setAttribute('aria-keyshortcuts', String(index + 1));
-        button.addEventListener('click', () => selectOption(item.value));
-        return button;
-      }));
-    }
-  }
-
-  function renderCurrent(animate = true) {
-    stopTyping();
-    if (!current) return;
-    setPose(current.pose);
-    $('speaker').textContent = copy[language].speakers[current.speaker];
-    $('choices').hidden = true;
-    $('game').dataset.state = 'dialogue';
-    $('continueButton').hidden = false;
-    $('dialoguePanel').classList.remove('is-ending', 'has-choices');
-    $('spokenText').textContent = `${copy[language].speakers[current.speaker]}: ${current.text[language]}`;
-    if (!animate) { finishTyping(); return; }
-    const characters = Array.from(current.text[language]);
-    let index = 0;
-    $('dialogueText').textContent = '';
-    typing = true;
-    $('dialoguePanel').classList.add('is-typing');
-    const nextCharacter = () => {
-      if (!typing) return;
-      index += 1;
-      $('dialogueText').textContent = characters.slice(0, index).join('');
-      if (index >= characters.length) { finishTyping(); return; }
-      const character = characters[index - 1];
-      const delay = /[。！？.!?]/.test(character) ? 190 : language === 'en' ? 21 : 42;
-      typingTimer = window.setTimeout(nextCharacter, delay);
+  const image = new Image();
+  image.fetchPriority = priority;
+  const promise = new Promise((resolve, reject) => {
+    let settled = false;
+    const finish = error => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timeout);
+      image.onload = image.onerror = null;
+      pendingImages.delete(url);
+      if (error) reject(error);
+      else { loadedImages.set(url, image); resolve(url); }
     };
-    nextCharacter();
+    const timeout = setTimeout(() => finish(new Error(`Timed out: ${source}`)), 15000);
+    image.onload = () => finish(image.naturalWidth === dimensions[0] && image.naturalHeight === dimensions[1] ? null : new Error(`Unexpected image dimensions: ${source}`));
+    image.onerror = () => finish(new Error(`Could not load: ${source}`));
+  });
+  pendingImages.set(url, {image, promise});
+  image.src = url;
+  return promise;
+}
+function showError(target, error) {
+  errorTarget = target;
+  console.warn(error.message);
+  setSettingsOpen(false);
+  $('ticketPanel').inert = true;
+  $('dialoguePanel').inert = true;
+  $('loadingStatus').textContent = '';
+  $('assetError').hidden = false;
+  $('game').dataset.state = 'error';
+  $('retryButton').focus({preventScroll:true});
+}
+async function loadTickets(retry = false) {
+  const generation = loadGeneration;
+  try {
+    await Promise.all(stories.map(async story => {
+      const url = await loadImage(story.ticket.src, [story.ticket.width, story.ticket.height], retry ? ++retryCount : 0);
+      $('ticketChoices').querySelector(`[data-story="${story.id}"] img`).src = url;
+    }));
+  } catch (error) {
+    if (generation === loadGeneration && !started) showError('tickets', error);
   }
-
-  function advance() {
-    if (settingsOpen || !started || !current) return;
-    if (typing) { finishTyping(); return; }
-    if (current.options || queue.length === 0) return;
-    current = queue.shift();
-    renderCurrent();
-  }
-
-  function selectOption(value) {
-    if (typing || !current?.options || !current.options.some((item) => item.value === value)) return;
-    decisionCount += 1;
-    if (decisionCount === 1) {
-      decisions.seat = value;
-      queue = [...story[value], ...story.crossing];
-    } else if (decisionCount === 2) {
-      decisions.route = value;
-      queue = [...story[value], ...story.cooling];
-    } else {
-      decisions.scarf = value;
-      const ending = value === 'shared' ? 'finalShared' : decisions.seat === 'cup' ? 'finalCup' : 'finalSpace';
-      // Destination and origin leave a different recollection at the far shore.
-      const recollection = decisions.route === 'destination'
-        ? line('you', 'normal', '岸上的墙，晒到太阳了吗？', 'Do the walls on this shore catch the sun?', 'この岸の壁には、日が当たるかな。')
-        : line('you', 'normal', '这里的砖，大概也有自己的季节。', 'These bricks probably have their own season too.', 'ここのレンガにも、きっと自分の季節がある。');
-      queue = [...story[value], ...story.arrival, recollection, ...story[ending]];
+}
+async function enterStory(id, retry = false) {
+  const story = stories.find(item => item.id === id);
+  if (!story) return;
+  clearStory();
+  activeStory = story;
+  const generation = ++loadGeneration;
+  const attempt = retry ? ++retryCount : 0;
+  $('game').dataset.story = story.id;
+  $('game').dataset.state = 'loading';
+  $('ticketPanel').hidden = false;
+  $('ticketPanel').inert = false;
+  $('assetError').hidden = true;
+  $('loadingStatus').textContent = `${story.loading[language]}···`;
+  document.querySelectorAll('.ticket').forEach(button => button.setAttribute('aria-busy', String(button.dataset.story === id)));
+  history.replaceState(null, '', `#${id}`);
+  try {
+    // The other poses must not hold the first visible frame behind their downloads.
+    const entries = Object.entries(story.assets).flatMap(([shot, poses]) => Object.entries(poses).map(([pose, src]) => [`${shot}/${pose}`, imageURL(src, attempt)]));
+    const first = `${story.opening[0].shot || 'main'}/${story.opening[0].gesture || 'normal'}`;
+    const urls = Object.fromEntries(entries);
+    await loadImage(urls[first], [360, 640]);
+    if (generation !== loadGeneration) return;
+    imageUrls = urls;
+    $('loadingStatus').textContent = '';
+    startStory();
+    // Keep failures local to prefetch. A frame becomes required only when used.
+    for (const [key, url] of entries) {
+      if (key !== first) loadImage(url, [360, 640], 0, 'low').catch(() => {});
     }
-    current = queue.shift();
-    renderCurrent();
+  } catch (error) {
+    if (generation === loadGeneration) showError('story', error);
   }
-
-  function startCrossing() {
-    if (!ready) return;
-    stopTyping();
-    started = true;
-    setSettingsOpen(false);
-    $('dialogueHeading').append($('settingsControl'));
-    $('restartButton').disabled = false;
-    decisionCount = 0;
-    decisions = {};
-    queue = [...story.opening];
-    current = queue.shift();
-    $('launchPanel').hidden = true;
-    $('dialoguePanel').hidden = false;
-    renderCurrent();
+}
+function stopTyping() {
+  clearTimeout(typingTimer);
+  typingTimer = null;
+  typing = false;
+  $('dialoguePanel').classList.remove('is-typing');
+}
+function setView(shot, pose) {
+  currentShot = shot || currentShot;
+  currentPose = pose || currentPose;
+  const source = imageUrls[`${currentShot}/${currentPose}`];
+  if ($('sceneImage').getAttribute('src') !== source) $('sceneImage').src = source;
+  $('sceneImage').dataset.shot = currentShot;
+  $('sceneImage').dataset.pose = currentPose;
+}
+function finishTyping() {
+  stopTyping();
+  if (!current) return;
+  $('dialogueText').textContent = current.text[language];
+  showActions();
+}
+function showActions() {
+  const isEnding = !queue.length && !current.options;
+  $('continueButton').hidden = Boolean(current.options);
+  $('continueButton').setAttribute('aria-label', isEnding ? copy[language].returnTickets : copy[language].next);
+  $('choices').replaceChildren();
+  $('choices').hidden = !current.options;
+  $('dialoguePanel').classList.toggle('has-choices', Boolean(current.options));
+  $('dialoguePanel').classList.toggle('is-ending', isEnding);
+  $('game').dataset.state = isEnding ? 'ending' : current.options ? 'choice' : 'dialogue';
+  for (const [index, option] of (current.options || []).entries()) {
+    const button = document.createElement('button');
+    button.type = 'button'; button.className = 'choice-button';
+    button.textContent = option.text[language];
+    button.setAttribute('aria-keyshortcuts', String(index + 1));
+    button.addEventListener('click', () => selectOption(option.value));
+    $('choices').append(button);
   }
-
-  $('startButton').addEventListener('click', startCrossing);
-  $('restartButton').addEventListener('click', () => {
-    setSettingsOpen(false);
-    stopTyping();
-    started = false;
-    current = null;
-    queue = [];
-    setPose('normal');
-    $('dialoguePanel').hidden = true;
-    $('launchPanel').hidden = false;
-    $('game').dataset.state = 'launch';
-    $('launchHeading').append($('settingsControl'));
-    $('restartButton').disabled = true;
-    $('startButton').focus({ preventScroll: true });
-  });
-  $('continueButton').addEventListener('click', advance);
-  $('retryButton').addEventListener('click', loadAssets);
-  function setSettingsOpen(open, restoreFocus = false) {
-    settingsOpen = open;
-    $('settingsMenu').hidden = !open;
-    $('settingsToggle').setAttribute('aria-expanded', String(open));
-    if (open) document.querySelector('.languages button[aria-pressed="true"]').focus({ preventScroll: true });
-    else if (restoreFocus) $('settingsToggle').focus({ preventScroll: true });
-  }
-  $('settingsToggle').addEventListener('click', () => setSettingsOpen(!settingsOpen, settingsOpen));
-  document.querySelectorAll('.languages button').forEach((button) => button.addEventListener('click', () => applyLanguage(button.dataset.language)));
-  $('viewport').addEventListener('click', (event) => {
-    if (event.target.closest('.settings-control')) return;
-    if (settingsOpen) { setSettingsOpen(false, true); return; }
-    if (event.target.closest('button, a') || !$('assetError').hidden) return;
-    if (started) advance();
-  });
-  document.addEventListener('keydown', (event) => {
-    if (settingsOpen) {
-      if (event.key === 'Escape') { event.preventDefault(); setSettingsOpen(false, true); }
-      return;
+}
+async function renderCurrent(animate = true, retry = false) {
+  stopTyping();
+  if (!current) return false;
+  const line = current;
+  const generation = loadGeneration;
+  const view = ++viewGeneration;
+  const shot = line.shot || currentShot;
+  const pose = line.gesture || currentPose;
+  const key = `${shot}/${pose}`;
+  const source = imageUrls[key];
+  if (retry || !loadedImages.has(source)) {
+    viewPending = true;
+    $('continueButton').hidden = true;
+    $('choices').hidden = true;
+    $('game').dataset.state = 'loading';
+    $('loadingStatus').textContent = `${activeStory.loading[language]}···`;
+    try {
+      const url = await loadImage(source, [360, 640], retry ? ++retryCount : 0);
+      if (generation !== loadGeneration || view !== viewGeneration || current !== line) return false;
+      imageUrls[key] = url;
+    } catch (error) {
+      if (generation === loadGeneration && view === viewGeneration && current === line) {
+        viewPending = false;
+        showError('frame', error);
+      }
+      return false;
     }
-    if (event.altKey || event.ctrlKey || event.metaKey || event.repeat || !$('assetError').hidden) return;
-    const target = event.target;
-    if (target.closest('input, textarea, select, [contenteditable="true"]')) return;
-    if (started && !typing && current?.options && ['1', '2'].includes(event.key)) {
-      const selected = current.options[Number(event.key) - 1];
-      if (selected) { event.preventDefault(); selectOption(selected.value); }
-      return;
-    }
-    if (![' ', 'Enter', 'ArrowRight'].includes(event.key)) return;
-    // Native keyboard activation of controls remains under the browser's control.
-    if (target.closest('button, a') && event.key !== 'ArrowRight') return;
-    event.preventDefault();
-    if (started) advance();
-    else startCrossing();
-  });
-  document.addEventListener('click', (event) => {
-    if (settingsOpen && !$('settingsControl').contains(event.target)) setSettingsOpen(false, true);
-  });
-  for (const eventName of ['selectstart', 'dragstart', 'contextmenu']) {
-    $('game').addEventListener(eventName, (event) => event.preventDefault());
   }
-
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  $('viewport').addEventListener('pointermove', (event) => {
-    if (event.pointerType !== 'mouse' || reducedMotion.matches) return;
-    const bounds = $('viewport').getBoundingClientRect();
-    $('scenery').style.setProperty('--look-x', `${((event.clientX - bounds.left) / bounds.width - .5) * 2}px`);
-    $('scenery').style.setProperty('--look-y', `${((event.clientY - bounds.top) / bounds.height - .5) * 1}px`);
-  });
-  const clearParallax = () => {
-    $('scenery').style.setProperty('--look-x', '0px');
-    $('scenery').style.setProperty('--look-y', '0px');
+  viewPending = false;
+  $('loadingStatus').textContent = '';
+  $('dialoguePanel').inert = false;
+  setView(shot, pose);
+  $('speaker').textContent = speakerName(current.speaker);
+  $('choices').hidden = true;
+  $('continueButton').hidden = false;
+  $('game').dataset.state = 'dialogue';
+  $('dialoguePanel').classList.remove('is-ending', 'has-choices');
+  $('spokenText').textContent = `${speakerName(current.speaker)}: ${current.text[language]}`;
+  if (!animate) { finishTyping(); return true; }
+  const characters = Array.from(current.text[language]);
+  let index = 0;
+  $('dialogueText').textContent = '';
+  typing = true;
+  $('dialoguePanel').classList.add('is-typing');
+  const nextCharacter = () => {
+    if (!typing) return;
+    index += 1;
+    $('dialogueText').textContent = characters.slice(0, index).join('');
+    if (index >= characters.length) { finishTyping(); return; }
+    const delay = /[。！？.!?]/.test(characters[index - 1]) ? 190 : language === 'en' ? 21 : 42;
+    typingTimer = setTimeout(nextCharacter, delay);
   };
-  $('viewport').addEventListener('pointerleave', clearParallax);
-  reducedMotion.addEventListener?.('change', clearParallax);
-
-  $('game').dataset.state = 'launch';
+  nextCharacter();
+  return true;
+}
+function advance() {
+  if (settingsOpen || viewPending || !started || !current) return;
+  if (typing) { finishTyping(); return; }
+  if (current.options) return;
+  if (!queue.length) { returnToTickets(); return; }
+  current = queue.shift();
+  renderCurrent();
+}
+function selectOption(value) {
+  if (settingsOpen || viewPending || typing || !current?.options?.some(option => option.value === value)) return;
+  decisions.push(value);
+  queue = activeStory.resolveChoice(value, decisions);
+  current = queue.shift();
+  renderCurrent();
+}
+function startStory() {
+  stopTyping();
+  setSettingsOpen(false);
+  started = true;
+  currentShot = 'main'; currentPose = 'normal';
+  decisions = [];
+  queue = [...activeStory.opening];
+  current = queue.shift();
+  $('ticketPanel').hidden = true;
+  $('scenery').hidden = false;
+  $('glassShade').hidden = false;
+  $('dialoguePanel').hidden = false;
+  applyLanguage(language, false);
+  renderCurrent().then(visible => {
+    if (visible) $('continueButton').focus({preventScroll:true});
+  });
+}
+function clearStory() {
+  stopTyping(); setSettingsOpen(false);
+  ++viewGeneration; viewPending = false; imageUrls = {};
+  started = false; current = null; queue = []; decisions = [];
+  currentShot = 'main'; currentPose = 'normal';
+  $('scenery').hidden = true; $('glassShade').hidden = true;
+  $('spokenText').textContent = ''; $('dialogueText').textContent = '';
+  $('choices').replaceChildren(); $('choices').hidden = true;
+  $('dialoguePanel').hidden = true;
+  $('dialoguePanel').inert = false;
+}
+function returnToTickets(focus = true, reloadTickets = true) {
+  ++loadGeneration; clearStory();
+  $('game').dataset.state = 'tickets'; delete $('game').dataset.story;
+  $('ticketPanel').hidden = false; $('ticketPanel').inert = false;
+  $('assetError').hidden = true; $('loadingStatus').textContent = '';
+  document.querySelectorAll('.ticket').forEach(button => button.setAttribute('aria-busy', 'false'));
+  history.replaceState(null, '', location.pathname + location.search);
   applyLanguage(language);
-  loadAssets();
-})();
+  if (reloadTickets) loadTickets();
+  if (focus) $('ticketChoices').querySelector(`[data-story="${activeStory.id}"]`).focus({preventScroll:true});
+}
+function setSettingsOpen(open, restoreFocus = false) {
+  settingsOpen = open;
+  $('settingsMenu').hidden = !open;
+  $('settingsToggle').setAttribute('aria-expanded', String(open));
+  if (open) document.querySelector('.languages button[aria-pressed="true"]').focus({preventScroll:true});
+  else if (restoreFocus) $('settingsToggle').focus({preventScroll:true});
+}
+$('restartButton').addEventListener('click', startStory);
+$('returnTicketsButton').addEventListener('click', () => returnToTickets());
+$('continueButton').addEventListener('click', advance);
+$('cancelLoadButton').addEventListener('click', () => returnToTickets(true, errorTarget !== 'tickets'));
+$('retryButton').addEventListener('click', () => {
+  if (errorTarget === 'tickets') {
+    ++loadGeneration; $('ticketPanel').inert = false; $('assetError').hidden = true;
+    $('game').dataset.state = 'tickets'; loadTickets(true);
+    $('ticketChoices').querySelector('button').focus({preventScroll:true});
+  } else if (errorTarget === 'frame') {
+    $('assetError').hidden = true;
+    $('dialoguePanel').inert = false;
+    renderCurrent(true, true).then(visible => {
+      if (visible) $('continueButton').focus({preventScroll:true});
+    });
+  } else enterStory(activeStory.id, true);
+});
+$('settingsToggle').addEventListener('click', () => setSettingsOpen(!settingsOpen, settingsOpen));
+document.querySelectorAll('.languages button').forEach(button => button.addEventListener('click', () => applyLanguage(button.dataset.language)));
+$('viewport').addEventListener('click', event => {
+  if (event.target.closest('.settings-control')) return;
+  if (settingsOpen) { setSettingsOpen(false, true); return; }
+  if (event.target.closest('button, a') || !$('assetError').hidden) return;
+  if (started) advance();
+});
+document.addEventListener('keydown', event => {
+  if (settingsOpen) {
+    if (event.key === 'Escape') { event.preventDefault(); setSettingsOpen(false, true); }
+    if (event.key === 'Tab') {
+      const controls = [...$('settingsMenu').querySelectorAll('button:not(:disabled), a')];
+      const index = controls.indexOf(document.activeElement);
+      const next = (index + (event.shiftKey ? -1 : 1) + controls.length) % controls.length;
+      event.preventDefault(); controls[next].focus({preventScroll:true});
+    }
+    return;
+  }
+  if (event.altKey || event.ctrlKey || event.metaKey || event.repeat || !$('assetError').hidden) return;
+  if (event.target.closest('input, textarea, select, [contenteditable="true"]')) return;
+  if (event.key === 'Escape' && viewPending) { event.preventDefault(); returnToTickets(); return; }
+  if (!started) {
+    if (['1', '2', '3'].includes(event.key)) { event.preventDefault(); enterStory(stories[Number(event.key) - 1].id); }
+    else if (event.key === 'Escape' && $('game').dataset.state === 'loading') { event.preventDefault(); returnToTickets(); }
+    return;
+  }
+  if (!typing && current?.options && ['1', '2'].includes(event.key)) {
+    const selected = current.options[Number(event.key) - 1];
+    if (selected) { event.preventDefault(); selectOption(selected.value); }
+    return;
+  }
+  if (![' ', 'Enter', 'ArrowRight'].includes(event.key)) return;
+  if (event.target.closest('button, a') && event.key !== 'ArrowRight') return;
+  event.preventDefault(); advance();
+});
+document.addEventListener('click', event => {
+  if (settingsOpen && !$('settingsControl').contains(event.target)) setSettingsOpen(false, true);
+});
+for (const eventName of ['selectstart', 'dragstart', 'contextmenu']) $('game').addEventListener(eventName, event => event.preventDefault());
+window.addEventListener('hashchange', () => {
+  const story = stories.find(item => `#${item.id}` === location.hash);
+  if (story) enterStory(story.id);
+  else returnToTickets();
+});
+const initialStory = stories.find(story => `#${story.id}` === location.hash);
+applyLanguage(language);
+if (initialStory) { loadTickets(); enterStory(initialStory.id); }
+else returnToTickets(false);

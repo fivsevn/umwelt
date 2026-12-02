@@ -26,8 +26,8 @@ UMWELT 由一个主页和各自独立的小游戏目录组成。主页汇集游�
 | 工作 | 入口 |
 | --- | --- |
 | 修改花农时代模型、贴图与画面 | [原稿](rooftop/art/README.md)、[像素管线](rooftop/docs/pixel-style.md)、[固定视觉测试](rooftop/docs/scene-review.md) |
-| 修改体温调节模型与图层 | [本地建模与图片交付](ophidia/docs/maintenance.md#本地建模与图片交付)、[运行检查](ophidia/tests/README.md) |
-| 深化对白与资料 | [花农时代手帐](rooftop/docs/notebook.md)、[体温调节内容](ophidia/docs/maintenance.md)、[等足目内容地图](isopoda/docs/content-map.md) |
+| 修改体温调节画面与对白 | [游戏开发说明](ophidia/docs/README.md)、[运行检查](ophidia/tests/README.md) |
+| 深化对白与资料 | [花农时代手帐](rooftop/docs/notebook.md)、[体温调节内容](ophidia/docs/README.md#故事数据)、[等足目内容地图](isopoda/docs/content-map.md) |
 | 扩充物件或场景 | [花农时代承放](rooftop/docs/placement.md)、[等足目扩展流程](isopoda/docs/expansion-guide.md) |
 | 管理爬爬在线用户与帖子 | [守宫资料](gsm/users/README.md)、[更新入口](gsm/docs/README.md)、[发帖与归档](gsm/docs/publishing.md)、[检查说明](gsm/tests/README.md) |
 | 修改共享功能或发布 | [共享音频](docs/audio.md)、[测试导航](tests/README.md)、[验证与发布](docs/deployment.md) |
