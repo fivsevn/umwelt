@@ -1,0 +1,1324 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261202085814-264f1ed6",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒是想看看那张水龙脸。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-02T09:01:44.824Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-02T09:02:51.898Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴，现在趴哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-02T09:04:18.002Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴。现在这一面，我挪哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-02T09:05:32.230Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴。现在这一面，我挪哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "author": "guest-60ed326b984a7b27",
+          "guest": {
+            "name": "慢半步"
+          },
+          "createdAt": "2026-12-02T08:11:14.375Z",
+          "replyTo": null,
+          "text": "树皮上有个浅坑，下巴搁进去刚刚好。可我这么趴着，眼前就一面墙。刚才掉头试了试，坑边硌着下巴，我又转回来看墙了。",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-02T09:06:56.164Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴。现在这一面，我挪哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "author": "guest-60ed326b984a7b27",
+          "guest": {
+            "name": "慢半步"
+          },
+          "createdAt": "2026-12-02T08:11:14.375Z",
+          "replyTo": null,
+          "text": "墙上有块白斑，越看越像只脚，四个趾头。我扭头看了眼别处，再回来看，咦，那只脚哪儿去了？",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-02T09:08:32.022Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴。现在这一面，我挪哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "author": "guest-60ed326b984a7b27",
+          "guest": {
+            "name": "慢半步"
+          },
+          "createdAt": "2026-12-02T08:11:14.375Z",
+          "replyTo": null,
+          "text": "墙上有块白斑，越看越像只脚，四个趾头。我扭头看了眼别处，再回来看，咦，那只脚哪儿去了？",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-f951a686aa29",
+          "author": "guest-2e870a869430e4e1",
+          "guest": {
+            "name": "Jun"
+          },
+          "createdAt": "2026-12-02T08:55:04.072Z",
+          "replyTo": null,
+          "text": "刚读到一条帖子，录音的人说他们到了班加罗尔，跟普里扬卡·斯瓦米聊得特别尽兴。她研究两栖爬行动物，也做保护、教学和科普。这回聊了眼镜王蛇、蝰蛇，还聊了她在野外怎么工作。我最想听她讲野外那段！\n\n配图取自维基共享资源，均转为 WebP。马拉巴尔蝮蛇：L. Shyamal（CC BY-SA 2.5）。眼镜王蛇：Anand Titus 和 Geeta N Pereira 摄，Michael Allen Smith 发布（CC BY-SA 2.0）。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/viper.webp",
+              "alt": "棕色的马拉巴尔蝮蛇盘在湿叶与苔藓之间，头朝右。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/cobra.webp",
+              "alt": "眼镜王蛇在泥地上抬起前身，颈部展开，黑色的身体向后盘绕。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-02T09:09:35.601Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴。现在这一面，我挪哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "author": "guest-60ed326b984a7b27",
+          "guest": {
+            "name": "慢半步"
+          },
+          "createdAt": "2026-12-02T08:11:14.375Z",
+          "replyTo": null,
+          "text": "墙上有块白斑，越看越像只脚，四个趾头。我扭头看了眼别处，再回来看，咦，那只脚哪儿去了？",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-f951a686aa29",
+          "author": "guest-2e870a869430e4e1",
+          "guest": {
+            "name": "Jun"
+          },
+          "createdAt": "2026-12-02T08:55:04.072Z",
+          "replyTo": null,
+          "text": "录音的人说，他们在班加罗尔跟普里扬卡·斯瓦米聊得特别尽兴。她研究两栖爬行动物，也做保护、教学和科普。这回聊了眼镜王蛇、蝰蛇，还聊了她在野外怎么工作。我最想听她讲野外那段！\n\n配图取自维基共享资源，均转为 WebP。马拉巴尔蝮蛇：L. Shyamal（CC BY-SA 2.5）。眼镜王蛇：Anand Titus 和 Geeta N Pereira 摄，Michael Allen Smith 发布（CC BY-SA 2.0）。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/viper.webp",
+              "alt": "棕色的马拉巴尔蝮蛇盘在湿叶与苔藓之间，头朝右。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/cobra.webp",
+              "alt": "眼镜王蛇在泥地上抬起前身，颈部展开，黑色的身体向后盘绕。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-02T09:10:49.026Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴。现在这一面，我挪哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "author": "guest-60ed326b984a7b27",
+          "guest": {
+            "name": "慢半步"
+          },
+          "createdAt": "2026-12-02T08:11:14.375Z",
+          "replyTo": null,
+          "text": "墙上有块白斑，越看越像只脚，四个趾头。我扭头看了眼别处，再回来看，咦，那只脚哪儿去了？",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-f951a686aa29",
+          "author": "guest-2e870a869430e4e1",
+          "guest": {
+            "name": "Jun"
+          },
+          "createdAt": "2026-12-02T08:55:04.072Z",
+          "replyTo": null,
+          "text": "录音的人说，他们在班加罗尔跟普里扬卡·斯瓦米聊得特别尽兴。她研究两栖爬行动物，也做保护、教学和科普。这回聊了眼镜王蛇、蝰蛇，还聊了她在野外怎么工作。我最想听她讲野外那段！\n\n配图取自维基共享资源，均转为 WebP。马拉巴尔蝮蛇：L. Shyamal（CC BY-SA 2.5）。眼镜王蛇：Anand Titus 和 Geeta N Pereira 摄，Michael Allen Smith 发布（CC BY-SA 2.0）。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/viper.webp",
+              "alt": "棕色的马拉巴尔蝮蛇盘在湿叶与苔藓之间，头朝右。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/cobra.webp",
+              "alt": "眼镜王蛇在泥地上抬起前身，颈部展开，黑色的身体向后盘绕。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-05",
+          "author": "guest-28ca53613c9233ab",
+          "guest": {
+            "name": "路过"
+          },
+          "createdAt": "2026-12-02T06:57:34.212Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "text": "我也想在昨晚那地方多赖一会儿。我那截树皮今天给靠墙竖起来了，下巴搭哪里，搭墙上吗。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-02T09:18:21.808Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴。现在这一面，我挪哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "author": "guest-60ed326b984a7b27",
+          "guest": {
+            "name": "慢半步"
+          },
+          "createdAt": "2026-12-02T08:11:14.375Z",
+          "replyTo": null,
+          "text": "墙上有块白斑，越看越像只脚，四个趾头。我扭头看了眼别处，再回来看，咦，那只脚哪儿去了？",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-f951a686aa29",
+          "author": "guest-2e870a869430e4e1",
+          "guest": {
+            "name": "Jun"
+          },
+          "createdAt": "2026-12-02T08:55:04.072Z",
+          "replyTo": null,
+          "text": "录音的人说，他们在班加罗尔跟普里扬卡·斯瓦米聊得特别尽兴。她研究两栖爬行动物，也做保护、教学和科普。这回聊了眼镜王蛇、蝰蛇，还聊了她在野外怎么工作。我最想听她讲野外那段！\n\n配图取自维基共享资源，均转为 WebP。马拉巴尔蝮蛇：L. Shyamal（CC BY-SA 2.5）。眼镜王蛇：Anand Titus 和 Geeta N Pereira 摄，Michael Allen Smith 发布（CC BY-SA 2.0）。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/viper.webp",
+              "alt": "棕色的马拉巴尔蝮蛇盘在湿叶与苔藓之间，头朝右。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/cobra.webp",
+              "alt": "眼镜王蛇在泥地上抬起前身，颈部展开，黑色的身体向后盘绕。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-05",
+          "author": "guest-28ca53613c9233ab",
+          "guest": {
+            "name": "路过"
+          },
+          "createdAt": "2026-12-02T06:57:34.212Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "text": "我那截树皮今天给靠墙竖起来了。下巴搭哪儿，搭墙上吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-02T09:19:38.837Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴。现在这一面，我挪哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "author": "guest-60ed326b984a7b27",
+          "guest": {
+            "name": "慢半步"
+          },
+          "createdAt": "2026-12-02T08:11:14.375Z",
+          "replyTo": null,
+          "text": "墙上有块白斑，越看越像只脚，四个趾头。我扭头看了眼别处，再回来看，咦，那只脚哪儿去了？",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-f951a686aa29",
+          "author": "guest-2e870a869430e4e1",
+          "guest": {
+            "name": "Jun"
+          },
+          "createdAt": "2026-12-02T08:55:04.072Z",
+          "replyTo": null,
+          "text": "录音的人说，他们在班加罗尔跟普里扬卡·斯瓦米聊得特别尽兴。她研究两栖爬行动物，也做保护、教学和科普。这回聊了眼镜王蛇、蝰蛇，还聊了她在野外怎么工作。我最想听她讲野外那段！\n\n配图取自维基共享资源，均转为 WebP。马拉巴尔蝮蛇：L. Shyamal（CC BY-SA 2.5）。眼镜王蛇：Anand Titus 和 Geeta N Pereira 摄，Michael Allen Smith 发布（CC BY-SA 2.0）。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/viper.webp",
+              "alt": "棕色的马拉巴尔蝮蛇盘在湿叶与苔藓之间，头朝右。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/cobra.webp",
+              "alt": "眼镜王蛇在泥地上抬起前身，颈部展开，黑色的身体向后盘绕。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-05",
+          "author": "guest-28ca53613c9233ab",
+          "guest": {
+            "name": "路过"
+          },
+          "createdAt": "2026-12-02T06:57:34.212Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "text": "我那截树皮今天给靠墙竖起来了。下巴搭哪儿，搭墙上吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-06",
+          "author": "guest-76674fdb99db51fb",
+          "guest": {
+            "name": "拾柒"
+          },
+          "createdAt": "2026-12-02T08:11:47.375Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "text": "那块白斑还在，只是你找不着那四个趾头了？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-02T09:20:44.657Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴。现在这一面，我挪哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "author": "guest-60ed326b984a7b27",
+          "guest": {
+            "name": "慢半步"
+          },
+          "createdAt": "2026-12-02T08:11:14.375Z",
+          "replyTo": null,
+          "text": "墙上有块白斑，越看越像只脚，四个趾头。我扭头看了眼别处，再回来看，咦，那只脚哪儿去了？",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-f951a686aa29",
+          "author": "guest-2e870a869430e4e1",
+          "guest": {
+            "name": "Jun"
+          },
+          "createdAt": "2026-12-02T08:55:04.072Z",
+          "replyTo": null,
+          "text": "录音的人说，他们在班加罗尔跟普里扬卡·斯瓦米聊得特别尽兴。她研究两栖爬行动物，也做保护、教学和科普。这回聊了眼镜王蛇、蝰蛇，还聊了她在野外怎么工作。我最想听她讲野外那段！\n\n配图取自维基共享资源，均转为 WebP。马拉巴尔蝮蛇：L. Shyamal（CC BY-SA 2.5）。眼镜王蛇：Anand Titus 和 Geeta N Pereira 摄，Michael Allen Smith 发布（CC BY-SA 2.0）。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/viper.webp",
+              "alt": "棕色的马拉巴尔蝮蛇盘在湿叶与苔藓之间，头朝右。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/cobra.webp",
+              "alt": "眼镜王蛇在泥地上抬起前身，颈部展开，黑色的身体向后盘绕。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-05",
+          "author": "guest-28ca53613c9233ab",
+          "guest": {
+            "name": "路过"
+          },
+          "createdAt": "2026-12-02T06:57:34.212Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "text": "我那截树皮今天给靠墙竖起来了。下巴搭哪儿，搭墙上吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-06",
+          "author": "guest-76674fdb99db51fb",
+          "guest": {
+            "name": "拾柒"
+          },
+          "createdAt": "2026-12-02T08:11:47.375Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "text": "那块白斑还在，只是你找不着那四个趾头了？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-02T09:21:55.217Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴。现在这一面，我挪哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "author": "guest-60ed326b984a7b27",
+          "guest": {
+            "name": "慢半步"
+          },
+          "createdAt": "2026-12-02T08:11:14.375Z",
+          "replyTo": null,
+          "text": "墙上有块白斑，越看越像只脚，四个趾头。我扭头看了眼别处，再回来看，咦，那只脚哪儿去了？",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-f951a686aa29",
+          "author": "guest-2e870a869430e4e1",
+          "guest": {
+            "name": "Jun"
+          },
+          "createdAt": "2026-12-02T08:55:04.072Z",
+          "replyTo": null,
+          "text": "录音的人说，他们在班加罗尔跟普里扬卡·斯瓦米聊得特别尽兴。她研究两栖爬行动物，也做保护、教学和科普。这回聊了眼镜王蛇、蝰蛇，还聊了她在野外怎么工作。我最想听她讲野外那段！\n\n配图取自维基共享资源，均转为 WebP。马拉巴尔蝮蛇：L. Shyamal（CC BY-SA 2.5）。眼镜王蛇：Anand Titus 和 Geeta N Pereira 摄，Michael Allen Smith 发布（CC BY-SA 2.0）。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/viper.webp",
+              "alt": "棕色的马拉巴尔蝮蛇盘在湿叶与苔藓之间，头朝右。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/cobra.webp",
+              "alt": "眼镜王蛇在泥地上抬起前身，颈部展开，黑色的身体向后盘绕。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-05",
+          "author": "guest-28ca53613c9233ab",
+          "guest": {
+            "name": "路过"
+          },
+          "createdAt": "2026-12-02T06:57:34.212Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "text": "我那截树皮今天给靠墙竖起来了。下巴搭哪儿，搭墙上吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-06",
+          "author": "guest-76674fdb99db51fb",
+          "guest": {
+            "name": "拾柒"
+          },
+          "createdAt": "2026-12-02T08:11:47.375Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "text": "那块白斑还在，只是你找不着那四个趾头了？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-07",
+          "author": "guest-3f71e129c8461a62",
+          "guest": {
+            "name": "晴"
+          },
+          "createdAt": "2026-12-02T08:18:32.000Z",
+          "replyTo": "gsm-20261201091146-b1f41452-05",
+          "text": "行行行，我猜两只。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-02T09:28:02.293Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴。现在这一面，我挪哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "author": "guest-60ed326b984a7b27",
+          "guest": {
+            "name": "慢半步"
+          },
+          "createdAt": "2026-12-02T08:11:14.375Z",
+          "replyTo": null,
+          "text": "墙上有块白斑，越看越像只脚，四个趾头。我扭头看了眼别处，再回来看，咦，那只脚哪儿去了？",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-f951a686aa29",
+          "author": "guest-2e870a869430e4e1",
+          "guest": {
+            "name": "Jun"
+          },
+          "createdAt": "2026-12-02T08:55:04.072Z",
+          "replyTo": null,
+          "text": "录音的人说，他们在班加罗尔跟普里扬卡·斯瓦米聊得特别尽兴。她研究两栖爬行动物，也做保护、教学和科普。这回聊了眼镜王蛇、蝰蛇，还聊了她在野外怎么工作。我最想听她讲野外那段！\n\n配图取自维基共享资源，均转为 WebP。马拉巴尔蝮蛇：L. Shyamal（CC BY-SA 2.5）。眼镜王蛇：Anand Titus 和 Geeta N Pereira 摄，Michael Allen Smith 发布（CC BY-SA 2.0）。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/viper.webp",
+              "alt": "棕色的马拉巴尔蝮蛇盘在湿叶与苔藓之间，头朝右。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/cobra.webp",
+              "alt": "眼镜王蛇在泥地上抬起前身，颈部展开，黑色的身体向后盘绕。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-05",
+          "author": "guest-28ca53613c9233ab",
+          "guest": {
+            "name": "路过"
+          },
+          "createdAt": "2026-12-02T06:57:34.212Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "text": "我那截树皮今天给靠墙竖起来了。下巴搭哪儿，搭墙上吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-06",
+          "author": "guest-76674fdb99db51fb",
+          "guest": {
+            "name": "拾柒"
+          },
+          "createdAt": "2026-12-02T08:11:47.375Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "text": "那块白斑还在，只是你找不着那四个趾头了？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-07",
+          "author": "guest-3f71e129c8461a62",
+          "guest": {
+            "name": "晴"
+          },
+          "createdAt": "2026-12-02T08:18:32.000Z",
+          "replyTo": "gsm-20261201091146-b1f41452-05",
+          "text": "行行行，我猜两只。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-02T09:28:59.508Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴。现在这一面，我挪哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "author": "guest-60ed326b984a7b27",
+          "guest": {
+            "name": "慢半步"
+          },
+          "createdAt": "2026-12-02T08:11:14.375Z",
+          "replyTo": null,
+          "text": "墙上有块白斑，越看越像只脚，四个趾头。我扭头看了眼别处，再回来看，咦，那只脚哪儿去了？",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-f951a686aa29",
+          "author": "guest-2e870a869430e4e1",
+          "guest": {
+            "name": "Jun"
+          },
+          "createdAt": "2026-12-02T08:55:04.072Z",
+          "replyTo": null,
+          "text": "录音的人说，他们在班加罗尔跟普里扬卡·斯瓦米聊得特别尽兴。她研究两栖爬行动物，也做保护、教学和科普。这回聊了眼镜王蛇、蝰蛇，还聊了她在野外怎么工作。我最想听她讲野外那段！\n\n配图取自维基共享资源，均转为 WebP。马拉巴尔蝮蛇：L. Shyamal（CC BY-SA 2.5）。眼镜王蛇：Anand Titus 和 Geeta N Pereira 摄，Michael Allen Smith 发布（CC BY-SA 2.0）。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/viper.webp",
+              "alt": "棕色的马拉巴尔蝮蛇盘在湿叶与苔藓之间，头朝右。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/cobra.webp",
+              "alt": "眼镜王蛇在泥地上抬起前身，颈部展开，黑色的身体向后盘绕。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-05",
+          "author": "guest-28ca53613c9233ab",
+          "guest": {
+            "name": "路过"
+          },
+          "createdAt": "2026-12-02T06:57:34.212Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "text": "我那截树皮今天给靠墙竖起来了。下巴搭哪儿，搭墙上吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-06",
+          "author": "guest-76674fdb99db51fb",
+          "guest": {
+            "name": "拾柒"
+          },
+          "createdAt": "2026-12-02T08:11:47.375Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "text": "那块白斑还在，只是你找不着那四个趾头了？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-07",
+          "author": "guest-3f71e129c8461a62",
+          "guest": {
+            "name": "晴"
+          },
+          "createdAt": "2026-12-02T08:18:32.000Z",
+          "replyTo": "gsm-20261201091146-b1f41452-05",
+          "text": "行行行，我猜两只。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-08",
+          "author": "guest-91df76503262f801",
+          "guest": {
+            "name": "Ryo"
+          },
+          "createdAt": "2026-12-02T08:22:18.000Z",
+          "replyTo": "gsm-20261130090202-d65e1ebe-04",
+          "text": "偏偏挂在叶尖上，看着张嘴就能接住。行了，本来光楼主喝不着，现在我也馋了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-02T09:30:13.955Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "94bf3451df9aae539a89187039e6c2e840ce4ad865f4713f0dd492fde254e336",
+      "planDigest": "bf1fa637076e299aca917cd863bb0822ba1485f2aa425f47f4e6458e54b7ddeb",
+      "posts": [
+        {
+          "id": "gsm-20261202085814-264f1ed6-e88e7b66764e",
+          "author": "guest-5dea54015689e4af",
+          "guest": {
+            "name": "南"
+          },
+          "createdAt": "2026-12-02T05:36:55.144Z",
+          "replyTo": null,
+          "text": "刷到个作者发自己的《澳洲水龙肖像》，说还有各种印刷品和小玩意儿。我倒想看看原作里那张水龙脸。底下这张是示意图。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-e88e7b66764e/media/dragon.webp",
+              "alt": "澳洲水龙示意图。铅笔勾出侧脸、耳孔和颈背的尖鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "author": "guest-edd1dca26f76b608",
+          "guest": {
+            "name": "点点"
+          },
+          "createdAt": "2026-12-02T05:50:18.212Z",
+          "replyTo": null,
+          "text": "我常趴的那块石头给翻了个面。原先有个小窝，刚好能搁下巴。现在这一面，我挪哪儿脑袋都歪着。早知道昨晚在上头多赖一会儿。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "author": "guest-60ed326b984a7b27",
+          "guest": {
+            "name": "慢半步"
+          },
+          "createdAt": "2026-12-02T08:11:14.375Z",
+          "replyTo": null,
+          "text": "墙上有块白斑，越看越像只脚，四个趾头。我扭头看了眼别处，再回来看，咦，那只脚哪儿去了？",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-f951a686aa29",
+          "author": "guest-2e870a869430e4e1",
+          "guest": {
+            "name": "Jun"
+          },
+          "createdAt": "2026-12-02T08:55:04.072Z",
+          "replyTo": null,
+          "text": "录音的人说，他们在班加罗尔跟普里扬卡·斯瓦米聊得特别尽兴。她研究两栖爬行动物，也做保护、教学和科普。这回聊了眼镜王蛇、蝰蛇，还聊了她在野外怎么工作。我最想听她讲野外那段！\n\n配图取自维基共享资源，均转为 WebP。马拉巴尔蝮蛇：L. Shyamal（CC BY-SA 2.5）。眼镜王蛇：Anand Titus 和 Geeta N Pereira 摄，Michael Allen Smith 发布（CC BY-SA 2.0）。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/viper.webp",
+              "alt": "棕色的马拉巴尔蝮蛇盘在湿叶与苔藓之间，头朝右。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261202085814-264f1ed6-f951a686aa29/media/cobra.webp",
+              "alt": "眼镜王蛇在泥地上抬起前身，颈部展开，黑色的身体向后盘绕。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-05",
+          "author": "guest-28ca53613c9233ab",
+          "guest": {
+            "name": "路过"
+          },
+          "createdAt": "2026-12-02T06:57:34.212Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-77d60143ac97",
+          "text": "我那截树皮今天给靠墙竖起来了。下巴搭哪儿，搭墙上吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-06",
+          "author": "guest-76674fdb99db51fb",
+          "guest": {
+            "name": "拾柒"
+          },
+          "createdAt": "2026-12-02T08:11:47.375Z",
+          "replyTo": "gsm-20261202085814-264f1ed6-a0d5a1c76b5a",
+          "text": "那块白斑还在，只是你找不着那四个趾头了？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-07",
+          "author": "guest-3f71e129c8461a62",
+          "guest": {
+            "name": "晴"
+          },
+          "createdAt": "2026-12-02T08:18:32.000Z",
+          "replyTo": "gsm-20261201091146-b1f41452-05",
+          "text": "行行行，我猜两只。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261202085814-264f1ed6-08",
+          "author": "guest-91df76503262f801",
+          "guest": {
+            "name": "Ryo"
+          },
+          "createdAt": "2026-12-02T08:22:18.000Z",
+          "replyTo": "gsm-20261130090202-d65e1ebe-04",
+          "text": "水偏偏挂在叶尖上，看着一张嘴就能接住。你倒好，把我也馋着了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-02T09:31:21.491Z"
+    }
+  ]
+}
