@@ -57,18 +57,9 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-03 02:30:50（北京时间）
+采集时间：2026-12-04 06:18:41（北京时间）
 
 ### 讨论 1
-
-1. **发言者 1**：Lizard in rock lizard WildLifePhotography Wildlife photography  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 2
-
-1. **发言者 1**：Hong Kong becomes key link in illegal trade of Australia’s native reptiles \[链接隐去\]
-
-### 讨论 3
 
 RSS 摘要。
 
@@ -76,58 +67,96 @@ RSS 摘要。
      
    The snake was alive when discovered but was reportedly lethargic and in poor condition.
 
-### 讨论 4
+### 讨论 2
 
 1. **发言者 1**：Hic sunt dracones Komodoenses for TongueOutTuesday 🐉  
    \[图片或视频省略，未读取画面\]
 
-2. **发言者 2**（回复第 1 条）：It's such an awesome lizard\! I mean dragon :\)
+### 讨论 3
 
-3. **发言者 3**（回复第 1 条）：Gorgeous\!\!
+1. **发言者 1**：Mon blogue expose des gestes écocitoyens et des technologies vertes, dans le domaine du logement, du jardinage, du transport et de l'énergie, du textile et de la mode, l'agriculture et l'alimentation, la santé et le bien-être, la finance responsable, ainsi que des références de livres  
+   \[链接隐去\]
 
-4. **发言者 1**（回复第 3 条）：Thanks 🙂 Unfortunately, a zookeeper was already jingling the keys as it was closing time and we were the last people in there. 🫣
+### 讨论 4
 
-5. **发言者 1**（回复第 2 条）：Big mean dragon\! ☝️😋
-
-6. **发言者 4**（回复第 1 条）：Oh? Where did you meet one of these?
+1. **发言者 1**："\[T\]his study aims to identify and characterize amphibian- and reptile-inspired Pokémon by establishing morphological, ecological, and behavioral correspondences with real zoological groups."  
+   \[链接隐去\]
 
 ### 讨论 5
 
-1. **发言者 1**：Baby spiny lizard\! lizard wildlife texas nature  
+1. **发言者 1**：A few days ago I found this little gentleman in our hallway. He was really still when I collected him up and popped him outside, but eventually ran off.. I think he might've been in a bit of shock.  
+   Then tonight I found this other little guy in our bathroom. He was definitely not still when I collected him up, and tried to run straight back inside when I put him in the garden.  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 6
 
-1. **发言者 1**：Hi everyone,  
-     
-   Today I’d like to share a video. My older son is putting together this curtain hide for my leopard geckos Doudou and Niuniu. Hope you enjoy it\!
+1. **发言者 1**：Graphic spiny lizard or mesquite lizard - Mexico City, México, November 2026  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 7
-
-1. **发言者 1**：Collared lizard at the zoo  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 8
-
-1. **发言者 1**：Seen leaving our yard yesterday morning. Rather full stomach. Someone’s pussy cat perhaps ? goldcoast python reptiles  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 9
 
 1. **发言者 1**：When I went out the back door with my dog, Guapo, a few minutes ago there was a thin checkered garter snake on the back step that slithered away into a crevice before I could take a photo of it. Then I noticed this larger checkered garter snake at the bottom of the step. Guapo did not notice either of them.  
    Wondering if the thinner and smaller snake was a baby, I learned that garter snakes typically bear several live young, unlike about 70% of snakes that lay eggs. I have seen other checkered garter snakes in our back yard, so we may have a whole “knot” of them now. Garter snakes are mildly venomous, but their bite usually poses no serious threat to humans unless the human has an allergic reaction.  
    \[图片或视频省略，未读取画面\]
 
-2. **发言者 2**（回复第 1 条）：发言者 1   
-   This is gorgeous\!\!  Perfect mousers.
+2. **发言者 2**（回复第 1 条）：发言者 1 neato
 
-### 讨论 10
+### 讨论 8
 
 1. **发言者 1**：🐍 Did you know the Black-headed Python uses its glossy, jet-black head to absorb morning heat? Spotting this uncommon beauty is a rare treat\! Check out community logs at \[链接隐去\] BlackHeadedPython Reptiles wildlife 发言者 1
 
+### 讨论 9
+
+1. **发言者 1**：Collared lizard at the zoo  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 10
+
+1. **发言者 1**：Hi everyone,  
+     
+   Today I’d like to share a video. My older son is putting together this curtain hide for my leopard geckos Doudou and Niuniu. Hope you enjoy it\!
+
 ### 讨论 11
 
-1. **发言者 1**：Mon blogue expose des gestes écocitoyens et des technologies vertes, dans le domaine du logement, du jardinage, du transport et de l'énergie, du textile et de la mode, l'agriculture et l'alimentation, la santé et le bien-être, la finance responsable, ainsi que des références de livres  
-   \[链接隐去\]
+1. **发言者 1**：lizard （2026-12-1）  
+   說要陪伴，要怎麼陪伴？  
+   說不要下海相處要給模板引導？到底？  
+   然後說翠上看到酸言很不高興  
+   現在在大放厥詞 文組懂理好帥好帥   
+   難道是因為平常都在拉票  
+   今天才有空出來喔 = =  
+   我覺得他還是別用脆去睡覺吧…  
+   \(\[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+2. **发言者 2**（回复第 1 条）：发言者 1 誰呀？好糊
+
+3. **发言者 1**（回复第 1 条）：順便說M發起的討論  
+   1. 我覺得會影響「最大因素」的戰場   
+   例如把女性議題擺在台海危機之前 都會造成失焦  
+   所以我不想擅入那些耳語  
+   這是我會在那邊說「你覺得有必要交戰就去」  
+   我的意圖有認同但不鼓動  
+   2.  
+   m自己說有激進的必要   
+   因為那對他而言可能是生死存亡 這我肯認  
+   我只是不想cook 讓奇怪的思想例如阿虎輸出   
+   3.  
+   大家說的都很好 很對  
+   我沒有什麼要反駁的  
+   這是我說懂的都懂的原因  
+   一直在不是板機性質的議題上cook   
+   我覺得對阿虎這種人會有反效果  
+   甚至我主張不要用翠了   
+   看那些垃圾話真的對人生意義有限 除非那是你的工作  
+   否則會失去彈性  
+   \(以上先放在自己心理\)
+
+4. **发言者 2**（回复第 3 条）：发言者 1 講話和態度不夠有彈性真的會造成反效果，我是連吵都比想吵，各種形式的己願他力我都選擇看戲，知得自己的格局和平時能推的力道到哪比較實際，別浪費時間在無效的人身上我贊成
+
+5. **发言者 1**（回复第 2 条）：发言者 2 維克多 不過我覺得不用深究也沒關係
+
+6. **发言者 2**（回复第 3 条）：发言者 1 想了想，不如當作小型讀書會看待吧～  
+   每個人的能量和關注的時間是有限的，別人怎麼分配也管不著
 
 <!-- samples:end -->
