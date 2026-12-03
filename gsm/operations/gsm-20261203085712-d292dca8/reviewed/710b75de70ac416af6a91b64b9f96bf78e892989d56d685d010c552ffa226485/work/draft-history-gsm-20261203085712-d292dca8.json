@@ -1,0 +1,818 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261203085712-d292dca8",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "08f10c36c9457414c6a60dbdfb968043274826d4573bd3a8a24b51144e467dd5",
+      "planDigest": "fbd8c516e21cc71782972492e990c931b8c4291fb67f7905f29efadc5aee7152",
+      "posts": [
+        {
+          "id": "gsm-20261203085712-d292dca8-794977bfa524",
+          "author": "guest-ade59250502dedc0",
+          "guest": {
+            "name": "aya_"
+          },
+          "createdAt": "2026-12-02T18:35:03.000Z",
+          "replyTo": null,
+          "text": "刚刷到一条新闻标题，说香港已成为澳大利亚本土爬行动物非法贸易中的关键一环。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-03T08:59:54.306Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "08f10c36c9457414c6a60dbdfb968043274826d4573bd3a8a24b51144e467dd5",
+      "planDigest": "fbd8c516e21cc71782972492e990c931b8c4291fb67f7905f29efadc5aee7152",
+      "posts": [
+        {
+          "id": "gsm-20261203085712-d292dca8-794977bfa524",
+          "author": "guest-ade59250502dedc0",
+          "guest": {
+            "name": "aya_"
+          },
+          "createdAt": "2026-12-02T18:35:03.000Z",
+          "replyTo": null,
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-03T09:01:24.669Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "08f10c36c9457414c6a60dbdfb968043274826d4573bd3a8a24b51144e467dd5",
+      "planDigest": "fbd8c516e21cc71782972492e990c931b8c4291fb67f7905f29efadc5aee7152",
+      "posts": [
+        {
+          "id": "gsm-20261203085712-d292dca8-794977bfa524",
+          "author": "guest-ade59250502dedc0",
+          "guest": {
+            "name": "aya_"
+          },
+          "createdAt": "2026-12-02T18:35:03.000Z",
+          "replyTo": null,
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "author": "guest-a350f6656cd681a0",
+          "guest": {
+            "name": "3428嗯嗯"
+          },
+          "createdAt": "2026-12-03T04:16:55.356Z",
+          "replyTo": null,
+          "text": "我打个哈欠，外头那位也张大嘴冲我“啊——”。我嘴都合上了，他还在等我再来一个。困劲儿都给我等没了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-03T09:03:01.621Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "08f10c36c9457414c6a60dbdfb968043274826d4573bd3a8a24b51144e467dd5",
+      "planDigest": "fbd8c516e21cc71782972492e990c931b8c4291fb67f7905f29efadc5aee7152",
+      "posts": [
+        {
+          "id": "gsm-20261203085712-d292dca8-794977bfa524",
+          "author": "guest-ade59250502dedc0",
+          "guest": {
+            "name": "aya_"
+          },
+          "createdAt": "2026-12-02T18:35:03.000Z",
+          "replyTo": null,
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "author": "guest-a350f6656cd681a0",
+          "guest": {
+            "name": "3428嗯嗯"
+          },
+          "createdAt": "2026-12-03T04:16:55.356Z",
+          "replyTo": null,
+          "text": "我打个哈欠，外头那位也张大嘴冲我“啊——”。我嘴都合上了，他还盯着我的嘴看。给我盯精神了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-03T09:04:06.033Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "08f10c36c9457414c6a60dbdfb968043274826d4573bd3a8a24b51144e467dd5",
+      "planDigest": "fbd8c516e21cc71782972492e990c931b8c4291fb67f7905f29efadc5aee7152",
+      "posts": [
+        {
+          "id": "gsm-20261203085712-d292dca8-794977bfa524",
+          "author": "guest-ade59250502dedc0",
+          "guest": {
+            "name": "aya_"
+          },
+          "createdAt": "2026-12-02T18:35:03.000Z",
+          "replyTo": null,
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "author": "guest-a350f6656cd681a0",
+          "guest": {
+            "name": "3428嗯嗯"
+          },
+          "createdAt": "2026-12-03T04:16:55.356Z",
+          "replyTo": null,
+          "text": "我打个哈欠，外头那位也张大嘴冲我“啊——”。我嘴都合上了，他还盯着我的嘴看。给我盯精神了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-12b8bc674264",
+          "author": "guest-ada78d7e4c5a14dc",
+          "guest": {
+            "name": "小年3373"
+          },
+          "createdAt": "2026-12-03T07:49:03.174Z",
+          "replyTo": null,
+          "text": "哇，刺蜥宝宝！",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-12b8bc674264/media/spiny.webp",
+              "alt": "幼年刺蜥示意图。一只小蜥蜴伏在树皮上，尾巴从身后伸出。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-03T09:05:26.772Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "08f10c36c9457414c6a60dbdfb968043274826d4573bd3a8a24b51144e467dd5",
+      "planDigest": "fbd8c516e21cc71782972492e990c931b8c4291fb67f7905f29efadc5aee7152",
+      "posts": [
+        {
+          "id": "gsm-20261203085712-d292dca8-794977bfa524",
+          "author": "guest-ade59250502dedc0",
+          "guest": {
+            "name": "aya_"
+          },
+          "createdAt": "2026-12-02T18:35:03.000Z",
+          "replyTo": null,
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "author": "guest-a350f6656cd681a0",
+          "guest": {
+            "name": "3428嗯嗯"
+          },
+          "createdAt": "2026-12-03T04:16:55.356Z",
+          "replyTo": null,
+          "text": "我打个哈欠，外头那位也张大嘴冲我“啊——”。我嘴都合上了，他还盯着我的嘴看。给我盯精神了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-12b8bc674264",
+          "author": "guest-ada78d7e4c5a14dc",
+          "guest": {
+            "name": "小年3373"
+          },
+          "createdAt": "2026-12-03T07:49:03.174Z",
+          "replyTo": null,
+          "text": "哇，刺蜥宝宝！\n（刺蜥幼体示意图）",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-12b8bc674264/media/spiny.webp",
+              "alt": "幼年刺蜥示意图。一只小蜥蜴伏在树皮上，尾巴从身后伸出。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-03T09:06:30.008Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "08f10c36c9457414c6a60dbdfb968043274826d4573bd3a8a24b51144e467dd5",
+      "planDigest": "fbd8c516e21cc71782972492e990c931b8c4291fb67f7905f29efadc5aee7152",
+      "posts": [
+        {
+          "id": "gsm-20261203085712-d292dca8-794977bfa524",
+          "author": "guest-ade59250502dedc0",
+          "guest": {
+            "name": "aya_"
+          },
+          "createdAt": "2026-12-02T18:35:03.000Z",
+          "replyTo": null,
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "author": "guest-a350f6656cd681a0",
+          "guest": {
+            "name": "3428嗯嗯"
+          },
+          "createdAt": "2026-12-03T04:16:55.356Z",
+          "replyTo": null,
+          "text": "我打个哈欠，外头那位也张大嘴冲我“啊——”。我嘴都合上了，他还盯着我的嘴看。给我盯精神了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-12b8bc674264",
+          "author": "guest-ada78d7e4c5a14dc",
+          "guest": {
+            "name": "小年3373"
+          },
+          "createdAt": "2026-12-03T07:49:03.174Z",
+          "replyTo": null,
+          "text": "哇，刺蜥宝宝！\n（刺蜥幼体示意图）",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-12b8bc674264/media/spiny.webp",
+              "alt": "幼年刺蜥示意图。一只小蜥蜴伏在树皮上，尾巴从身后伸出。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-04",
+          "author": "guest-4e0c53784f7a9224",
+          "guest": {
+            "name": "毛豆4232"
+          },
+          "createdAt": "2026-12-03T04:18:20.356Z",
+          "replyTo": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "text": "啊——坏了，我看个字也跟着张嘴了。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-b8b0a64f5620/media/yawn.webp",
+              "alt": "主帖里的“啊——”被蓝色选中，前面写着外头那位也张大嘴。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+              "src": "assets/emotes/gsm/huh.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-03T09:08:22.448Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "08f10c36c9457414c6a60dbdfb968043274826d4573bd3a8a24b51144e467dd5",
+      "planDigest": "fbd8c516e21cc71782972492e990c931b8c4291fb67f7905f29efadc5aee7152",
+      "posts": [
+        {
+          "id": "gsm-20261203085712-d292dca8-794977bfa524",
+          "author": "guest-ade59250502dedc0",
+          "guest": {
+            "name": "aya_"
+          },
+          "createdAt": "2026-12-02T18:35:03.000Z",
+          "replyTo": null,
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "author": "guest-a350f6656cd681a0",
+          "guest": {
+            "name": "3428嗯嗯"
+          },
+          "createdAt": "2026-12-03T04:16:55.356Z",
+          "replyTo": null,
+          "text": "我打个哈欠，外头那位也张大嘴冲我“啊——”。我嘴都合上了，他还盯着我的嘴看。给我盯精神了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-12b8bc674264",
+          "author": "guest-ada78d7e4c5a14dc",
+          "guest": {
+            "name": "小年3373"
+          },
+          "createdAt": "2026-12-03T07:49:03.174Z",
+          "replyTo": null,
+          "text": "哇，刺蜥宝宝！\n（刺蜥幼体示意图）",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-12b8bc674264/media/spiny.webp",
+              "alt": "幼年刺蜥示意图。一只小蜥蜴伏在树皮上，尾巴从身后伸出。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-04",
+          "author": "guest-4e0c53784f7a9224",
+          "guest": {
+            "name": "毛豆4232"
+          },
+          "createdAt": "2026-12-03T04:18:20.356Z",
+          "replyTo": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "text": "啊——坏了，我看个字也跟着张嘴了。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-b8b0a64f5620/media/yawn.webp",
+              "alt": "主帖里的“啊——”被蓝色选中，前面写着外头那位也张大嘴。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+              "src": "assets/emotes/gsm/huh.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-03T09:09:39.997Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "08f10c36c9457414c6a60dbdfb968043274826d4573bd3a8a24b51144e467dd5",
+      "planDigest": "fbd8c516e21cc71782972492e990c931b8c4291fb67f7905f29efadc5aee7152",
+      "posts": [
+        {
+          "id": "gsm-20261203085712-d292dca8-794977bfa524",
+          "author": "guest-ade59250502dedc0",
+          "guest": {
+            "name": "aya_"
+          },
+          "createdAt": "2026-12-02T18:35:03.000Z",
+          "replyTo": null,
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "author": "guest-a350f6656cd681a0",
+          "guest": {
+            "name": "3428嗯嗯"
+          },
+          "createdAt": "2026-12-03T04:16:55.356Z",
+          "replyTo": null,
+          "text": "我打个哈欠，外头那位也张大嘴冲我“啊——”。我嘴都合上了，他还盯着我的嘴看。给我盯精神了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-12b8bc674264",
+          "author": "guest-ada78d7e4c5a14dc",
+          "guest": {
+            "name": "小年3373"
+          },
+          "createdAt": "2026-12-03T07:49:03.174Z",
+          "replyTo": null,
+          "text": "哇，刺蜥宝宝！\n（刺蜥幼体示意图）",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-12b8bc674264/media/spiny.webp",
+              "alt": "幼年刺蜥示意图。一只小蜥蜴伏在树皮上，尾巴从身后伸出。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-04",
+          "author": "guest-4e0c53784f7a9224",
+          "guest": {
+            "name": "毛豆4232"
+          },
+          "createdAt": "2026-12-03T04:18:20.356Z",
+          "replyTo": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "text": "啊——坏了，我看个字也跟着张嘴了。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-b8b0a64f5620/media/yawn.webp",
+              "alt": "主帖里的“啊——”被蓝色选中，前面写着外头那位也张大嘴。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+              "src": "assets/emotes/gsm/huh.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-05",
+          "author": "guest-5124765174675a30",
+          "guest": {
+            "name": "小椰_1038"
+          },
+          "createdAt": "2026-12-03T04:21:56.356Z",
+          "replyTo": "gsm-20261203085712-d292dca8-04",
+          "text": "你自己张嘴就算了，还特地把那个“啊”圈蓝了给我们看？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+              "src": "assets/emotes/gsm/doubt.webp"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-03T09:10:46.623Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "08f10c36c9457414c6a60dbdfb968043274826d4573bd3a8a24b51144e467dd5",
+      "planDigest": "fbd8c516e21cc71782972492e990c931b8c4291fb67f7905f29efadc5aee7152",
+      "posts": [
+        {
+          "id": "gsm-20261203085712-d292dca8-794977bfa524",
+          "author": "guest-ade59250502dedc0",
+          "guest": {
+            "name": "aya_"
+          },
+          "createdAt": "2026-12-02T18:35:03.000Z",
+          "replyTo": null,
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "author": "guest-a350f6656cd681a0",
+          "guest": {
+            "name": "3428嗯嗯"
+          },
+          "createdAt": "2026-12-03T04:16:55.356Z",
+          "replyTo": null,
+          "text": "我打个哈欠，外头那位也张大嘴冲我“啊——”。我嘴都合上了，他还盯着我的嘴看。给我盯精神了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-12b8bc674264",
+          "author": "guest-ada78d7e4c5a14dc",
+          "guest": {
+            "name": "小年3373"
+          },
+          "createdAt": "2026-12-03T07:49:03.174Z",
+          "replyTo": null,
+          "text": "哇，刺蜥宝宝！\n（刺蜥幼体示意图）",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-12b8bc674264/media/spiny.webp",
+              "alt": "幼年刺蜥示意图。一只小蜥蜴伏在树皮上，尾巴从身后伸出。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-04",
+          "author": "guest-4e0c53784f7a9224",
+          "guest": {
+            "name": "毛豆4232"
+          },
+          "createdAt": "2026-12-03T04:18:20.356Z",
+          "replyTo": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "text": "啊——坏了，我看个字也跟着张嘴了。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-b8b0a64f5620/media/yawn.webp",
+              "alt": "主帖里的“啊——”被蓝色选中，前面写着外头那位也张大嘴。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+              "src": "assets/emotes/gsm/huh.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-05",
+          "author": "guest-5124765174675a30",
+          "guest": {
+            "name": "小椰_1038"
+          },
+          "createdAt": "2026-12-03T04:21:56.356Z",
+          "replyTo": "gsm-20261203085712-d292dca8-04",
+          "text": "你自己张嘴就算了，还专挑那个“啊”截给我们看？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+              "src": "assets/emotes/gsm/doubt.webp"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-03T09:11:50.904Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "08f10c36c9457414c6a60dbdfb968043274826d4573bd3a8a24b51144e467dd5",
+      "planDigest": "fbd8c516e21cc71782972492e990c931b8c4291fb67f7905f29efadc5aee7152",
+      "posts": [
+        {
+          "id": "gsm-20261203085712-d292dca8-794977bfa524",
+          "author": "guest-ade59250502dedc0",
+          "guest": {
+            "name": "aya_"
+          },
+          "createdAt": "2026-12-02T18:35:03.000Z",
+          "replyTo": null,
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "author": "guest-a350f6656cd681a0",
+          "guest": {
+            "name": "3428嗯嗯"
+          },
+          "createdAt": "2026-12-03T04:16:55.356Z",
+          "replyTo": null,
+          "text": "我打个哈欠，外头那位也张大嘴冲我“啊——”。我嘴都合上了，他还盯着我的嘴看。给我盯精神了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-12b8bc674264",
+          "author": "guest-ada78d7e4c5a14dc",
+          "guest": {
+            "name": "小年3373"
+          },
+          "createdAt": "2026-12-03T07:49:03.174Z",
+          "replyTo": null,
+          "text": "哇，刺蜥宝宝！\n（刺蜥幼体示意图）",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-12b8bc674264/media/spiny.webp",
+              "alt": "幼年刺蜥示意图。一只小蜥蜴伏在树皮上，尾巴从身后伸出。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-04",
+          "author": "guest-4e0c53784f7a9224",
+          "guest": {
+            "name": "毛豆4232"
+          },
+          "createdAt": "2026-12-03T04:18:20.356Z",
+          "replyTo": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "text": "啊——坏了，我看个字也跟着张嘴了。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-b8b0a64f5620/media/yawn.webp",
+              "alt": "主帖里的“啊——”被蓝色选中，前面写着外头那位也张大嘴。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+              "src": "assets/emotes/gsm/huh.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-05",
+          "author": "guest-5124765174675a30",
+          "guest": {
+            "name": "小椰_1038"
+          },
+          "createdAt": "2026-12-03T04:21:56.356Z",
+          "replyTo": "gsm-20261203085712-d292dca8-04",
+          "text": "你自己张嘴就算了，还专挑那个“啊”截给我们看？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+              "src": "assets/emotes/gsm/doubt.webp"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-06",
+          "author": "guest-a350f6656cd681a0",
+          "guest": {
+            "name": "3428嗯嗯"
+          },
+          "createdAt": "2026-12-03T06:28:44.356Z",
+          "replyTo": "gsm-20261203085712-d292dca8-05",
+          "text": "你说他，你自己不也把那个字又发了一遍嘛。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫闭眼鼓着微红的脸颊，两只前爪捂在嘴边，粗尾巴卷在身侧。",
+              "src": "assets/emotes/gsm/hold-it.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-03T09:13:15.836Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "08f10c36c9457414c6a60dbdfb968043274826d4573bd3a8a24b51144e467dd5",
+      "planDigest": "fbd8c516e21cc71782972492e990c931b8c4291fb67f7905f29efadc5aee7152",
+      "posts": [
+        {
+          "id": "gsm-20261203085712-d292dca8-794977bfa524",
+          "author": "guest-ade59250502dedc0",
+          "guest": {
+            "name": "aya_"
+          },
+          "createdAt": "2026-12-02T18:35:03.000Z",
+          "replyTo": null,
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "author": "guest-a350f6656cd681a0",
+          "guest": {
+            "name": "3428嗯嗯"
+          },
+          "createdAt": "2026-12-03T04:16:55.356Z",
+          "replyTo": null,
+          "text": "我打个哈欠，外头那位也张大嘴冲我“啊——”。我嘴都合上了，他还盯着我的嘴看。给我盯精神了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-12b8bc674264",
+          "author": "guest-ada78d7e4c5a14dc",
+          "guest": {
+            "name": "小年3373"
+          },
+          "createdAt": "2026-12-03T07:49:03.174Z",
+          "replyTo": null,
+          "text": "哇，刺蜥宝宝！\n（刺蜥幼体示意图）",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-12b8bc674264/media/spiny.webp",
+              "alt": "幼年刺蜥示意图。一只小蜥蜴伏在树皮上，尾巴从身后伸出。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-04",
+          "author": "guest-4e0c53784f7a9224",
+          "guest": {
+            "name": "毛豆4232"
+          },
+          "createdAt": "2026-12-03T04:18:20.356Z",
+          "replyTo": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+          "text": "啊——坏了，我看个字也跟着张嘴了。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261203085712-d292dca8-b8b0a64f5620/media/yawn.webp",
+              "alt": "主帖里的“啊——”被蓝色选中，前面写着外头那位也张大嘴。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+              "src": "assets/emotes/gsm/huh.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-05",
+          "author": "guest-5124765174675a30",
+          "guest": {
+            "name": "小椰_1038"
+          },
+          "createdAt": "2026-12-03T04:21:56.356Z",
+          "replyTo": "gsm-20261203085712-d292dca8-04",
+          "text": "你自己张嘴就算了，还专挑那个“啊”截给我们看？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+              "src": "assets/emotes/gsm/doubt.webp"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261203085712-d292dca8-06",
+          "author": "guest-a350f6656cd681a0",
+          "guest": {
+            "name": "3428嗯嗯"
+          },
+          "createdAt": "2026-12-03T06:28:44.356Z",
+          "replyTo": "gsm-20261203085712-d292dca8-05",
+          "text": "你说他，你自己不也把那个字又发了一遍嘛。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫闭眼鼓着微红的脸颊，两只前爪捂在嘴边，粗尾巴卷在身侧。",
+              "src": "assets/emotes/gsm/hold-it.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-03T09:14:38.662Z"
+    }
+  ]
+}

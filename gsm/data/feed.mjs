@@ -1,5 +1,40 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-ada78d7e4c5a14dc": {
+    "handle": "guest-ada78d7e4c5a14dc",
+    "name": "小年3373",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-ada78d7e4c5a14dc.webp?v=c4197b1129be",
+    "color": "rose"
+  },
+  "guest-a350f6656cd681a0": {
+    "handle": "guest-a350f6656cd681a0",
+    "name": "3428嗯嗯",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-a350f6656cd681a0.webp?v=3a99410baa47",
+    "color": "sage"
+  },
+  "guest-5124765174675a30": {
+    "handle": "guest-5124765174675a30",
+    "name": "小椰_1038",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-5124765174675a30.webp?v=05a84418ff61",
+    "color": "sage"
+  },
+  "guest-4e0c53784f7a9224": {
+    "handle": "guest-4e0c53784f7a9224",
+    "name": "毛豆4232",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-4e0c53784f7a9224.webp?v=05a84418ff61",
+    "color": "sand"
+  },
+  "guest-ade59250502dedc0": {
+    "handle": "guest-ade59250502dedc0",
+    "name": "aya_",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-ade59250502dedc0.webp?v=8ba191455bd7",
+    "color": "sage"
+  },
   "guest-2e870a869430e4e1": {
     "handle": "guest-2e870a869430e4e1",
     "name": "Jun",
@@ -548,6 +583,309 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261203085712-d292dca8-12b8bc674264",
+    "date": "2026-12-03T15:49:03.174+08:00",
+    "createdAt": 1796284143174,
+    "author": "guest-ada78d7e4c5a14dc",
+    "likes": 18,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "哇，刺蜥宝宝！\n（刺蜥幼体示意图）"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261203085712-d292dca8-12b8bc674264/media/spiny.webp",
+          "alt": "幼年刺蜥示意图。一只小蜥蜴伏在树皮上，尾巴从身后伸出。",
+          "width": 1152,
+          "height": 768
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "哇，刺蜥宝宝！\n（刺蜥幼体示意图）"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261203085712-d292dca8-12b8bc674264/media/spiny.webp",
+          "alt": "幼年刺蜥示意图。一只小蜥蜴伏在树皮上，尾巴从身后伸出。",
+          "width": 1152,
+          "height": 768
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "哇，刺蜥宝宝！\n（刺蜥幼体示意图）"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261203085712-d292dca8-12b8bc674264/media/spiny.webp",
+          "alt": "幼年刺蜥示意图。一只小蜥蜴伏在树皮上，尾巴从身后伸出。",
+          "width": 1152,
+          "height": 768
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261203085712-d292dca8-06",
+    "date": "2026-12-03T14:28:44.356+08:00",
+    "createdAt": 1796279324356,
+    "author": "guest-a350f6656cd681a0",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "你说他，你自己不也把那个字又发了一遍嘛。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/hold-it.webp",
+          "alt": "守宫闭眼鼓着微红的脸颊，两只前爪捂在嘴边，粗尾巴卷在身侧。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "你说他，你自己不也把那个字又发了一遍嘛。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/hold-it.webp",
+          "alt": "守宫闭眼鼓着微红的脸颊，两只前爪捂在嘴边，粗尾巴卷在身侧。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "你说他，你自己不也把那个字又发了一遍嘛。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/hold-it.webp",
+          "alt": "守宫闭眼鼓着微红的脸颊，两只前爪捂在嘴边，粗尾巴卷在身侧。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261203085712-d292dca8-05"
+  },
+  {
+    "id": "gsm-20261203085712-d292dca8-05",
+    "date": "2026-12-03T12:21:56.356+08:00",
+    "createdAt": 1796271716356,
+    "author": "guest-5124765174675a30",
+    "likes": 5,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "你自己张嘴就算了，还专挑那个“啊”截给我们看？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "你自己张嘴就算了，还专挑那个“啊”截给我们看？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "你自己张嘴就算了，还专挑那个“啊”截给我们看？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261203085712-d292dca8-04"
+  },
+  {
+    "id": "gsm-20261203085712-d292dca8-04",
+    "date": "2026-12-03T12:18:20.356+08:00",
+    "createdAt": 1796271500356,
+    "author": "guest-4e0c53784f7a9224",
+    "likes": 3,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "啊——坏了，我看个字也跟着张嘴了。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261203085712-d292dca8-b8b0a64f5620/media/yawn.webp",
+          "alt": "主帖里的“啊——”被蓝色选中，前面写着外头那位也张大嘴。",
+          "width": 586,
+          "height": 110
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "啊——坏了，我看个字也跟着张嘴了。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261203085712-d292dca8-b8b0a64f5620/media/yawn.webp",
+          "alt": "主帖里的“啊——”被蓝色选中，前面写着外头那位也张大嘴。",
+          "width": 586,
+          "height": 110
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "啊——坏了，我看个字也跟着张嘴了。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261203085712-d292dca8-b8b0a64f5620/media/yawn.webp",
+          "alt": "主帖里的“啊——”被蓝色选中，前面写着外头那位也张大嘴。",
+          "width": 586,
+          "height": 110
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261203085712-d292dca8-b8b0a64f5620"
+  },
+  {
+    "id": "gsm-20261203085712-d292dca8-b8b0a64f5620",
+    "date": "2026-12-03T12:16:55.356+08:00",
+    "createdAt": 1796271415356,
+    "author": "guest-a350f6656cd681a0",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我打个哈欠，外头那位也张大嘴冲我“啊——”。我嘴都合上了，他还盯着我的嘴看。给我盯精神了。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我打个哈欠，外头那位也张大嘴冲我“啊——”。我嘴都合上了，他还盯着我的嘴看。给我盯精神了。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我打个哈欠，外头那位也张大嘴冲我“啊——”。我嘴都合上了，他还盯着我的嘴看。给我盯精神了。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261203085712-d292dca8-794977bfa524",
+    "date": "2026-12-03T02:35:03+08:00",
+    "createdAt": 1796236503000,
+    "author": "guest-ade59250502dedc0",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "刚刷到条新闻标题，说香港已成为澳大利亚原生爬行动物非法贸易中的关键一环。"
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261202085814-264f1ed6-f951a686aa29",
     "date": "2026-12-02T16:55:04.072+08:00",
