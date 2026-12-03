@@ -1,9 +1,33 @@
 Thermoregulation / 体温调节 / 体温調節 — runtime asset credits
 
 Scene images and ticket artwork
-The scene images are rendered from the project's original models and staging.
+The 18 scene images are image_gen edits of the project's original Blender
+scene renders, using the species photographs credited below as visual guides.
+The models establish camera, composition and pose; the final snake appearance
+and clothing were refined in the images. These are not unedited Blender renders.
 The three ticket illustrations are original artwork generated with image_gen.
-Reference photographs are not included in runtime images or textures.
+Original reference photographs and modeling sources are not bundled here.
+
+Species photograph references
+Boaedon capensis00.jpg — Paul venter, CC BY-SA 3.0:
+https://commons.wikimedia.org/wiki/File:Boaedon_capensis00.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+Used to guide the brown house snake's anatomy and appearance in the ferry CG.
+
+Kopfprofil Pantherophis guttatus.jpg — Acapella, CC BY-SA 3.0:
+https://commons.wikimedia.org/wiki/File:Kopfprofil_Pantherophis_guttatus.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+Used to guide the corn snake's anatomy and appearance in the railway CG.
+
+Macro Snakehead.jpg — Dawn Beattie, CC BY 2.0:
+https://commons.wikimedia.org/wiki/File:Macro_Snakehead.jpg
+https://creativecommons.org/licenses/by/2.0/
+Used to guide the ball python's anatomy and appearance in the night-flight CG.
+
+Changes: snake appearance, pose, clothing, scene integration and pixel export.
+The ferry and railway scene-image adaptations are provided under CC BY-SA 3.0;
+the night-flight scene-image adaptations are provided under CC BY 2.0.
+These terms apply to the scene images, not the game's source code or fonts.
 
 Knitted hat — CC BY 4.0
 Keenan Crane (2023), A Simple Parametric Model of Plain-Knit Yarns:
