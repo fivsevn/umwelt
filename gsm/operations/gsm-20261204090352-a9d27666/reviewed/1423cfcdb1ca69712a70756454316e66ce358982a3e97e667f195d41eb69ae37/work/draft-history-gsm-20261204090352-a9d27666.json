@@ -1,0 +1,995 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261204090352-a9d27666",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "a9fd4bc52823bdf2e69f26744c88304144ebef865fdef6af50af13e4a2fdff67",
+      "planDigest": "6afdffd0d177fcdea7e9e1d03c7745ccc72b80bbba25315ebc6b2fe645dcc979",
+      "posts": [
+        {
+          "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+          "author": "guest-ba8ce9477e77dd65",
+          "guest": {
+            "name": "8842YY"
+          },
+          "createdAt": "2026-12-03T22:38:10.000Z",
+          "replyTo": null,
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。带帘子的，我也有点想看。\n（读完介绍，想象了一下这个入口。）",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+              "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-04T09:05:39.762Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a9fd4bc52823bdf2e69f26744c88304144ebef865fdef6af50af13e4a2fdff67",
+      "planDigest": "6afdffd0d177fcdea7e9e1d03c7745ccc72b80bbba25315ebc6b2fe645dcc979",
+      "posts": [
+        {
+          "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+          "author": "guest-ba8ce9477e77dd65",
+          "guest": {
+            "name": "8842YY"
+          },
+          "createdAt": "2026-12-03T22:38:10.000Z",
+          "replyTo": null,
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+              "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-04T09:06:10.162Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "a9fd4bc52823bdf2e69f26744c88304144ebef865fdef6af50af13e4a2fdff67",
+      "planDigest": "6afdffd0d177fcdea7e9e1d03c7745ccc72b80bbba25315ebc6b2fe645dcc979",
+      "posts": [
+        {
+          "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+          "author": "guest-ba8ce9477e77dd65",
+          "guest": {
+            "name": "8842YY"
+          },
+          "createdAt": "2026-12-03T22:38:10.000Z",
+          "replyTo": null,
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+              "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "author": "guest-afbe466c2e8bacce",
+          "guest": {
+            "name": "88__653"
+          },
+          "createdAt": "2026-12-04T01:10:43.659Z",
+          "replyTo": null,
+          "text": "我盯着树皮上这只小虫等了半天，它六只脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我想问的是腿。你们看图里离我最近的那条，弯儿还在，连脚尖都好好地勾着树皮。虫从背上那个口子往外爬的时候，这条腿是怎么抽出来的？有谁刚好看过那一下吗？我每回见着的都是空壳。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+              "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-04T09:08:05.955Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a9fd4bc52823bdf2e69f26744c88304144ebef865fdef6af50af13e4a2fdff67",
+      "planDigest": "6afdffd0d177fcdea7e9e1d03c7745ccc72b80bbba25315ebc6b2fe645dcc979",
+      "posts": [
+        {
+          "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+          "author": "guest-ba8ce9477e77dd65",
+          "guest": {
+            "name": "8842YY"
+          },
+          "createdAt": "2026-12-03T22:38:10.000Z",
+          "replyTo": null,
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+              "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "author": "guest-afbe466c2e8bacce",
+          "guest": {
+            "name": "88__653"
+          },
+          "createdAt": "2026-12-04T01:10:43.659Z",
+          "replyTo": null,
+          "text": "我盯着树皮上这只小虫等了半天，它的脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我就想问图里最靠前的那条腿，脚尖还勾着树皮呢。虫出来的时候，腿怎么从里头抽出去的？我每回见着的都是空壳。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+              "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-04T09:08:45.882Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "a9fd4bc52823bdf2e69f26744c88304144ebef865fdef6af50af13e4a2fdff67",
+      "planDigest": "6afdffd0d177fcdea7e9e1d03c7745ccc72b80bbba25315ebc6b2fe645dcc979",
+      "posts": [
+        {
+          "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+          "author": "guest-ba8ce9477e77dd65",
+          "guest": {
+            "name": "8842YY"
+          },
+          "createdAt": "2026-12-03T22:38:10.000Z",
+          "replyTo": null,
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+              "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "author": "guest-afbe466c2e8bacce",
+          "guest": {
+            "name": "88__653"
+          },
+          "createdAt": "2026-12-04T01:10:43.659Z",
+          "replyTo": null,
+          "text": "我盯着树皮上这只小虫等了半天，它的脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我就想问图里最靠前的那条腿，脚尖还勾着树皮呢。虫出来的时候，腿怎么从里头抽出去的？我每回见着的都是空壳。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+              "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-819554f310bd",
+          "author": "guest-2a1140b07f2b942e",
+          "guest": {
+            "name": "半拍_8000"
+          },
+          "createdAt": "2026-12-04T08:23:48.887Z",
+          "replyTo": null,
+          "text": "整只蟋蟀都钻碟底下了，还伸两根须子在我眼前晃。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-819554f310bd/media/dish.webp",
+              "alt": "陶碟底下的窄缝里伸出两根细长的触须，虫身隐在碟下。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-04T09:10:03.035Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a9fd4bc52823bdf2e69f26744c88304144ebef865fdef6af50af13e4a2fdff67",
+      "planDigest": "6afdffd0d177fcdea7e9e1d03c7745ccc72b80bbba25315ebc6b2fe645dcc979",
+      "posts": [
+        {
+          "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+          "author": "guest-ba8ce9477e77dd65",
+          "guest": {
+            "name": "8842YY"
+          },
+          "createdAt": "2026-12-03T22:38:10.000Z",
+          "replyTo": null,
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+              "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "author": "guest-afbe466c2e8bacce",
+          "guest": {
+            "name": "88__653"
+          },
+          "createdAt": "2026-12-04T01:10:43.659Z",
+          "replyTo": null,
+          "text": "我盯着树皮上这只小虫等了半天，它的脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我就想问图里最靠前的那条腿，脚尖还勾着树皮呢。虫出来的时候，腿怎么从里头抽出去的？我每回见着的都是空壳。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+              "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-819554f310bd",
+          "author": "guest-2a1140b07f2b942e",
+          "guest": {
+            "name": "半拍_8000"
+          },
+          "createdAt": "2026-12-04T08:23:48.887Z",
+          "replyTo": null,
+          "text": "整只蟋蟀都钻碟底下了，还伸两根须子在我眼前晃。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-819554f310bd/media/dish.webp",
+              "alt": "陶碟底下的窄缝里伸出两根细长的触须，虫身隐在碟下。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-04T09:10:38.864Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "a9fd4bc52823bdf2e69f26744c88304144ebef865fdef6af50af13e4a2fdff67",
+      "planDigest": "6afdffd0d177fcdea7e9e1d03c7745ccc72b80bbba25315ebc6b2fe645dcc979",
+      "posts": [
+        {
+          "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+          "author": "guest-ba8ce9477e77dd65",
+          "guest": {
+            "name": "8842YY"
+          },
+          "createdAt": "2026-12-03T22:38:10.000Z",
+          "replyTo": null,
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+              "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "author": "guest-afbe466c2e8bacce",
+          "guest": {
+            "name": "88__653"
+          },
+          "createdAt": "2026-12-04T01:10:43.659Z",
+          "replyTo": null,
+          "text": "我盯着树皮上这只小虫等了半天，它的脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我就想问图里最靠前的那条腿，脚尖还勾着树皮呢。虫出来的时候，腿怎么从里头抽出去的？我每回见着的都是空壳。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+              "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-819554f310bd",
+          "author": "guest-2a1140b07f2b942e",
+          "guest": {
+            "name": "半拍_8000"
+          },
+          "createdAt": "2026-12-04T08:23:48.887Z",
+          "replyTo": null,
+          "text": "整只蟋蟀都钻碟底下了，还伸两根须子在我眼前晃。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-819554f310bd/media/dish.webp",
+              "alt": "陶碟底下的窄缝里伸出两根细长的触须，虫身隐在碟下。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-52623c0674dd",
+          "author": "twosteps8",
+          "createdAt": "2026-12-04T08:27:06.289Z",
+          "replyTo": null,
+          "text": "刚读到一条短讯，一条有毒的黄腹海蛇被冲上了南加州的博尔萨奇卡州立海滩。被发现的时候它还活着，据说没什么精神，状况挺差。后来怎么样了？我看到的那几行只写到这儿。",
+          "likes": 32,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-04T09:11:11.260Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a9fd4bc52823bdf2e69f26744c88304144ebef865fdef6af50af13e4a2fdff67",
+      "planDigest": "6afdffd0d177fcdea7e9e1d03c7745ccc72b80bbba25315ebc6b2fe645dcc979",
+      "posts": [
+        {
+          "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+          "author": "guest-ba8ce9477e77dd65",
+          "guest": {
+            "name": "8842YY"
+          },
+          "createdAt": "2026-12-03T22:38:10.000Z",
+          "replyTo": null,
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+              "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "author": "guest-afbe466c2e8bacce",
+          "guest": {
+            "name": "88__653"
+          },
+          "createdAt": "2026-12-04T01:10:43.659Z",
+          "replyTo": null,
+          "text": "我盯着树皮上这只小虫等了半天，它的脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我就想问图里最靠前的那条腿，脚尖还勾着树皮呢。虫出来的时候，腿怎么从里头抽出去的？我每回见着的都是空壳。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+              "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-819554f310bd",
+          "author": "guest-2a1140b07f2b942e",
+          "guest": {
+            "name": "半拍_8000"
+          },
+          "createdAt": "2026-12-04T08:23:48.887Z",
+          "replyTo": null,
+          "text": "整只蟋蟀都钻碟底下了，还伸两根须子在我眼前晃。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-819554f310bd/media/dish.webp",
+              "alt": "陶碟底下的窄缝里伸出两根细长的触须，虫身隐在碟下。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-52623c0674dd",
+          "author": "twosteps8",
+          "createdAt": "2026-12-04T08:27:06.289Z",
+          "replyTo": null,
+          "text": "南加州的博尔萨奇卡州立海滩上，冲上来一条有毒的黄腹海蛇。发现时它还活着，据说没什么精神，状况挺差。后来怎么样了？我看到的短讯就写到这儿。",
+          "likes": 32,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-04T09:11:35.080Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "a9fd4bc52823bdf2e69f26744c88304144ebef865fdef6af50af13e4a2fdff67",
+      "planDigest": "6afdffd0d177fcdea7e9e1d03c7745ccc72b80bbba25315ebc6b2fe645dcc979",
+      "posts": [
+        {
+          "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+          "author": "guest-ba8ce9477e77dd65",
+          "guest": {
+            "name": "8842YY"
+          },
+          "createdAt": "2026-12-03T22:38:10.000Z",
+          "replyTo": null,
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+              "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "author": "guest-afbe466c2e8bacce",
+          "guest": {
+            "name": "88__653"
+          },
+          "createdAt": "2026-12-04T01:10:43.659Z",
+          "replyTo": null,
+          "text": "我盯着树皮上这只小虫等了半天，它的脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我就想问图里最靠前的那条腿，脚尖还勾着树皮呢。虫出来的时候，腿怎么从里头抽出去的？我每回见着的都是空壳。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+              "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-819554f310bd",
+          "author": "guest-2a1140b07f2b942e",
+          "guest": {
+            "name": "半拍_8000"
+          },
+          "createdAt": "2026-12-04T08:23:48.887Z",
+          "replyTo": null,
+          "text": "整只蟋蟀都钻碟底下了，还伸两根须子在我眼前晃。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-819554f310bd/media/dish.webp",
+              "alt": "陶碟底下的窄缝里伸出两根细长的触须，虫身隐在碟下。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-52623c0674dd",
+          "author": "twosteps8",
+          "createdAt": "2026-12-04T08:27:06.289Z",
+          "replyTo": null,
+          "text": "南加州的博尔萨奇卡州立海滩上，冲上来一条有毒的黄腹海蛇。发现时它还活着，据说没什么精神，状况挺差。后来怎么样了？我看到的短讯就写到这儿。",
+          "likes": 32,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-05",
+          "author": "moss9",
+          "createdAt": "2026-12-04T06:03:09.659Z",
+          "replyTo": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "text": "对对，就那只脚，空了还勾得像模像样的，害我又看了一遍。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫闭眼鼓着微红的脸颊，两只前爪捂在嘴边，粗尾巴卷在身侧。",
+              "src": "assets/emotes/gsm/hold-it.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-04T09:12:05.519Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a9fd4bc52823bdf2e69f26744c88304144ebef865fdef6af50af13e4a2fdff67",
+      "planDigest": "6afdffd0d177fcdea7e9e1d03c7745ccc72b80bbba25315ebc6b2fe645dcc979",
+      "posts": [
+        {
+          "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+          "author": "guest-ba8ce9477e77dd65",
+          "guest": {
+            "name": "8842YY"
+          },
+          "createdAt": "2026-12-03T22:38:10.000Z",
+          "replyTo": null,
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+              "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "author": "guest-afbe466c2e8bacce",
+          "guest": {
+            "name": "88__653"
+          },
+          "createdAt": "2026-12-04T01:10:43.659Z",
+          "replyTo": null,
+          "text": "我盯着树皮上这只小虫等了半天，它的脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我就想问图里最靠前的那条腿，脚尖还勾着树皮呢。虫出来的时候，腿怎么从里头抽出去的？我每回见着的都是空壳。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+              "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-819554f310bd",
+          "author": "guest-2a1140b07f2b942e",
+          "guest": {
+            "name": "半拍_8000"
+          },
+          "createdAt": "2026-12-04T08:23:48.887Z",
+          "replyTo": null,
+          "text": "整只蟋蟀都钻碟底下了，还伸两根须子在我眼前晃。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-819554f310bd/media/dish.webp",
+              "alt": "陶碟底下的窄缝里伸出两根细长的触须，虫身隐在碟下。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-52623c0674dd",
+          "author": "twosteps8",
+          "createdAt": "2026-12-04T08:27:06.289Z",
+          "replyTo": null,
+          "text": "南加州的博尔萨奇卡州立海滩上，冲上来一条有毒的黄腹海蛇。发现时它还活着，据说没什么精神，状况挺差。后来怎么样了？我看到的短讯就写到这儿。",
+          "likes": 32,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-05",
+          "author": "moss9",
+          "createdAt": "2026-12-04T06:03:09.659Z",
+          "replyTo": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "text": "对对，就那只脚，空了还勾得像模像样的，害我又看了一遍。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫闭眼鼓着微红的脸颊，两只前爪捂在嘴边，粗尾巴卷在身侧。",
+              "src": "assets/emotes/gsm/hold-it.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-04T09:13:42.202Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "a9fd4bc52823bdf2e69f26744c88304144ebef865fdef6af50af13e4a2fdff67",
+      "planDigest": "6afdffd0d177fcdea7e9e1d03c7745ccc72b80bbba25315ebc6b2fe645dcc979",
+      "posts": [
+        {
+          "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+          "author": "guest-ba8ce9477e77dd65",
+          "guest": {
+            "name": "8842YY"
+          },
+          "createdAt": "2026-12-03T22:38:10.000Z",
+          "replyTo": null,
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+              "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "author": "guest-afbe466c2e8bacce",
+          "guest": {
+            "name": "88__653"
+          },
+          "createdAt": "2026-12-04T01:10:43.659Z",
+          "replyTo": null,
+          "text": "我盯着树皮上这只小虫等了半天，它的脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我就想问图里最靠前的那条腿，脚尖还勾着树皮呢。虫出来的时候，腿怎么从里头抽出去的？我每回见着的都是空壳。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+              "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-819554f310bd",
+          "author": "guest-2a1140b07f2b942e",
+          "guest": {
+            "name": "半拍_8000"
+          },
+          "createdAt": "2026-12-04T08:23:48.887Z",
+          "replyTo": null,
+          "text": "整只蟋蟀都钻碟底下了，还伸两根须子在我眼前晃。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-819554f310bd/media/dish.webp",
+              "alt": "陶碟底下的窄缝里伸出两根细长的触须，虫身隐在碟下。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-52623c0674dd",
+          "author": "twosteps8",
+          "createdAt": "2026-12-04T08:27:06.289Z",
+          "replyTo": null,
+          "text": "南加州的博尔萨奇卡州立海滩上，冲上来一条有毒的黄腹海蛇。发现时它还活着，据说没什么精神，状况挺差。后来怎么样了？我看到的短讯就写到这儿。",
+          "likes": 32,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-05",
+          "author": "moss9",
+          "createdAt": "2026-12-04T06:03:09.659Z",
+          "replyTo": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "text": "对对，就那只脚，空了还勾得像模像样的，害我又看了一遍。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫闭眼鼓着微红的脸颊，两只前爪捂在嘴边，粗尾巴卷在身侧。",
+              "src": "assets/emotes/gsm/hold-it.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-06",
+          "author": "wednesday6",
+          "createdAt": "2026-12-04T08:24:47.887Z",
+          "replyTo": "gsm-20261204090352-a9d27666-819554f310bd",
+          "text": "最烦这两根须子一晃就像要出来了，谁知道它还打算在碟底下蹲多久。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+              "src": "assets/emotes/gsm/doubt.webp"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。",
+              "src": "assets/emotes/gsm/wait.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-04T09:14:15.080Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "a9fd4bc52823bdf2e69f26744c88304144ebef865fdef6af50af13e4a2fdff67",
+      "planDigest": "6afdffd0d177fcdea7e9e1d03c7745ccc72b80bbba25315ebc6b2fe645dcc979",
+      "posts": [
+        {
+          "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+          "author": "guest-ba8ce9477e77dd65",
+          "guest": {
+            "name": "8842YY"
+          },
+          "createdAt": "2026-12-03T22:38:10.000Z",
+          "replyTo": null,
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+              "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "author": "guest-afbe466c2e8bacce",
+          "guest": {
+            "name": "88__653"
+          },
+          "createdAt": "2026-12-04T01:10:43.659Z",
+          "replyTo": null,
+          "text": "我盯着树皮上这只小虫等了半天，它的脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我就想问图里最靠前的那条腿，脚尖还勾着树皮呢。虫出来的时候，腿怎么从里头抽出去的？我每回见着的都是空壳。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+              "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-819554f310bd",
+          "author": "guest-2a1140b07f2b942e",
+          "guest": {
+            "name": "半拍_8000"
+          },
+          "createdAt": "2026-12-04T08:23:48.887Z",
+          "replyTo": null,
+          "text": "整只蟋蟀都钻碟底下了，还伸两根须子在我眼前晃。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-819554f310bd/media/dish.webp",
+              "alt": "陶碟底下的窄缝里伸出两根细长的触须，虫身隐在碟下。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-52623c0674dd",
+          "author": "twosteps8",
+          "createdAt": "2026-12-04T08:27:06.289Z",
+          "replyTo": null,
+          "text": "南加州的博尔萨奇卡州立海滩上，冲上来一条有毒的黄腹海蛇。发现时它还活着，据说没什么精神，状况挺差。后来怎么样了？我看到的短讯就写到这儿。",
+          "likes": 32,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-05",
+          "author": "moss9",
+          "createdAt": "2026-12-04T06:03:09.659Z",
+          "replyTo": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "text": "回回见的都是空壳，这回还等它自己松脚啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。",
+              "src": "assets/emotes/gsm/heh.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-06",
+          "author": "wednesday6",
+          "createdAt": "2026-12-04T08:24:47.887Z",
+          "replyTo": "gsm-20261204090352-a9d27666-819554f310bd",
+          "text": "最烦这两根须子一晃就像要出来了，谁知道它还打算在碟底下蹲多久。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+              "src": "assets/emotes/gsm/doubt.webp"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。",
+              "src": "assets/emotes/gsm/wait.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-04T09:14:31.094Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a9fd4bc52823bdf2e69f26744c88304144ebef865fdef6af50af13e4a2fdff67",
+      "planDigest": "6afdffd0d177fcdea7e9e1d03c7745ccc72b80bbba25315ebc6b2fe645dcc979",
+      "posts": [
+        {
+          "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+          "author": "guest-ba8ce9477e77dd65",
+          "guest": {
+            "name": "8842YY"
+          },
+          "createdAt": "2026-12-03T22:38:10.000Z",
+          "replyTo": null,
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+              "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "author": "guest-afbe466c2e8bacce",
+          "guest": {
+            "name": "88__653"
+          },
+          "createdAt": "2026-12-04T01:10:43.659Z",
+          "replyTo": null,
+          "text": "我盯着树皮上这只小虫等了半天，它的脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我就想问图里最靠前的那条腿，脚尖还勾着树皮呢。虫出来的时候，腿怎么从里头抽出去的？我每回见着的都是空壳。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+              "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-819554f310bd",
+          "author": "guest-2a1140b07f2b942e",
+          "guest": {
+            "name": "半拍_8000"
+          },
+          "createdAt": "2026-12-04T08:23:48.887Z",
+          "replyTo": null,
+          "text": "整只蟋蟀都钻碟底下了，还伸两根须子在我眼前晃。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261204090352-a9d27666-819554f310bd/media/dish.webp",
+              "alt": "陶碟底下的窄缝里伸出两根细长的触须，虫身隐在碟下。"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+              "src": "assets/emotes/gsm/speechless.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-52623c0674dd",
+          "author": "twosteps8",
+          "createdAt": "2026-12-04T08:27:06.289Z",
+          "replyTo": null,
+          "text": "南加州的博尔萨奇卡州立海滩上，冲上来一条有毒的黄腹海蛇。发现时它还活着，据说没什么精神，状况挺差。后来怎么样了？我看到的短讯就写到这儿。",
+          "likes": 32,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-05",
+          "author": "moss9",
+          "createdAt": "2026-12-04T06:03:09.659Z",
+          "replyTo": "gsm-20261204090352-a9d27666-5949ff4b3069",
+          "text": "回回见的都是空壳，这回还等它自己松脚啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。",
+              "src": "assets/emotes/gsm/heh.webp"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261204090352-a9d27666-06",
+          "author": "wednesday6",
+          "createdAt": "2026-12-04T08:24:47.887Z",
+          "replyTo": "gsm-20261204090352-a9d27666-819554f310bd",
+          "text": "最烦这个。须子一晃就像要出来了，谁知道它还要在碟底下蹲多久。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+              "src": "assets/emotes/gsm/doubt.webp"
+            },
+            {
+              "kind": "emote",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。",
+              "src": "assets/emotes/gsm/wait.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-04T09:14:46.642Z"
+    }
+  ]
+}

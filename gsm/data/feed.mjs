@@ -1,5 +1,47 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "twosteps8": {
+    "handle": "twosteps8",
+    "name": "两步远",
+    "bio": "出去看看，顺便认路。",
+    "avatarImage": "/gsm/assets/avatars/twosteps8.webp?v=05a84418ff61",
+    "color": "rose"
+  },
+  "wednesday6": {
+    "handle": "wednesday6",
+    "name": "周三换皮",
+    "bio": "名字先这么叫着。",
+    "avatarImage": "/gsm/assets/avatars/wednesday6.webp?v=d880f2ec2809",
+    "color": "sage"
+  },
+  "guest-2a1140b07f2b942e": {
+    "handle": "guest-2a1140b07f2b942e",
+    "name": "半拍_8000",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-2a1140b07f2b942e.webp?v=8ba191455bd7",
+    "color": "sand"
+  },
+  "moss9": {
+    "handle": "moss9",
+    "name": "阿苔",
+    "bio": "水滴也值得看一会儿。",
+    "avatarImage": "/gsm/assets/avatars/moss9.webp?v=fc1a392905b0",
+    "color": "sand"
+  },
+  "guest-afbe466c2e8bacce": {
+    "handle": "guest-afbe466c2e8bacce",
+    "name": "88__653",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-afbe466c2e8bacce.webp?v=c4197b1129be",
+    "color": "sage"
+  },
+  "guest-ba8ce9477e77dd65": {
+    "handle": "guest-ba8ce9477e77dd65",
+    "name": "8842YY",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-ba8ce9477e77dd65.webp?v=c4197b1129be",
+    "color": "sand"
+  },
   "guest-ada78d7e4c5a14dc": {
     "handle": "guest-ada78d7e4c5a14dc",
     "name": "小年3373",
@@ -96,13 +138,6 @@ export const profiles = {
     "name": "momo",
     "bio": "",
     "avatarImage": "/gsm/assets/avatars/guest-23fb3e72ce0fa544.webp?v=c4197b1129be",
-    "color": "sand"
-  },
-  "moss9": {
-    "handle": "moss9",
-    "name": "阿苔",
-    "bio": "水滴也值得看一会儿。",
-    "avatarImage": "/gsm/assets/avatars/moss9.webp?v=fc1a392905b0",
     "color": "sand"
   },
   "leafback7": {
@@ -215,13 +250,6 @@ export const profiles = {
     "name": "AB12",
     "bio": "",
     "avatarImage": "/gsm/assets/avatars/guest-a0af06ceb699ca1d.webp?v=d880f2ec2809",
-    "color": "sage"
-  },
-  "wednesday6": {
-    "handle": "wednesday6",
-    "name": "周三换皮",
-    "bio": "名字先这么叫着。",
-    "avatarImage": "/gsm/assets/avatars/wednesday6.webp?v=d880f2ec2809",
     "color": "sage"
   },
   "guest-4e3022a5d44212e3": {
@@ -573,16 +601,332 @@ export const profiles = {
     "bio": "门口留一点空就好。",
     "avatarImage": "/gsm/assets/avatars/smallhide2.webp?v=8ba191455bd7",
     "color": "sage"
-  },
-  "twosteps8": {
-    "handle": "twosteps8",
-    "name": "两步远",
-    "bio": "出去看看，顺便认路。",
-    "avatarImage": "/gsm/assets/avatars/twosteps8.webp?v=05a84418ff61",
-    "color": "rose"
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261204090352-a9d27666-52623c0674dd",
+    "date": "2026-12-04T16:27:06.289+08:00",
+    "createdAt": 1796372826289,
+    "author": "twosteps8",
+    "likes": 32,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "南加州的博尔萨奇卡州立海滩上，冲上来一条有毒的黄腹海蛇。发现时它还活着，据说没什么精神，状况挺差。后来怎么样了？我看到的短讯就写到这儿。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "南加州的博尔萨奇卡州立海滩上，冲上来一条有毒的黄腹海蛇。发现时它还活着，据说没什么精神，状况挺差。后来怎么样了？我看到的短讯就写到这儿。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "南加州的博尔萨奇卡州立海滩上，冲上来一条有毒的黄腹海蛇。发现时它还活着，据说没什么精神，状况挺差。后来怎么样了？我看到的短讯就写到这儿。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261204090352-a9d27666-06",
+    "date": "2026-12-04T16:24:47.887+08:00",
+    "createdAt": 1796372687887,
+    "author": "wednesday6",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "最烦这个。须子一晃就像要出来了，谁知道它还要在碟底下蹲多久。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/wait.webp",
+          "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "最烦这个。须子一晃就像要出来了，谁知道它还要在碟底下蹲多久。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/wait.webp",
+          "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "最烦这个。须子一晃就像要出来了，谁知道它还要在碟底下蹲多久。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/wait.webp",
+          "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261204090352-a9d27666-819554f310bd"
+  },
+  {
+    "id": "gsm-20261204090352-a9d27666-819554f310bd",
+    "date": "2026-12-04T16:23:48.887+08:00",
+    "createdAt": 1796372628887,
+    "author": "guest-2a1140b07f2b942e",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "整只蟋蟀都钻碟底下了，还伸两根须子在我眼前晃。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261204090352-a9d27666-819554f310bd/media/dish.webp",
+          "alt": "陶碟底下的窄缝里伸出两根细长的触须，虫身隐在碟下。",
+          "width": 1152,
+          "height": 648
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "整只蟋蟀都钻碟底下了，还伸两根须子在我眼前晃。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261204090352-a9d27666-819554f310bd/media/dish.webp",
+          "alt": "陶碟底下的窄缝里伸出两根细长的触须，虫身隐在碟下。",
+          "width": 1152,
+          "height": 648
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "整只蟋蟀都钻碟底下了，还伸两根须子在我眼前晃。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261204090352-a9d27666-819554f310bd/media/dish.webp",
+          "alt": "陶碟底下的窄缝里伸出两根细长的触须，虫身隐在碟下。",
+          "width": 1152,
+          "height": 648
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261204090352-a9d27666-05",
+    "date": "2026-12-04T14:03:09.659+08:00",
+    "createdAt": 1796364189659,
+    "author": "moss9",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "回回见的都是空壳，这回还等它自己松脚啊？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/heh.webp",
+          "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "回回见的都是空壳，这回还等它自己松脚啊？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/heh.webp",
+          "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "回回见的都是空壳，这回还等它自己松脚啊？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/heh.webp",
+          "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261204090352-a9d27666-5949ff4b3069"
+  },
+  {
+    "id": "gsm-20261204090352-a9d27666-5949ff4b3069",
+    "date": "2026-12-04T09:10:43.659+08:00",
+    "createdAt": 1796346643659,
+    "author": "guest-afbe466c2e8bacce",
+    "likes": 4,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我盯着树皮上这只小虫等了半天，它的脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我就想问图里最靠前的那条腿，脚尖还勾着树皮呢。虫出来的时候，腿怎么从里头抽出去的？我每回见着的都是空壳。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+          "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我盯着树皮上这只小虫等了半天，它的脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我就想问图里最靠前的那条腿，脚尖还勾着树皮呢。虫出来的时候，腿怎么从里头抽出去的？我每回见着的都是空壳。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+          "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我盯着树皮上这只小虫等了半天，它的脚一直扒在原处。我挪到侧面才看见，背上豁着一道缝，里面早就空了。\n\n我就想问图里最靠前的那条腿，脚尖还勾着树皮呢。虫出来的时候，腿怎么从里头抽出去的？我每回见着的都是空壳。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261204090352-a9d27666-5949ff4b3069/media/shell.webp",
+          "alt": "树皮上留着一枚浅褐色虫蜕，背上裂开，弯曲的腿仍勾着树皮。",
+          "width": 1152,
+          "height": 864
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261204090352-a9d27666-0808f1ff2ad7",
+    "date": "2026-12-04T06:38:10+08:00",
+    "createdAt": 1796337490000,
+    "author": "guest-ba8ce9477e77dd65",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+          "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+          "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "大家好，刚读到一段视频介绍。发帖的人说，自家大儿子正在给家里的两只豹纹守宫豆豆和妞妞做个带帘子的躲避屋，还招呼大家去看。我倒想看看那帘子。\n（读完介绍，想象了一下这个入口。）"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261204090352-a9d27666-0808f1ff2ad7/media/curtain.webp",
+          "alt": "想象中的躲避屋入口。拱门前垂着一道帘子，一边稍稍掀起。",
+          "width": 1152,
+          "height": 864
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261203085712-d292dca8-12b8bc674264",
     "date": "2026-12-03T15:49:03.174+08:00",
