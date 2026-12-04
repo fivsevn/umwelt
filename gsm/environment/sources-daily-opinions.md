@@ -57,43 +57,36 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-04 06:18:41（北京时间）
+采集时间：2026-12-04 19:40:23（北京时间）
 
 ### 讨论 1
 
-RSS 摘要。
-
-1. **发言者 1**：Venomous Yellow-bellied Sea Snake Washes Ashore at SoCal’s Bolsa Chica State Beach  
-     
-   The snake was alive when discovered but was reportedly lethargic and in poor condition.
+1. **发言者 1**：🐍 Did you know the Black-headed Python uses its glossy, jet-black head to absorb morning heat? Spotting this uncommon beauty is a rare treat\! Check out community logs at \[链接隐去\] BlackHeadedPython Reptiles wildlife 发言者 1
 
 ### 讨论 2
 
-1. **发言者 1**：Hic sunt dracones Komodoenses for TongueOutTuesday 🐉  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**："\[T\]he legless pygopod geckos aren’t quite like their slithering nonsnake kin. Pygopods have dietary pickiness and physical diversity patterns that are more reminiscent of those found in snakes than in other legless lizards, researchers report in a preprint posted at \[链接隐去\] on October 23."  
+   \[链接隐去\]
+
+2. **发言者 2**（回复第 1 条）：发言者 1 Looks like this is the original paper \(doesn't need a sign in\) - I hadn't realised there were any non-snake snake-like things\!;  
+   \[链接隐去\]  
+   content/10.64898/2026.06.22.733657v1
+
+3. **发言者 1**（回复第 2 条）：发言者 2 Yes, that's the one.  
+   There is now a v2 of the paper:  
+   \[链接隐去\]
 
 ### 讨论 3
-
-1. **发言者 1**：Mon blogue expose des gestes écocitoyens et des technologies vertes, dans le domaine du logement, du jardinage, du transport et de l'énergie, du textile et de la mode, l'agriculture et l'alimentation, la santé et le bien-être, la finance responsable, ainsi que des références de livres  
-   \[链接隐去\]
-
-### 讨论 4
-
-1. **发言者 1**："\[T\]his study aims to identify and characterize amphibian- and reptile-inspired Pokémon by establishing morphological, ecological, and behavioral correspondences with real zoological groups."  
-   \[链接隐去\]
-
-### 讨论 5
-
-1. **发言者 1**：A few days ago I found this little gentleman in our hallway. He was really still when I collected him up and popped him outside, but eventually ran off.. I think he might've been in a bit of shock.  
-   Then tonight I found this other little guy in our bathroom. He was definitely not still when I collected him up, and tried to run straight back inside when I put him in the garden.  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 6
 
 1. **发言者 1**：Graphic spiny lizard or mesquite lizard - Mexico City, México, November 2026  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 7
+### 讨论 4
+
+1. **发言者 1**：Mon blogue expose des gestes écocitoyens et des technologies vertes, dans le domaine du logement, du jardinage, du transport et de l'énergie, du textile et de la mode, l'agriculture et l'alimentation, la santé et le bien-être, la finance responsable, ainsi que des références de livres  
+   \[链接隐去\]
+
+### 讨论 5
 
 1. **发言者 1**：When I went out the back door with my dog, Guapo, a few minutes ago there was a thin checkered garter snake on the back step that slithered away into a crevice before I could take a photo of it. Then I noticed this larger checkered garter snake at the bottom of the step. Guapo did not notice either of them.  
    Wondering if the thinner and smaller snake was a baby, I learned that garter snakes typically bear several live young, unlike about 70% of snakes that lay eggs. I have seen other checkered garter snakes in our back yard, so we may have a whole “knot” of them now. Garter snakes are mildly venomous, but their bite usually poses no serious threat to humans unless the human has an allergic reaction.  
@@ -101,22 +94,12 @@ RSS 摘要。
 
 2. **发言者 2**（回复第 1 条）：发言者 1 neato
 
-### 讨论 8
-
-1. **发言者 1**：🐍 Did you know the Black-headed Python uses its glossy, jet-black head to absorb morning heat? Spotting this uncommon beauty is a rare treat\! Check out community logs at \[链接隐去\] BlackHeadedPython Reptiles wildlife 发言者 1
-
-### 讨论 9
+### 讨论 6
 
 1. **发言者 1**：Collared lizard at the zoo  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 10
-
-1. **发言者 1**：Hi everyone,  
-     
-   Today I’d like to share a video. My older son is putting together this curtain hide for my leopard geckos Doudou and Niuniu. Hope you enjoy it\!
-
-### 讨论 11
+### 讨论 7
 
 1. **发言者 1**：lizard （2026-12-1）  
    說要陪伴，要怎麼陪伴？  
@@ -158,5 +141,31 @@ RSS 摘要。
 
 6. **发言者 2**（回复第 3 条）：发言者 1 想了想，不如當作小型讀書會看待吧～  
    每個人的能量和關注的時間是有限的，別人怎麼分配也管不著
+
+### 讨论 8
+
+1. **发言者 1**：Hic sunt dracones Komodoenses for TongueOutTuesday 🐉  
+   \[图片或视频省略，未读取画面\]
+
+2. **发言者 2**（回复第 1 条）：It's such an awesome lizard\! I mean dragon :\)
+
+3. **发言者 3**（回复第 1 条）：Gorgeous\!\!
+
+4. **发言者 1**（回复第 3 条）：Thanks 🙂 Unfortunately, a zookeeper was already jingling the keys as it was closing time and we were the last people in there. 🫣
+
+5. **发言者 1**（回复第 2 条）：Big mean dragon\! ☝️😋
+
+6. **发言者 4**（回复第 1 条）：Oh? Where did you meet one of these?
+
+### 讨论 9
+
+1. **发言者 1**：A few days ago I found this little gentleman in our hallway. He was really still when I collected him up and popped him outside, but eventually ran off.. I think he might've been in a bit of shock.  
+   Then tonight I found this other little guy in our bathroom. He was definitely not still when I collected him up, and tried to run straight back inside when I put him in the garden.  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 10
+
+1. **发言者 1**："\[T\]his study aims to identify and characterize amphibian- and reptile-inspired Pokémon by establishing morphological, ecological, and behavioral correspondences with real zoological groups."  
+   \[链接隐去\]
 
 <!-- samples:end -->
