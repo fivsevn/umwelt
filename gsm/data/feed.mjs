@@ -1,5 +1,33 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-7a27aec8b6b5b1b3": {
+    "handle": "guest-7a27aec8b6b5b1b3",
+    "name": "团团_6631",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-7a27aec8b6b5b1b3.webp?v=f8a2a28d808e",
+    "color": "rose"
+  },
+  "guest-4b8f559b37fde840": {
+    "handle": "guest-4b8f559b37fde840",
+    "name": "tutu8_9056",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-4b8f559b37fde840.webp?v=c4197b1129be",
+    "color": "sage"
+  },
+  "mango27": {
+    "handle": "mango27",
+    "name": "小满",
+    "bio": "吃完这口再说。",
+    "avatarImage": "/gsm/assets/avatars/mango27.webp?v=5503ca0b5993",
+    "color": "rose"
+  },
+  "guest-b391371224a0b001": {
+    "handle": "guest-b391371224a0b001",
+    "name": "咸鱼_442",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-b391371224a0b001.webp?v=c4197b1129be",
+    "color": "rose"
+  },
   "twosteps8": {
     "handle": "twosteps8",
     "name": "两步远",
@@ -153,13 +181,6 @@ export const profiles = {
     "bio": "",
     "avatarImage": "/gsm/assets/avatars/guest-c2be175c851013f7.webp?v=3a99410baa47",
     "color": "sand"
-  },
-  "mango27": {
-    "handle": "mango27",
-    "name": "小满",
-    "bio": "吃完这口再说。",
-    "avatarImage": "/gsm/assets/avatars/mango27.webp?v=5503ca0b5993",
-    "color": "rose"
   },
   "guest-31bbf1ff3d0ad13c": {
     "handle": "guest-31bbf1ff3d0ad13c",
@@ -604,6 +625,140 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261205090226-b149e6ff-04",
+    "date": "2026-12-05T16:55:46.391+08:00",
+    "createdAt": 1796460946391,
+    "author": "guest-7a27aec8b6b5b1b3",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "可碗沿也分里外啊，那点吃的是蹭在哪一边？"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "可碗沿也分里外啊，那点吃的是蹭在哪一边？"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "可碗沿也分里外啊，那点吃的是蹭在哪一边？"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261205090226-b149e6ff-03"
+  },
+  {
+    "id": "gsm-20261205090226-b149e6ff-03",
+    "date": "2026-12-05T16:45:06.391+08:00",
+    "createdAt": 1796460306391,
+    "author": "guest-4b8f559b37fde840",
+    "likes": 4,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "碗沿上那点你够得着吗？要是够得着，怎么就不算你那份了？"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "碗沿上那点你够得着吗？要是够得着，怎么就不算你那份了？"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "碗沿上那点你够得着吗？要是够得着，怎么就不算你那份了？"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261205090226-b149e6ff-e08fef0d7fa6"
+  },
+  {
+    "id": "gsm-20261205090226-b149e6ff-e08fef0d7fa6",
+    "date": "2026-12-05T16:44:07.391+08:00",
+    "createdAt": 1796460247391,
+    "author": "mango27",
+    "likes": 7,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "碗底那点吃的，还没蹭在碗沿上的多。就这还用个碗装。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/heh.webp",
+          "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "碗底那点吃的，还没蹭在碗沿上的多。就这还用个碗装。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/heh.webp",
+          "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "碗底那点吃的，还没蹭在碗沿上的多。就这还用个碗装。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/heh.webp",
+          "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261205090226-b149e6ff-b7034371c83f",
+    "date": "2026-12-05T12:58:30+08:00",
+    "createdAt": 1796446710000,
+    "author": "guest-b391371224a0b001",
+    "likes": 1,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "刚读到一句，说叶鼻蛇的交配行为可能还用得上鼻子。怎么个用法啊？"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "刚读到一句，说叶鼻蛇的交配行为可能还用得上鼻子。怎么个用法啊？"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "刚读到一句，说叶鼻蛇的交配行为可能还用得上鼻子。怎么个用法啊？"
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261204090352-a9d27666-52623c0674dd",
     "date": "2026-12-04T16:27:06.289+08:00",

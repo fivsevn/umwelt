@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261205090226-b149e6ff",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "05c63c583e26f22221b2a8ba356257133585a9845546612fada787cfd85bcc31",
+      "planDigest": "4ba5b69e884aac3f21d67161d2decd774934bcc2f84cf485e4b1fb31ecfb4482",
+      "posts": [
+        {
+          "id": "gsm-20261205090226-b149e6ff-b7034371c83f",
+          "author": "guest-b391371224a0b001",
+          "guest": {
+            "name": "咸鱼_442"
+          },
+          "createdAt": "2026-12-05T04:58:30.000Z",
+          "replyTo": null,
+          "text": "刚读到一条介绍，说叶鼻蛇交配的时候，可能会用上那叶片似的鼻尖。怎么个用法啊？",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-05T09:03:24.093Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "05c63c583e26f22221b2a8ba356257133585a9845546612fada787cfd85bcc31",
+      "planDigest": "4ba5b69e884aac3f21d67161d2decd774934bcc2f84cf485e4b1fb31ecfb4482",
+      "posts": [
+        {
+          "id": "gsm-20261205090226-b149e6ff-b7034371c83f",
+          "author": "guest-b391371224a0b001",
+          "guest": {
+            "name": "咸鱼_442"
+          },
+          "createdAt": "2026-12-05T04:58:30.000Z",
+          "replyTo": null,
+          "text": "刚读到一句，说叶鼻蛇的交配行为可能还用得上鼻子。怎么个用法啊？",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-05T09:04:06.574Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "05c63c583e26f22221b2a8ba356257133585a9845546612fada787cfd85bcc31",
+      "planDigest": "4ba5b69e884aac3f21d67161d2decd774934bcc2f84cf485e4b1fb31ecfb4482",
+      "posts": [
+        {
+          "id": "gsm-20261205090226-b149e6ff-b7034371c83f",
+          "author": "guest-b391371224a0b001",
+          "guest": {
+            "name": "咸鱼_442"
+          },
+          "createdAt": "2026-12-05T04:58:30.000Z",
+          "replyTo": null,
+          "text": "刚读到一句，说叶鼻蛇的交配行为可能还用得上鼻子。怎么个用法啊？",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261205090226-b149e6ff-e08fef0d7fa6",
+          "author": "mango27",
+          "createdAt": "2026-12-05T08:44:07.391Z",
+          "replyTo": null,
+          "text": "碗沿上那一抹都比碗底的多，就这还用个碗装。",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-05T09:04:48.659Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "05c63c583e26f22221b2a8ba356257133585a9845546612fada787cfd85bcc31",
+      "planDigest": "4ba5b69e884aac3f21d67161d2decd774934bcc2f84cf485e4b1fb31ecfb4482",
+      "posts": [
+        {
+          "id": "gsm-20261205090226-b149e6ff-b7034371c83f",
+          "author": "guest-b391371224a0b001",
+          "guest": {
+            "name": "咸鱼_442"
+          },
+          "createdAt": "2026-12-05T04:58:30.000Z",
+          "replyTo": null,
+          "text": "刚读到一句，说叶鼻蛇的交配行为可能还用得上鼻子。怎么个用法啊？",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261205090226-b149e6ff-e08fef0d7fa6",
+          "author": "mango27",
+          "createdAt": "2026-12-05T08:44:07.391Z",
+          "replyTo": null,
+          "text": "碗底那点吃的，还没蹭在碗沿上的多。就这还用个碗装。",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-05T09:05:22.127Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "05c63c583e26f22221b2a8ba356257133585a9845546612fada787cfd85bcc31",
+      "planDigest": "4ba5b69e884aac3f21d67161d2decd774934bcc2f84cf485e4b1fb31ecfb4482",
+      "posts": [
+        {
+          "id": "gsm-20261205090226-b149e6ff-b7034371c83f",
+          "author": "guest-b391371224a0b001",
+          "guest": {
+            "name": "咸鱼_442"
+          },
+          "createdAt": "2026-12-05T04:58:30.000Z",
+          "replyTo": null,
+          "text": "刚读到一句，说叶鼻蛇的交配行为可能还用得上鼻子。怎么个用法啊？",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261205090226-b149e6ff-e08fef0d7fa6",
+          "author": "mango27",
+          "createdAt": "2026-12-05T08:44:07.391Z",
+          "replyTo": null,
+          "text": "碗底那点吃的，还没蹭在碗沿上的多。就这还用个碗装。",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261205090226-b149e6ff-03",
+          "author": "guest-4b8f559b37fde840",
+          "guest": {
+            "name": "tutu8_9056"
+          },
+          "createdAt": "2026-12-05T08:45:06.391Z",
+          "replyTo": "gsm-20261205090226-b149e6ff-e08fef0d7fa6",
+          "text": "碗沿上那点你够得着吗？够得着干吗光数碗底的。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-05T09:06:06.745Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "05c63c583e26f22221b2a8ba356257133585a9845546612fada787cfd85bcc31",
+      "planDigest": "4ba5b69e884aac3f21d67161d2decd774934bcc2f84cf485e4b1fb31ecfb4482",
+      "posts": [
+        {
+          "id": "gsm-20261205090226-b149e6ff-b7034371c83f",
+          "author": "guest-b391371224a0b001",
+          "guest": {
+            "name": "咸鱼_442"
+          },
+          "createdAt": "2026-12-05T04:58:30.000Z",
+          "replyTo": null,
+          "text": "刚读到一句，说叶鼻蛇的交配行为可能还用得上鼻子。怎么个用法啊？",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261205090226-b149e6ff-e08fef0d7fa6",
+          "author": "mango27",
+          "createdAt": "2026-12-05T08:44:07.391Z",
+          "replyTo": null,
+          "text": "碗底那点吃的，还没蹭在碗沿上的多。就这还用个碗装。",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261205090226-b149e6ff-03",
+          "author": "guest-4b8f559b37fde840",
+          "guest": {
+            "name": "tutu8_9056"
+          },
+          "createdAt": "2026-12-05T08:45:06.391Z",
+          "replyTo": "gsm-20261205090226-b149e6ff-e08fef0d7fa6",
+          "text": "碗沿上那点你够得着吗？要是够得着，怎么就不算你那份了？",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-05T09:06:39.318Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "05c63c583e26f22221b2a8ba356257133585a9845546612fada787cfd85bcc31",
+      "planDigest": "4ba5b69e884aac3f21d67161d2decd774934bcc2f84cf485e4b1fb31ecfb4482",
+      "posts": [
+        {
+          "id": "gsm-20261205090226-b149e6ff-b7034371c83f",
+          "author": "guest-b391371224a0b001",
+          "guest": {
+            "name": "咸鱼_442"
+          },
+          "createdAt": "2026-12-05T04:58:30.000Z",
+          "replyTo": null,
+          "text": "刚读到一句，说叶鼻蛇的交配行为可能还用得上鼻子。怎么个用法啊？",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261205090226-b149e6ff-e08fef0d7fa6",
+          "author": "mango27",
+          "createdAt": "2026-12-05T08:44:07.391Z",
+          "replyTo": null,
+          "text": "碗底那点吃的，还没蹭在碗沿上的多。就这还用个碗装。",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261205090226-b149e6ff-03",
+          "author": "guest-4b8f559b37fde840",
+          "guest": {
+            "name": "tutu8_9056"
+          },
+          "createdAt": "2026-12-05T08:45:06.391Z",
+          "replyTo": "gsm-20261205090226-b149e6ff-e08fef0d7fa6",
+          "text": "碗沿上那点你够得着吗？要是够得着，怎么就不算你那份了？",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261205090226-b149e6ff-04",
+          "author": "guest-7a27aec8b6b5b1b3",
+          "guest": {
+            "name": "团团_6631"
+          },
+          "createdAt": "2026-12-05T08:55:46.391Z",
+          "replyTo": "gsm-20261205090226-b149e6ff-03",
+          "text": "可碗沿也分里外啊，那点吃的是蹭在哪一边？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-05T09:07:18.699Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "05c63c583e26f22221b2a8ba356257133585a9845546612fada787cfd85bcc31",
+      "planDigest": "4ba5b69e884aac3f21d67161d2decd774934bcc2f84cf485e4b1fb31ecfb4482",
+      "posts": [
+        {
+          "id": "gsm-20261205090226-b149e6ff-b7034371c83f",
+          "author": "guest-b391371224a0b001",
+          "guest": {
+            "name": "咸鱼_442"
+          },
+          "createdAt": "2026-12-05T04:58:30.000Z",
+          "replyTo": null,
+          "text": "刚读到一句，说叶鼻蛇的交配行为可能还用得上鼻子。怎么个用法啊？",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261205090226-b149e6ff-e08fef0d7fa6",
+          "author": "mango27",
+          "createdAt": "2026-12-05T08:44:07.391Z",
+          "replyTo": null,
+          "text": "碗底那点吃的，还没蹭在碗沿上的多。就这还用个碗装。",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261205090226-b149e6ff-03",
+          "author": "guest-4b8f559b37fde840",
+          "guest": {
+            "name": "tutu8_9056"
+          },
+          "createdAt": "2026-12-05T08:45:06.391Z",
+          "replyTo": "gsm-20261205090226-b149e6ff-e08fef0d7fa6",
+          "text": "碗沿上那点你够得着吗？要是够得着，怎么就不算你那份了？",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261205090226-b149e6ff-04",
+          "author": "guest-7a27aec8b6b5b1b3",
+          "guest": {
+            "name": "团团_6631"
+          },
+          "createdAt": "2026-12-05T08:55:46.391Z",
+          "replyTo": "gsm-20261205090226-b149e6ff-03",
+          "text": "可碗沿也分里外啊，那点吃的是蹭在哪一边？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-05T09:07:59.236Z"
+    }
+  ]
+}
