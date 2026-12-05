@@ -57,34 +57,27 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-04 19:40:23（北京时间）
+采集时间：2026-12-05 12:44:03（北京时间）
 
 ### 讨论 1
 
-1. **发言者 1**：🐍 Did you know the Black-headed Python uses its glossy, jet-black head to absorb morning heat? Spotting this uncommon beauty is a rare treat\! Check out community logs at \[链接隐去\] BlackHeadedPython Reptiles wildlife 发言者 1
+1. **发言者 1**：A few days ago I found this little gentleman in our hallway. He was really still when I collected him up and popped him outside, but eventually ran off.. I think he might've been in a bit of shock.  
+   Then tonight I found this other little guy in our bathroom. He was definitely not still when I collected him up, and tried to run straight back inside when I put him in the garden.  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 2
-
-1. **发言者 1**："\[T\]he legless pygopod geckos aren’t quite like their slithering nonsnake kin. Pygopods have dietary pickiness and physical diversity patterns that are more reminiscent of those found in snakes than in other legless lizards, researchers report in a preprint posted at \[链接隐去\] on October 23."  
-   \[链接隐去\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 Looks like this is the original paper \(doesn't need a sign in\) - I hadn't realised there were any non-snake snake-like things\!;  
-   \[链接隐去\]  
-   content/10.64898/2026.06.22.733657v1
-
-3. **发言者 1**（回复第 2 条）：发言者 2 Yes, that's the one.  
-   There is now a v2 of the paper:  
-   \[链接隐去\]
-
-### 讨论 3
 
 1. **发言者 1**：Graphic spiny lizard or mesquite lizard - Mexico City, México, November 2026  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 4
+### 讨论 3
 
 1. **发言者 1**：Mon blogue expose des gestes écocitoyens et des technologies vertes, dans le domaine du logement, du jardinage, du transport et de l'énergie, du textile et de la mode, l'agriculture et l'alimentation, la santé et le bien-être, la finance responsable, ainsi que des références de livres  
    \[链接隐去\]
+
+### 讨论 4
+
+1. **发言者 1**：🐍 Did you know the Black-headed Python uses its glossy, jet-black head to absorb morning heat? Spotting this uncommon beauty is a rare treat\! Check out community logs at \[链接隐去\] BlackHeadedPython Reptiles wildlife 发言者 1
 
 ### 讨论 5
 
@@ -96,53 +89,37 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 ### 讨论 6
 
-1. **发言者 1**：Collared lizard at the zoo  
+1. **发言者 1**：This komodo dragon looks like it's really enjoying the sun. Another from my first visit to the SF Zoo, where I enjoyed an afternoon walking around with my camera. photography darktable sanfrancisco zoo sfzoo komododragon lizard nikon d200  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 7
 
-1. **发言者 1**：lizard （2026-12-1）  
-   說要陪伴，要怎麼陪伴？  
-   說不要下海相處要給模板引導？到底？  
-   然後說翠上看到酸言很不高興  
-   現在在大放厥詞 文組懂理好帥好帥   
-   難道是因為平常都在拉票  
-   今天才有空出來喔 = =  
-   我覺得他還是別用脆去睡覺吧…  
-   \(\[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 誰呀？好糊
-
-3. **发言者 1**（回复第 1 条）：順便說M發起的討論  
-   1. 我覺得會影響「最大因素」的戰場   
-   例如把女性議題擺在台海危機之前 都會造成失焦  
-   所以我不想擅入那些耳語  
-   這是我會在那邊說「你覺得有必要交戰就去」  
-   我的意圖有認同但不鼓動  
-   2.  
-   m自己說有激進的必要   
-   因為那對他而言可能是生死存亡 這我肯認  
-   我只是不想cook 讓奇怪的思想例如阿虎輸出   
-   3.  
-   大家說的都很好 很對  
-   我沒有什麼要反駁的  
-   這是我說懂的都懂的原因  
-   一直在不是板機性質的議題上cook   
-   我覺得對阿虎這種人會有反效果  
-   甚至我主張不要用翠了   
-   看那些垃圾話真的對人生意義有限 除非那是你的工作  
-   否則會失去彈性  
-   \(以上先放在自己心理\)
-
-4. **发言者 2**（回复第 3 条）：发言者 1 講話和態度不夠有彈性真的會造成反效果，我是連吵都比想吵，各種形式的己願他力我都選擇看戲，知得自己的格局和平時能推的力道到哪比較實際，別浪費時間在無效的人身上我贊成
-
-5. **发言者 1**（回复第 2 条）：发言者 2 維克多 不過我覺得不用深究也沒關係
-
-6. **发言者 2**（回复第 3 条）：发言者 1 想了想，不如當作小型讀書會看待吧～  
-   每個人的能量和關注的時間是有限的，別人怎麼分配也管不著
+1. **发言者 1**：Discover how leaf-nosed snakes might use their unique snouts in distinct mating behaviors. \[链接隐去\]
 
 ### 讨论 8
+
+1. **发言者 1**：Collared lizard at the zoo  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 9
+
+1. **发言者 1**："\[T\]his study aims to identify and characterize amphibian- and reptile-inspired Pokémon by establishing morphological, ecological, and behavioral correspondences with real zoological groups."  
+   \[链接隐去\]
+
+### 讨论 10
+
+1. **发言者 1**：I like big lizards and I cannot lie but it's also important to appreciate the little things in life, like this tiny Elegant Snake-eyed Skink, a.k.a. Fence Skink, or Cryptoblepharus pulcher if you're being formal.  
+   They are absolutely tiny, only about 8 cm long, most of which is tail, but are definitely worth taking a closer look at.  
+   \[图片或视频省略，未读取画面\]
+
+2. **发言者 1**（回复第 1 条）：The cream go-faster stripes running from their nose over their eyes and down either side of their back are rather stylish. Their scales are mildly iridescent too, which looks great in direct sunlight if you can get close enough to see.
+
+3. **发言者 1**（回复第 1 条）：A bigger lizard today, albeit fairly small for its species. It's an Eastern Water Dragon, Intellagama lesueurii lesueurii, splooting to soak up as much of today's intermittent sunshine as possible.  
+   \[图片或视频省略，未读取画面\]
+
+4. **发言者 2**（回复第 3 条）：发言者 1 quite a good looking lizard
+
+### 讨论 11
 
 1. **发言者 1**：Hic sunt dracones Komodoenses for TongueOutTuesday 🐉  
    \[图片或视频省略，未读取画面\]
@@ -156,16 +133,5 @@ node gsm/tools/engine/collect-gecko-opinions.js
 5. **发言者 1**（回复第 2 条）：Big mean dragon\! ☝️😋
 
 6. **发言者 4**（回复第 1 条）：Oh? Where did you meet one of these?
-
-### 讨论 9
-
-1. **发言者 1**：A few days ago I found this little gentleman in our hallway. He was really still when I collected him up and popped him outside, but eventually ran off.. I think he might've been in a bit of shock.  
-   Then tonight I found this other little guy in our bathroom. He was definitely not still when I collected him up, and tried to run straight back inside when I put him in the garden.  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 10
-
-1. **发言者 1**："\[T\]his study aims to identify and characterize amphibian- and reptile-inspired Pokémon by establishing morphological, ecological, and behavioral correspondences with real zoological groups."  
-   \[链接隐去\]
 
 <!-- samples:end -->
