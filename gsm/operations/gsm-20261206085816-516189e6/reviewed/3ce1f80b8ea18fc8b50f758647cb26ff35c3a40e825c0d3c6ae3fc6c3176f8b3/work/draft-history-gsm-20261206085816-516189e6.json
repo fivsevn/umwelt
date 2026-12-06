@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261206085816-516189e6",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "99aff68fa624119d48b82a7ab902dbc1ddf7fbd035016e61b937c0c20229e131",
+      "planDigest": "a7f02edd0d39f2f750c5c2ecfcd688c378325a747dec395b61e6394fa0b63ea1",
+      "posts": [
+        {
+          "id": "gsm-20261206085816-516189e6-7e791df7bcd8",
+          "author": "moss9",
+          "createdAt": "2026-12-06T04:28:48.000Z",
+          "replyTo": null,
+          "text": "看到有人贴了一句研究介绍，说是想找出哪些宝可梦的灵感来自两栖动物和爬行动物。要跟现实里的动物比一比，看长什么样、生活在什么环境里，还有平时会做些什么。我倒想知道，有没有哪只乍看不像，一动起来就特别像？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-06T08:59:10.104Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "99aff68fa624119d48b82a7ab902dbc1ddf7fbd035016e61b937c0c20229e131",
+      "planDigest": "a7f02edd0d39f2f750c5c2ecfcd688c378325a747dec395b61e6394fa0b63ea1",
+      "posts": [
+        {
+          "id": "gsm-20261206085816-516189e6-7e791df7bcd8",
+          "author": "moss9",
+          "createdAt": "2026-12-06T04:28:48.000Z",
+          "replyTo": null,
+          "text": "有人贴了一句研究介绍，想找出哪些宝可梦的灵感来自两栖动物或爬行动物。长什么样、住在哪儿、平时会做些什么，都拿来比一比，看跟现实中哪类动物对得上。我倒想知道，有没有哪只乍看不像，一动起来就特别像？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-06T08:59:45.847Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "99aff68fa624119d48b82a7ab902dbc1ddf7fbd035016e61b937c0c20229e131",
+      "planDigest": "a7f02edd0d39f2f750c5c2ecfcd688c378325a747dec395b61e6394fa0b63ea1",
+      "posts": [
+        {
+          "id": "gsm-20261206085816-516189e6-7e791df7bcd8",
+          "author": "moss9",
+          "createdAt": "2026-12-06T04:28:48.000Z",
+          "replyTo": null,
+          "text": "有人贴了一句研究介绍，想找出哪些宝可梦的灵感来自两栖动物或爬行动物。长什么样、住在哪儿、平时会做些什么，都拿来比一比，看跟现实中哪类动物对得上。我倒想知道，有没有哪只乍看不像，一动起来就特别像？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261206085816-516189e6-b414b6e6a5d0",
+          "author": "guest-ef0f386fa6f39128",
+          "guest": {
+            "name": "3305AB12"
+          },
+          "createdAt": "2026-12-06T04:45:42.009Z",
+          "replyTo": null,
+          "text": "科莫多巨蜥吐个舌头就有人喊龙，我都舔到自己鼻尖了，谁夸我一句啊。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-06T09:00:26.873Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "99aff68fa624119d48b82a7ab902dbc1ddf7fbd035016e61b937c0c20229e131",
+      "planDigest": "a7f02edd0d39f2f750c5c2ecfcd688c378325a747dec395b61e6394fa0b63ea1",
+      "posts": [
+        {
+          "id": "gsm-20261206085816-516189e6-7e791df7bcd8",
+          "author": "moss9",
+          "createdAt": "2026-12-06T04:28:48.000Z",
+          "replyTo": null,
+          "text": "有人贴了一句研究介绍，想找出哪些宝可梦的灵感来自两栖动物或爬行动物。长什么样、住在哪儿、平时会做些什么，都拿来比一比，看跟现实中哪类动物对得上。我倒想知道，有没有哪只乍看不像，一动起来就特别像？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261206085816-516189e6-b414b6e6a5d0",
+          "author": "guest-ef0f386fa6f39128",
+          "guest": {
+            "name": "3305AB12"
+          },
+          "createdAt": "2026-12-06T04:45:42.009Z",
+          "replyTo": null,
+          "text": "科莫多巨蜥的“吐舌星期二”还配了条小龙呢。我都舔到自己鼻尖了，谁夸我一句啊。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-06T09:00:58.005Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "99aff68fa624119d48b82a7ab902dbc1ddf7fbd035016e61b937c0c20229e131",
+      "planDigest": "a7f02edd0d39f2f750c5c2ecfcd688c378325a747dec395b61e6394fa0b63ea1",
+      "posts": [
+        {
+          "id": "gsm-20261206085816-516189e6-7e791df7bcd8",
+          "author": "moss9",
+          "createdAt": "2026-12-06T04:28:48.000Z",
+          "replyTo": null,
+          "text": "有人贴了一句研究介绍，想找出哪些宝可梦的灵感来自两栖动物或爬行动物。长什么样、住在哪儿、平时会做些什么，都拿来比一比，看跟现实中哪类动物对得上。我倒想知道，有没有哪只乍看不像，一动起来就特别像？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261206085816-516189e6-b414b6e6a5d0",
+          "author": "guest-ef0f386fa6f39128",
+          "guest": {
+            "name": "3305AB12"
+          },
+          "createdAt": "2026-12-06T04:45:42.009Z",
+          "replyTo": null,
+          "text": "科莫多巨蜥的“吐舌星期二”还配了条小龙呢。我都舔到自己鼻尖了，谁夸我一句啊。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261206085816-516189e6-a5be316b7e8b",
+          "author": "guest-c25d32f1465837b2",
+          "guest": {
+            "name": "7444圆圆"
+          },
+          "createdAt": "2026-12-06T07:09:45.479Z",
+          "replyTo": null,
+          "text": "这俩“享受”挨着看还挺逗。拍照那位逛动物园逛美了，顺嘴也替晒太阳的巨蜥美了一回。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261206085816-516189e6-a5be316b7e8b/media/excerpt.webp",
+              "alt": "两句相邻的译文里，两处“享受”用黄色标出：一处说巨蜥看起来享受晒太阳，一处说拍照的人享受逛动物园。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-06T09:01:54.760Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "99aff68fa624119d48b82a7ab902dbc1ddf7fbd035016e61b937c0c20229e131",
+      "planDigest": "a7f02edd0d39f2f750c5c2ecfcd688c378325a747dec395b61e6394fa0b63ea1",
+      "posts": [
+        {
+          "id": "gsm-20261206085816-516189e6-7e791df7bcd8",
+          "author": "moss9",
+          "createdAt": "2026-12-06T04:28:48.000Z",
+          "replyTo": null,
+          "text": "有人贴了一句研究介绍，想找出哪些宝可梦的灵感来自两栖动物或爬行动物。长什么样、住在哪儿、平时会做些什么，都拿来比一比，看跟现实中哪类动物对得上。我倒想知道，有没有哪只乍看不像，一动起来就特别像？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261206085816-516189e6-b414b6e6a5d0",
+          "author": "guest-ef0f386fa6f39128",
+          "guest": {
+            "name": "3305AB12"
+          },
+          "createdAt": "2026-12-06T04:45:42.009Z",
+          "replyTo": null,
+          "text": "科莫多巨蜥的“吐舌星期二”还配了条小龙呢。我都舔到自己鼻尖了，谁夸我一句啊。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261206085816-516189e6-a5be316b7e8b",
+          "author": "guest-c25d32f1465837b2",
+          "guest": {
+            "name": "7444圆圆"
+          },
+          "createdAt": "2026-12-06T07:09:45.479Z",
+          "replyTo": null,
+          "text": "这俩“享受”挨着看还挺逗。巨蜥那句还得加个“看起来”，拍照那位自己倒是真逛美了。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261206085816-516189e6-a5be316b7e8b/media/excerpt.webp",
+              "alt": "两句相邻的译文里，两处“享受”用黄色标出：一处说巨蜥看起来享受晒太阳，一处说拍照的人享受逛动物园。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-06T09:02:26.021Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "99aff68fa624119d48b82a7ab902dbc1ddf7fbd035016e61b937c0c20229e131",
+      "planDigest": "a7f02edd0d39f2f750c5c2ecfcd688c378325a747dec395b61e6394fa0b63ea1",
+      "posts": [
+        {
+          "id": "gsm-20261206085816-516189e6-7e791df7bcd8",
+          "author": "moss9",
+          "createdAt": "2026-12-06T04:28:48.000Z",
+          "replyTo": null,
+          "text": "有人贴了一句研究介绍，想找出哪些宝可梦的灵感来自两栖动物或爬行动物。长什么样、住在哪儿、平时会做些什么，都拿来比一比，看跟现实中哪类动物对得上。我倒想知道，有没有哪只乍看不像，一动起来就特别像？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261206085816-516189e6-b414b6e6a5d0",
+          "author": "guest-ef0f386fa6f39128",
+          "guest": {
+            "name": "3305AB12"
+          },
+          "createdAt": "2026-12-06T04:45:42.009Z",
+          "replyTo": null,
+          "text": "科莫多巨蜥的“吐舌星期二”还配了条小龙呢。我都舔到自己鼻尖了，谁夸我一句啊。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261206085816-516189e6-a5be316b7e8b",
+          "author": "guest-c25d32f1465837b2",
+          "guest": {
+            "name": "7444圆圆"
+          },
+          "createdAt": "2026-12-06T07:09:45.479Z",
+          "replyTo": null,
+          "text": "这俩“享受”挨着看还挺逗。巨蜥那句还得加个“看起来”，拍照那位自己倒是真逛美了。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261206085816-516189e6-a5be316b7e8b/media/excerpt.webp",
+              "alt": "两句相邻的译文里，两处“享受”用黄色标出：一处说巨蜥看起来享受晒太阳，一处说拍照的人享受逛动物园。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261206085816-516189e6-2718397e2757",
+          "author": "guest-8e14ae6096bc031a",
+          "guest": {
+            "name": "阿迟_6568"
+          },
+          "createdAt": "2026-12-06T07:33:17.622Z",
+          "replyTo": null,
+          "text": "那条说去中美洲的帖子里有句：“快看，好可爱的霸王龙！戳一下鼻尖。” V(^▽^)V~~\n\n蛇！我好喜欢蛇 v(♥_♥)v~~",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-06T09:02:56.354Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "99aff68fa624119d48b82a7ab902dbc1ddf7fbd035016e61b937c0c20229e131",
+      "planDigest": "a7f02edd0d39f2f750c5c2ecfcd688c378325a747dec395b61e6394fa0b63ea1",
+      "posts": [
+        {
+          "id": "gsm-20261206085816-516189e6-7e791df7bcd8",
+          "author": "moss9",
+          "createdAt": "2026-12-06T04:28:48.000Z",
+          "replyTo": null,
+          "text": "有人贴了一句研究介绍，想找出哪些宝可梦的灵感来自两栖动物或爬行动物。长什么样、住在哪儿、平时会做些什么，都拿来比一比，看跟现实中哪类动物对得上。我倒想知道，有没有哪只乍看不像，一动起来就特别像？",
+          "likes": 20,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261206085816-516189e6-b414b6e6a5d0",
+          "author": "guest-ef0f386fa6f39128",
+          "guest": {
+            "name": "3305AB12"
+          },
+          "createdAt": "2026-12-06T04:45:42.009Z",
+          "replyTo": null,
+          "text": "科莫多巨蜥的“吐舌星期二”还配了条小龙呢。我都舔到自己鼻尖了，谁夸我一句啊。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261206085816-516189e6-a5be316b7e8b",
+          "author": "guest-c25d32f1465837b2",
+          "guest": {
+            "name": "7444圆圆"
+          },
+          "createdAt": "2026-12-06T07:09:45.479Z",
+          "replyTo": null,
+          "text": "这俩“享受”挨着看还挺逗。巨蜥那句还得加个“看起来”，拍照那位自己倒是真逛美了。",
+          "likes": 12,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261206085816-516189e6-a5be316b7e8b/media/excerpt.webp",
+              "alt": "两句相邻的译文里，两处“享受”用黄色标出：一处说巨蜥看起来享受晒太阳，一处说拍照的人享受逛动物园。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261206085816-516189e6-2718397e2757",
+          "author": "guest-8e14ae6096bc031a",
+          "guest": {
+            "name": "阿迟_6568"
+          },
+          "createdAt": "2026-12-06T07:33:17.622Z",
+          "replyTo": null,
+          "text": "有人去了中美洲，帖子里写着：“快看，好可爱的霸王龙！（轻轻戳一下）V(^▽^)V~~”\n\n蛇！我好喜欢蛇 v(♥_♥)v~~",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-06T09:03:36.211Z"
+    }
+  ]
+}

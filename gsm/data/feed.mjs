@@ -1,5 +1,33 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-8e14ae6096bc031a": {
+    "handle": "guest-8e14ae6096bc031a",
+    "name": "阿迟_6568",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-8e14ae6096bc031a.webp?v=f8a2a28d808e",
+    "color": "rose"
+  },
+  "guest-c25d32f1465837b2": {
+    "handle": "guest-c25d32f1465837b2",
+    "name": "7444圆圆",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-c25d32f1465837b2.webp?v=3a99410baa47",
+    "color": "sand"
+  },
+  "guest-ef0f386fa6f39128": {
+    "handle": "guest-ef0f386fa6f39128",
+    "name": "3305AB12",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-ef0f386fa6f39128.webp?v=05a84418ff61",
+    "color": "rose"
+  },
+  "moss9": {
+    "handle": "moss9",
+    "name": "阿苔",
+    "bio": "水滴也值得看一会儿。",
+    "avatarImage": "/gsm/assets/avatars/moss9.webp?v=fc1a392905b0",
+    "color": "sand"
+  },
   "guest-7a27aec8b6b5b1b3": {
     "handle": "guest-7a27aec8b6b5b1b3",
     "name": "团团_6631",
@@ -47,13 +75,6 @@ export const profiles = {
     "name": "半拍_8000",
     "bio": "",
     "avatarImage": "/gsm/assets/avatars/guest-2a1140b07f2b942e.webp?v=8ba191455bd7",
-    "color": "sand"
-  },
-  "moss9": {
-    "handle": "moss9",
-    "name": "阿苔",
-    "bio": "水滴也值得看一会儿。",
-    "avatarImage": "/gsm/assets/avatars/moss9.webp?v=fc1a392905b0",
     "color": "sand"
   },
   "guest-afbe466c2e8bacce": {
@@ -625,6 +646,135 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261206085816-516189e6-2718397e2757",
+    "date": "2026-12-06T15:33:17.622+08:00",
+    "createdAt": 1796542397622,
+    "author": "guest-8e14ae6096bc031a",
+    "likes": 10,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "有人去了中美洲，帖子里写着：“快看，好可爱的霸王龙！（轻轻戳一下）V(^▽^)V~~”\n\n蛇！我好喜欢蛇 v(♥_♥)v~~"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "有人去了中美洲，帖子里写着：“快看，好可爱的霸王龙！（轻轻戳一下）V(^▽^)V~~”\n\n蛇！我好喜欢蛇 v(♥_♥)v~~"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "有人去了中美洲，帖子里写着：“快看，好可爱的霸王龙！（轻轻戳一下）V(^▽^)V~~”\n\n蛇！我好喜欢蛇 v(♥_♥)v~~"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261206085816-516189e6-a5be316b7e8b",
+    "date": "2026-12-06T15:09:45.479+08:00",
+    "createdAt": 1796540985479,
+    "author": "guest-c25d32f1465837b2",
+    "likes": 12,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "这俩“享受”挨着看还挺逗。巨蜥那句还得加个“看起来”，拍照那位自己倒是真逛美了。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261206085816-516189e6-a5be316b7e8b/media/excerpt.webp",
+          "alt": "两句相邻的译文里，两处“享受”用黄色标出：一处说巨蜥看起来享受晒太阳，一处说拍照的人享受逛动物园。",
+          "width": 784,
+          "height": 464
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "这俩“享受”挨着看还挺逗。巨蜥那句还得加个“看起来”，拍照那位自己倒是真逛美了。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261206085816-516189e6-a5be316b7e8b/media/excerpt.webp",
+          "alt": "两句相邻的译文里，两处“享受”用黄色标出：一处说巨蜥看起来享受晒太阳，一处说拍照的人享受逛动物园。",
+          "width": 784,
+          "height": 464
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "这俩“享受”挨着看还挺逗。巨蜥那句还得加个“看起来”，拍照那位自己倒是真逛美了。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261206085816-516189e6-a5be316b7e8b/media/excerpt.webp",
+          "alt": "两句相邻的译文里，两处“享受”用黄色标出：一处说巨蜥看起来享受晒太阳，一处说拍照的人享受逛动物园。",
+          "width": 784,
+          "height": 464
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261206085816-516189e6-b414b6e6a5d0",
+    "date": "2026-12-06T12:45:42.009+08:00",
+    "createdAt": 1796532342009,
+    "author": "guest-ef0f386fa6f39128",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "科莫多巨蜥的“吐舌星期二”还配了条小龙呢。我都舔到自己鼻尖了，谁夸我一句啊。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "科莫多巨蜥的“吐舌星期二”还配了条小龙呢。我都舔到自己鼻尖了，谁夸我一句啊。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "科莫多巨蜥的“吐舌星期二”还配了条小龙呢。我都舔到自己鼻尖了，谁夸我一句啊。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261206085816-516189e6-7e791df7bcd8",
+    "date": "2026-12-06T12:28:48+08:00",
+    "createdAt": 1796531328000,
+    "author": "moss9",
+    "likes": 20,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "有人贴了一句研究介绍，想找出哪些宝可梦的灵感来自两栖动物或爬行动物。长什么样、住在哪儿、平时会做些什么，都拿来比一比，看跟现实中哪类动物对得上。我倒想知道，有没有哪只乍看不像，一动起来就特别像？"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "有人贴了一句研究介绍，想找出哪些宝可梦的灵感来自两栖动物或爬行动物。长什么样、住在哪儿、平时会做些什么，都拿来比一比，看跟现实中哪类动物对得上。我倒想知道，有没有哪只乍看不像，一动起来就特别像？"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "有人贴了一句研究介绍，想找出哪些宝可梦的灵感来自两栖动物或爬行动物。长什么样、住在哪儿、平时会做些什么，都拿来比一比，看跟现实中哪类动物对得上。我倒想知道，有没有哪只乍看不像，一动起来就特别像？"
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261205090226-b149e6ff-04",
     "date": "2026-12-05T16:55:46.391+08:00",
