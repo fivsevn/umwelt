@@ -57,56 +57,33 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-06 12:17:33（北京时间）
+采集时间：2026-12-07 12:36:39（北京时间）
 
 ### 讨论 1
-
-1. **发言者 1**：Hic sunt dracones Komodoenses for TongueOutTuesday 🐉  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 2
-
-1. **发言者 1**：This komodo dragon looks like it's really enjoying the sun. Another from my first visit to the SF Zoo, where I enjoyed an afternoon walking around with my camera. photography darktable sanfrancisco zoo sfzoo komododragon lizard nikon d200  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 3
-
-1. **发言者 1**："\[T\]his study aims to identify and characterize amphibian- and reptile-inspired Pokémon by establishing morphological, ecological, and behavioral correspondences with real zoological groups."  
-   \[链接隐去\]
-
-### 讨论 4
-
-1. **发言者 1**：🐍 Did you know the Black-headed Python uses its glossy, jet-black head to absorb morning heat? Spotting this uncommon beauty is a rare treat\! Check out community logs at \[链接隐去\] BlackHeadedPython Reptiles wildlife 发言者 1
-
-### 讨论 5
-
-1. **发言者 1**：Mon blogue expose des gestes écocitoyens et des technologies vertes, dans le domaine du logement, du jardinage, du transport et de l'énergie, du textile et de la mode, l'agriculture et l'alimentation, la santé et le bien-être, la finance responsable, ainsi que des références de livres  
-   \[链接隐去\]
-
-### 讨论 6
-
-1. **发言者 1**：Good morning Jerry.  
-   He opted for the ramp on his head sleeping position again last night.  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 7
-
-1. **发言者 1**：A few days ago I found this little gentleman in our hallway. He was really still when I collected him up and popped him outside, but eventually ran off.. I think he might've been in a bit of shock.  
-   Then tonight I found this other little guy in our bathroom. He was definitely not still when I collected him up, and tried to run straight back inside when I put him in the garden.  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 8
-
-1. **发言者 1**：YoinkMan visits CentralAmerica \(look, what an adorable T-Rex\! \*boop\* 😂\)  
-   😍 snakes\!  
-   \[链接隐去\]
-
-### 讨论 9
 
 1. **发言者 1**：Amphibian and Reptile Conservation \(ARC\) is looking for volunteers to take part in the National Amphibian Survey \(UK\)  
    \[链接隐去\]
 
-### 讨论 10
+2. **发言者 2**（回复第 1 条）：发言者 1 Are you among those people who are to take part of this conservation?
+
+### 讨论 2
+
+1. **发言者 1**：Graphic spiny lizard or mesquite lizard - Mexico City, México, November 2026  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 3
+
+1. **发言者 1**：Jesus Christ Lizard :awesome:  \| NationalGeographic WaölkinOnSunshine xD yt  
+     
+   \[链接隐去\]
+
+2. **发言者 1**（回复第 1 条）：Hahaaha 🤣🤣🤣 this is sooo fcking hilarious if 1 can't laught at this might be dead inside idk… xD
+
+### 讨论 4
+
+1. **发言者 1**：🦎 Did you know Snake-eyed Skinks have transparent scales that act like built-in protective goggles? Even in December, these sun-loving lizards amaze us\! Check out community encounters and log yours at \[链接隐去\] SnakeEyedSkink Reptiles wildlife 发言者 1
+
+### 讨论 5
 
 1. **发言者 1**：When I went out the back door with my dog, Guapo, a few minutes ago there was a thin checkered garter snake on the back step that slithered away into a crevice before I could take a photo of it. Then I noticed this larger checkered garter snake at the bottom of the step. Guapo did not notice either of them.  
    Wondering if the thinner and smaller snake was a baby, I learned that garter snakes typically bear several live young, unlike about 70% of snakes that lay eggs. I have seen other checkered garter snakes in our back yard, so we may have a whole “knot” of them now. Garter snakes are mildly venomous, but their bite usually poses no serious threat to humans unless the human has an allergic reaction.  
@@ -114,13 +91,45 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 2. **发言者 2**（回复第 1 条）：发言者 1 neato
 
+### 讨论 6
+
+1. **发言者 1**：🐍 Did you know the Black-headed Python uses its glossy, jet-black head to absorb morning heat? Spotting this uncommon beauty is a rare treat\! Check out community logs at \[链接隐去\] BlackHeadedPython Reptiles wildlife 发言者 1
+
+### 讨论 7
+
+1. **发言者 1**：My "I'm a two-meter long lizard but don't worry I'm mostly herbivorous" sign has people asking a lot of questions already answered by my sign.
+
+### 讨论 8
+
+1. **发言者 1**：new gecko release on testflight\!\!\! \[链接隐去\]
+
+### 讨论 9
+
+1. **发言者 1**：Mon blogue expose des gestes écocitoyens et des technologies vertes, dans le domaine du logement, du jardinage, du transport et de l'énergie, du textile et de la mode, l'agriculture et l'alimentation, la santé et le bien-être, la finance responsable, ainsi que des références de livres  
+   \[链接隐去\]
+
+### 讨论 10
+
+1. **发言者 1**：What a long tiring day\! Finally caught our sassy princess Niuniu drinking water\!  
+     
+   It’s so difficult to get her to show up voluntarily\!  
+     
+      
+     
+   And Doudou the little troublemaker refuses to pose\!  
+     
+      
+     
+   Can’t wait to capture Doudou’s drinking moment\!
+
 ### 讨论 11
 
-1. **发言者 1**：🦎 Did you know Snake-eyed Skinks have transparent scales that act like built-in protective goggles? Even in December, these sun-loving lizards amaze us\! Check out community encounters and log yours at \[链接隐去\] SnakeEyedSkink Reptiles wildlife 发言者 1
+1. **发言者 1**：This komodo dragon looks like it's really enjoying the sun. Another from my first visit to the SF Zoo, where I enjoyed an afternoon walking around with my camera. photography darktable sanfrancisco zoo sfzoo komododragon lizard nikon d200  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 12
 
-1. **发言者 1**：Collared lizard at the zoo  
+1. **发言者 1**：Small woods Anole at the zoo  
    \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
