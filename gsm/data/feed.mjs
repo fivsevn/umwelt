@@ -1,5 +1,61 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-7766ee56566390af": {
+    "handle": "guest-7766ee56566390af",
+    "name": "Haku1781",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-7766ee56566390af.webp?v=d880f2ec2809",
+    "color": "sand"
+  },
+  "guest-42f2dc261bd93c85": {
+    "handle": "guest-42f2dc261bd93c85",
+    "name": "1642团团",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-42f2dc261bd93c85.webp?v=05a84418ff61",
+    "color": "rose"
+  },
+  "guest-21e5d2f48f413407": {
+    "handle": "guest-21e5d2f48f413407",
+    "name": "木木_7789",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-21e5d2f48f413407.webp?v=c4197b1129be",
+    "color": "rose"
+  },
+  "guest-a88467b565829aee": {
+    "handle": "guest-a88467b565829aee",
+    "name": "半拍7711",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-a88467b565829aee.webp?v=c4197b1129be",
+    "color": "sage"
+  },
+  "guest-751c09a918e1abbd": {
+    "handle": "guest-751c09a918e1abbd",
+    "name": "23580_0",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-751c09a918e1abbd.webp?v=f8a2a28d808e",
+    "color": "sand"
+  },
+  "twosteps8": {
+    "handle": "twosteps8",
+    "name": "两步远",
+    "bio": "出去看看，顺便认路。",
+    "avatarImage": "/gsm/assets/avatars/twosteps8.webp?v=05a84418ff61",
+    "color": "rose"
+  },
+  "guest-29a56fc7f5b3af8b": {
+    "handle": "guest-29a56fc7f5b3af8b",
+    "name": "tutu84475",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-29a56fc7f5b3af8b.webp?v=8ba191455bd7",
+    "color": "sage"
+  },
+  "guest-b20dcfa8245787e3": {
+    "handle": "guest-b20dcfa8245787e3",
+    "name": "6665嗯嗯",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-b20dcfa8245787e3.webp?v=d880f2ec2809",
+    "color": "rose"
+  },
   "guest-8e14ae6096bc031a": {
     "handle": "guest-8e14ae6096bc031a",
     "name": "阿迟_6568",
@@ -54,13 +110,6 @@ export const profiles = {
     "name": "咸鱼_442",
     "bio": "",
     "avatarImage": "/gsm/assets/avatars/guest-b391371224a0b001.webp?v=c4197b1129be",
-    "color": "rose"
-  },
-  "twosteps8": {
-    "handle": "twosteps8",
-    "name": "两步远",
-    "bio": "出去看看，顺便认路。",
-    "avatarImage": "/gsm/assets/avatars/twosteps8.webp?v=05a84418ff61",
     "color": "rose"
   },
   "wednesday6": {
@@ -646,6 +695,274 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261207090447-ee00afcb-1d0f0f313218",
+    "date": "2026-12-07T16:41:59.670+08:00",
+    "createdAt": 1796632919670,
+    "author": "guest-7766ee56566390af",
+    "likes": 9,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "发帖的人说，今天可真够累的，好在总算撞见妞妞喝水了！“有脾气的小公主”，平时想等她自己露个面可难了。\n\n豆豆呢？“小捣蛋，连个姿势都不肯摆！”那人还盼着拍到豆豆喝水。我也有点盼着了。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "发帖的人说，今天可真够累的，好在总算撞见妞妞喝水了！“有脾气的小公主”，平时想等她自己露个面可难了。\n\n豆豆呢？“小捣蛋，连个姿势都不肯摆！”那人还盼着拍到豆豆喝水。我也有点盼着了。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "发帖的人说，今天可真够累的，好在总算撞见妞妞喝水了！“有脾气的小公主”，平时想等她自己露个面可难了。\n\n豆豆呢？“小捣蛋，连个姿势都不肯摆！”那人还盼着拍到豆豆喝水。我也有点盼着了。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261207090447-ee00afcb-07",
+    "date": "2026-12-07T15:49:49.119+08:00",
+    "createdAt": 1796629789119,
+    "author": "guest-42f2dc261bd93c85",
+    "likes": 6,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "回头看一眼就嫌折腾，万一喝完得找半天路，你倒不嫌？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "回头看一眼就嫌折腾，万一喝完得找半天路，你倒不嫌？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "回头看一眼就嫌折腾，万一喝完得找半天路，你倒不嫌？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261207090447-ee00afcb-06"
+  },
+  {
+    "id": "gsm-20261207090447-ee00afcb-08",
+    "date": "2026-12-07T14:45:37.664+08:00",
+    "createdAt": 1796625937664,
+    "author": "guest-21e5d2f48f413407",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "你就不能探完头再舔吗？"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "你就不能探完头再舔吗？"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "你就不能探完头再舔吗？"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261207090447-ee00afcb-bafd9389b5b3"
+  },
+  {
+    "id": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+    "date": "2026-12-07T14:43:08.664+08:00",
+    "createdAt": 1796625788664,
+    "author": "guest-a88467b565829aee",
+    "likes": 14,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261207090447-ee00afcb-06",
+    "date": "2026-12-07T14:12:02.119+08:00",
+    "createdAt": 1796623922119,
+    "author": "guest-751c09a918e1abbd",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "喝口水还得回头认石头啊，我嫌折腾。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "喝口水还得回头认石头啊，我嫌折腾。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "喝口水还得回头认石头啊，我嫌折腾。"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261207090447-ee00afcb-f79b8d1da0ea"
+  },
+  {
+    "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+    "date": "2026-12-07T14:09:03.119+08:00",
+    "createdAt": 1796623743119,
+    "author": "twosteps8",
+    "likes": 2,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261207090447-ee00afcb-05",
+    "date": "2026-12-07T12:56:52+08:00",
+    "createdAt": 1796619412000,
+    "author": "guest-29a56fc7f5b3af8b",
+    "likes": 4,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "你自己也打算参加这次调查吗？"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "你自己也打算参加这次调查吗？"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "你自己也打算参加这次调查吗？"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d"
+  },
+  {
+    "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+    "date": "2026-12-07T12:51:30+08:00",
+    "createdAt": 1796619090000,
+    "author": "guest-b20dcfa8245787e3",
+    "likes": 6,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。"
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261206085816-516189e6-2718397e2757",
     "date": "2026-12-06T15:33:17.622+08:00",

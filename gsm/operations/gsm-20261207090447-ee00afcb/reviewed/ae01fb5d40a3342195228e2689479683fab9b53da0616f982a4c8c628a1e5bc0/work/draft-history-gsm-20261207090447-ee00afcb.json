@@ -1,0 +1,1124 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261207090447-ee00afcb",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖爬行动物保护组织（ARC）正在招募志愿者，参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-07T09:05:27.122Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-07T09:06:12.182Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "我从水碟回来才发现，两块石头的缺口都朝着另一面，你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-07T09:06:47.843Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-07T09:07:16.656Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "author": "guest-a88467b565829aee",
+          "guest": {
+            "name": "半拍7711"
+          },
+          "createdAt": "2026-12-07T06:43:08.664Z",
+          "replyTo": null,
+          "text": "刚把鼻尖舔干净，一探头，又蹭了一鼻子土。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-07T09:07:53.379Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "author": "guest-a88467b565829aee",
+          "guest": {
+            "name": "半拍7711"
+          },
+          "createdAt": "2026-12-07T06:43:08.664Z",
+          "replyTo": null,
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-07T09:08:21.849Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "author": "guest-a88467b565829aee",
+          "guest": {
+            "name": "半拍7711"
+          },
+          "createdAt": "2026-12-07T06:43:08.664Z",
+          "replyTo": null,
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-1d0f0f313218",
+          "author": "guest-7766ee56566390af",
+          "guest": {
+            "name": "Haku1781"
+          },
+          "createdAt": "2026-12-07T08:41:59.670Z",
+          "replyTo": null,
+          "text": "发帖的人说，今天可真够累的，好在总算拍到妞妞喝水了！那人管妞妞叫“有脾气的小公主”，说等她自己露个面都难。\n\n豆豆呢？“小捣蛋，连个姿势都不肯摆！”累归累，那人还惦记着下回拍豆豆喝水。我也有点盼着了。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-07T09:08:50.154Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "author": "guest-a88467b565829aee",
+          "guest": {
+            "name": "半拍7711"
+          },
+          "createdAt": "2026-12-07T06:43:08.664Z",
+          "replyTo": null,
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-1d0f0f313218",
+          "author": "guest-7766ee56566390af",
+          "guest": {
+            "name": "Haku1781"
+          },
+          "createdAt": "2026-12-07T08:41:59.670Z",
+          "replyTo": null,
+          "text": "发帖的人说，今天可真够累的，好在总算撞见妞妞喝水了！“有脾气的小公主”，平时想等她自己露个面可难了。\n\n豆豆呢？“小捣蛋，连个姿势都不肯摆！”那人还盼着拍到豆豆喝水。我也有点盼着了。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-07T09:09:19.868Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "author": "guest-a88467b565829aee",
+          "guest": {
+            "name": "半拍7711"
+          },
+          "createdAt": "2026-12-07T06:43:08.664Z",
+          "replyTo": null,
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-1d0f0f313218",
+          "author": "guest-7766ee56566390af",
+          "guest": {
+            "name": "Haku1781"
+          },
+          "createdAt": "2026-12-07T08:41:59.670Z",
+          "replyTo": null,
+          "text": "发帖的人说，今天可真够累的，好在总算撞见妞妞喝水了！“有脾气的小公主”，平时想等她自己露个面可难了。\n\n豆豆呢？“小捣蛋，连个姿势都不肯摆！”那人还盼着拍到豆豆喝水。我也有点盼着了。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-05",
+          "author": "guest-29a56fc7f5b3af8b",
+          "guest": {
+            "name": "tutu84475"
+          },
+          "createdAt": "2026-12-07T04:56:52.000Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "text": "你自己也打算参加这次调查吗？",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-07T09:09:40.954Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "author": "guest-a88467b565829aee",
+          "guest": {
+            "name": "半拍7711"
+          },
+          "createdAt": "2026-12-07T06:43:08.664Z",
+          "replyTo": null,
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-1d0f0f313218",
+          "author": "guest-7766ee56566390af",
+          "guest": {
+            "name": "Haku1781"
+          },
+          "createdAt": "2026-12-07T08:41:59.670Z",
+          "replyTo": null,
+          "text": "发帖的人说，今天可真够累的，好在总算撞见妞妞喝水了！“有脾气的小公主”，平时想等她自己露个面可难了。\n\n豆豆呢？“小捣蛋，连个姿势都不肯摆！”那人还盼着拍到豆豆喝水。我也有点盼着了。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-05",
+          "author": "guest-29a56fc7f5b3af8b",
+          "guest": {
+            "name": "tutu84475"
+          },
+          "createdAt": "2026-12-07T04:56:52.000Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "text": "你自己也打算参加这次调查吗？",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-07T09:10:06.837Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "author": "guest-a88467b565829aee",
+          "guest": {
+            "name": "半拍7711"
+          },
+          "createdAt": "2026-12-07T06:43:08.664Z",
+          "replyTo": null,
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-1d0f0f313218",
+          "author": "guest-7766ee56566390af",
+          "guest": {
+            "name": "Haku1781"
+          },
+          "createdAt": "2026-12-07T08:41:59.670Z",
+          "replyTo": null,
+          "text": "发帖的人说，今天可真够累的，好在总算撞见妞妞喝水了！“有脾气的小公主”，平时想等她自己露个面可难了。\n\n豆豆呢？“小捣蛋，连个姿势都不肯摆！”那人还盼着拍到豆豆喝水。我也有点盼着了。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-05",
+          "author": "guest-29a56fc7f5b3af8b",
+          "guest": {
+            "name": "tutu84475"
+          },
+          "createdAt": "2026-12-07T04:56:52.000Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "text": "你自己也打算参加这次调查吗？",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-06",
+          "author": "guest-751c09a918e1abbd",
+          "guest": {
+            "name": "23580_0"
+          },
+          "createdAt": "2026-12-07T06:12:02.119Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "text": "喝口水还得回头认石头啊，我嫌折腾。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-07T09:10:27.914Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "author": "guest-a88467b565829aee",
+          "guest": {
+            "name": "半拍7711"
+          },
+          "createdAt": "2026-12-07T06:43:08.664Z",
+          "replyTo": null,
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-1d0f0f313218",
+          "author": "guest-7766ee56566390af",
+          "guest": {
+            "name": "Haku1781"
+          },
+          "createdAt": "2026-12-07T08:41:59.670Z",
+          "replyTo": null,
+          "text": "发帖的人说，今天可真够累的，好在总算撞见妞妞喝水了！“有脾气的小公主”，平时想等她自己露个面可难了。\n\n豆豆呢？“小捣蛋，连个姿势都不肯摆！”那人还盼着拍到豆豆喝水。我也有点盼着了。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-05",
+          "author": "guest-29a56fc7f5b3af8b",
+          "guest": {
+            "name": "tutu84475"
+          },
+          "createdAt": "2026-12-07T04:56:52.000Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "text": "你自己也打算参加这次调查吗？",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-06",
+          "author": "guest-751c09a918e1abbd",
+          "guest": {
+            "name": "23580_0"
+          },
+          "createdAt": "2026-12-07T06:12:02.119Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "text": "喝口水还得回头认石头啊，我嫌折腾。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-07T09:10:34.368Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "author": "guest-a88467b565829aee",
+          "guest": {
+            "name": "半拍7711"
+          },
+          "createdAt": "2026-12-07T06:43:08.664Z",
+          "replyTo": null,
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-1d0f0f313218",
+          "author": "guest-7766ee56566390af",
+          "guest": {
+            "name": "Haku1781"
+          },
+          "createdAt": "2026-12-07T08:41:59.670Z",
+          "replyTo": null,
+          "text": "发帖的人说，今天可真够累的，好在总算撞见妞妞喝水了！“有脾气的小公主”，平时想等她自己露个面可难了。\n\n豆豆呢？“小捣蛋，连个姿势都不肯摆！”那人还盼着拍到豆豆喝水。我也有点盼着了。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-05",
+          "author": "guest-29a56fc7f5b3af8b",
+          "guest": {
+            "name": "tutu84475"
+          },
+          "createdAt": "2026-12-07T04:56:52.000Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "text": "你自己也打算参加这次调查吗？",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-06",
+          "author": "guest-751c09a918e1abbd",
+          "guest": {
+            "name": "23580_0"
+          },
+          "createdAt": "2026-12-07T06:12:02.119Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "text": "喝口水还得回头认石头啊，我嫌折腾。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-07",
+          "author": "guest-42f2dc261bd93c85",
+          "guest": {
+            "name": "1642团团"
+          },
+          "createdAt": "2026-12-07T07:49:49.119Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-06",
+          "text": "回头看一眼就嫌折腾，喝完了找半天路你倒不嫌？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-07T09:10:57.531Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "author": "guest-a88467b565829aee",
+          "guest": {
+            "name": "半拍7711"
+          },
+          "createdAt": "2026-12-07T06:43:08.664Z",
+          "replyTo": null,
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-1d0f0f313218",
+          "author": "guest-7766ee56566390af",
+          "guest": {
+            "name": "Haku1781"
+          },
+          "createdAt": "2026-12-07T08:41:59.670Z",
+          "replyTo": null,
+          "text": "发帖的人说，今天可真够累的，好在总算撞见妞妞喝水了！“有脾气的小公主”，平时想等她自己露个面可难了。\n\n豆豆呢？“小捣蛋，连个姿势都不肯摆！”那人还盼着拍到豆豆喝水。我也有点盼着了。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-05",
+          "author": "guest-29a56fc7f5b3af8b",
+          "guest": {
+            "name": "tutu84475"
+          },
+          "createdAt": "2026-12-07T04:56:52.000Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "text": "你自己也打算参加这次调查吗？",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-06",
+          "author": "guest-751c09a918e1abbd",
+          "guest": {
+            "name": "23580_0"
+          },
+          "createdAt": "2026-12-07T06:12:02.119Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "text": "喝口水还得回头认石头啊，我嫌折腾。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-07",
+          "author": "guest-42f2dc261bd93c85",
+          "guest": {
+            "name": "1642团团"
+          },
+          "createdAt": "2026-12-07T07:49:49.119Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-06",
+          "text": "回头看一眼就嫌折腾，万一喝完得找半天路，你倒不嫌？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-07T09:11:03.057Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "author": "guest-a88467b565829aee",
+          "guest": {
+            "name": "半拍7711"
+          },
+          "createdAt": "2026-12-07T06:43:08.664Z",
+          "replyTo": null,
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-1d0f0f313218",
+          "author": "guest-7766ee56566390af",
+          "guest": {
+            "name": "Haku1781"
+          },
+          "createdAt": "2026-12-07T08:41:59.670Z",
+          "replyTo": null,
+          "text": "发帖的人说，今天可真够累的，好在总算撞见妞妞喝水了！“有脾气的小公主”，平时想等她自己露个面可难了。\n\n豆豆呢？“小捣蛋，连个姿势都不肯摆！”那人还盼着拍到豆豆喝水。我也有点盼着了。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-05",
+          "author": "guest-29a56fc7f5b3af8b",
+          "guest": {
+            "name": "tutu84475"
+          },
+          "createdAt": "2026-12-07T04:56:52.000Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "text": "你自己也打算参加这次调查吗？",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-06",
+          "author": "guest-751c09a918e1abbd",
+          "guest": {
+            "name": "23580_0"
+          },
+          "createdAt": "2026-12-07T06:12:02.119Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "text": "喝口水还得回头认石头啊，我嫌折腾。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-07",
+          "author": "guest-42f2dc261bd93c85",
+          "guest": {
+            "name": "1642团团"
+          },
+          "createdAt": "2026-12-07T07:49:49.119Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-06",
+          "text": "回头看一眼就嫌折腾，万一喝完得找半天路，你倒不嫌？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-08",
+          "author": "guest-21e5d2f48f413407",
+          "guest": {
+            "name": "木木_7789"
+          },
+          "createdAt": "2026-12-07T06:45:37.664Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "text": "你就不能探完头再舔吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-07T09:11:24.572Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7b4a267fb27e66bdf9438115525e993d3c162c5d7d251ce3a9c538ee729cbf8e",
+      "planDigest": "a49b6c02898daa6ce2b497a65eb65dc8ea1ca21e2690fb21517f28e4027e132c",
+      "posts": [
+        {
+          "id": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "author": "guest-b20dcfa8245787e3",
+          "guest": {
+            "name": "6665嗯嗯"
+          },
+          "createdAt": "2026-12-07T04:51:30.000Z",
+          "replyTo": null,
+          "text": "转一则招募公告。两栖动物与爬行动物保护组织（ARC）正在招募志愿者参加英国全国两栖动物调查。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "author": "twosteps8",
+          "createdAt": "2026-12-07T06:09:03.119Z",
+          "replyTo": null,
+          "text": "去水碟时看得见那两块石头的缺口，回来的时候一个也看不见。你们去的时候会特意回头认一眼吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "author": "guest-a88467b565829aee",
+          "guest": {
+            "name": "半拍7711"
+          },
+          "createdAt": "2026-12-07T06:43:08.664Z",
+          "replyTo": null,
+          "text": "刚把鼻尖舔干净，一探头又蹭了一鼻子土。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-1d0f0f313218",
+          "author": "guest-7766ee56566390af",
+          "guest": {
+            "name": "Haku1781"
+          },
+          "createdAt": "2026-12-07T08:41:59.670Z",
+          "replyTo": null,
+          "text": "发帖的人说，今天可真够累的，好在总算撞见妞妞喝水了！“有脾气的小公主”，平时想等她自己露个面可难了。\n\n豆豆呢？“小捣蛋，连个姿势都不肯摆！”那人还盼着拍到豆豆喝水。我也有点盼着了。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-05",
+          "author": "guest-29a56fc7f5b3af8b",
+          "guest": {
+            "name": "tutu84475"
+          },
+          "createdAt": "2026-12-07T04:56:52.000Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-5ee9a4cd8c2d",
+          "text": "你自己也打算参加这次调查吗？",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-06",
+          "author": "guest-751c09a918e1abbd",
+          "guest": {
+            "name": "23580_0"
+          },
+          "createdAt": "2026-12-07T06:12:02.119Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-f79b8d1da0ea",
+          "text": "喝口水还得回头认石头啊，我嫌折腾。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-07",
+          "author": "guest-42f2dc261bd93c85",
+          "guest": {
+            "name": "1642团团"
+          },
+          "createdAt": "2026-12-07T07:49:49.119Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-06",
+          "text": "回头看一眼就嫌折腾，万一喝完得找半天路，你倒不嫌？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261207090447-ee00afcb-08",
+          "author": "guest-21e5d2f48f413407",
+          "guest": {
+            "name": "木木_7789"
+          },
+          "createdAt": "2026-12-07T06:45:37.664Z",
+          "replyTo": "gsm-20261207090447-ee00afcb-bafd9389b5b3",
+          "text": "你就不能探完头再舔吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-07T09:11:56.562Z"
+    }
+  ]
+}
