@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261208085718-2f6765c5",
+  "stage": "prepared",
+  "sourceRevision": "244a85b67425c6a0ee127bf2bd8f2bc0fbbf4c2a",
+  "files": [
+    {
+      "path": "work/daily-material.json",
+      "bytes": 11519,
+      "sha256": "2ffcdd42354804dcc71d556eda76d82debfb87e1ffc275cf94713b6c2af9c5ba"
+    },
+    {
+      "path": "work/operation.json",
+      "bytes": 13423,
+      "sha256": "822b01903c42bba8b6f50c529426503d56c31f837b43272b337bfa097fcabeb7"
+    },
+    {
+      "path": "work/reading-index.json",
+      "bytes": 6392,
+      "sha256": "3c95ec9883cb6c26962a5ba6d89b8014c08bc9aaaee3fe37a46750c96bdc64c5"
+    },
+    {
+      "path": "work/reading.md",
+      "bytes": 414647,
+      "sha256": "2eba57c1daef12b6f9cae67ece9b10b7b5f2fc27e7f67d6e66402f15db79bc89"
+    }
+  ]
+}

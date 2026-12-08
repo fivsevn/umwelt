@@ -1,5 +1,33 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "wallafterdark": {
+    "handle": "wallafterdark",
+    "name": "墙角小守",
+    "bio": "墙上也有路。",
+    "avatarImage": "/gsm/assets/avatars/wallafterdark.webp?v=d880f2ec2809",
+    "color": "sand"
+  },
+  "twosteps8": {
+    "handle": "twosteps8",
+    "name": "两步远",
+    "bio": "出去看看，顺便认路。",
+    "avatarImage": "/gsm/assets/avatars/twosteps8.webp?v=05a84418ff61",
+    "color": "rose"
+  },
+  "guest-ba43d564e957d555": {
+    "handle": "guest-ba43d564e957d555",
+    "name": "elle7199",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-ba43d564e957d555.webp?v=05a84418ff61",
+    "color": "rose"
+  },
+  "leafback7": {
+    "handle": "leafback7",
+    "name": "叶背居民",
+    "bio": "这片叶子上的路，我蛮熟的。",
+    "avatarImage": "/gsm/assets/avatars/leafback7.webp?v=f8a2a28d808e",
+    "color": "rose"
+  },
   "guest-7766ee56566390af": {
     "handle": "guest-7766ee56566390af",
     "name": "Haku1781",
@@ -34,13 +62,6 @@ export const profiles = {
     "bio": "",
     "avatarImage": "/gsm/assets/avatars/guest-751c09a918e1abbd.webp?v=f8a2a28d808e",
     "color": "sand"
-  },
-  "twosteps8": {
-    "handle": "twosteps8",
-    "name": "两步远",
-    "bio": "出去看看，顺便认路。",
-    "avatarImage": "/gsm/assets/avatars/twosteps8.webp?v=05a84418ff61",
-    "color": "rose"
   },
   "guest-29a56fc7f5b3af8b": {
     "handle": "guest-29a56fc7f5b3af8b",
@@ -238,13 +259,6 @@ export const profiles = {
     "avatarImage": "/gsm/assets/avatars/guest-23fb3e72ce0fa544.webp?v=c4197b1129be",
     "color": "sand"
   },
-  "leafback7": {
-    "handle": "leafback7",
-    "name": "叶背居民",
-    "bio": "这片叶子上的路，我蛮熟的。",
-    "avatarImage": "/gsm/assets/avatars/leafback7.webp?v=f8a2a28d808e",
-    "color": "rose"
-  },
   "guest-c2be175c851013f7": {
     "handle": "guest-c2be175c851013f7",
     "name": "路人甲",
@@ -264,13 +278,6 @@ export const profiles = {
     "name": "没什么",
     "bio": "",
     "avatarImage": "/gsm/assets/avatars/guest-28eca89a073f0221.webp?v=05a84418ff61",
-    "color": "sand"
-  },
-  "wallafterdark": {
-    "handle": "wallafterdark",
-    "name": "墙角小守",
-    "bio": "墙上也有路。",
-    "avatarImage": "/gsm/assets/avatars/wallafterdark.webp?v=d880f2ec2809",
     "color": "sand"
   },
   "guest-900877747f8a0323": {
@@ -695,6 +702,209 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261208085718-2f6765c5-63523b00b351",
+    "date": "2026-12-08T16:44:43+08:00",
+    "createdAt": 1796719483000,
+    "author": "wallafterdark",
+    "likes": 9,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "有人在给自己那场《开拓者》第二版冒险做许愿龙雕塑，还在做。我倒想看看这条龙完工的样子。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "有人在给自己那场《开拓者》第二版冒险做许愿龙雕塑，还在做。我倒想看看这条龙完工的样子。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "有人在给自己那场《开拓者》第二版冒险做许愿龙雕塑，还在做。我倒想看看这条龙完工的样子。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261208085718-2f6765c5-04",
+    "date": "2026-12-07T19:57:32.953+08:00",
+    "createdAt": 1796644652953,
+    "author": "twosteps8",
+    "likes": 7,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我最烦这种洞。看靠叶尖的那一对，跟谁在上头盯着我似的。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/disgust.webp",
+          "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我最烦这种洞。看靠叶尖的那一对，跟谁在上头盯着我似的。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/disgust.webp",
+          "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我最烦这种洞。看靠叶尖的那一对，跟谁在上头盯着我似的。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/disgust.webp",
+          "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261208085718-2f6765c5-03"
+  },
+  {
+    "id": "gsm-20261208085718-2f6765c5-03",
+    "date": "2026-12-07T19:35:17.953+08:00",
+    "createdAt": 1796643317953,
+    "author": "guest-ba43d564e957d555",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "这我不太信。顺着叶脉对折，俩洞大概能对上。可要是叶子从一边往里卷，左边那个洞挨着哪一层都说不准。要看我想看它还卷着的时候，从叶尖那头瞧。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "这我不太信。顺着叶脉对折，俩洞大概能对上。可要是叶子从一边往里卷，左边那个洞挨着哪一层都说不准。要看我想看它还卷着的时候，从叶尖那头瞧。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "这我不太信。顺着叶脉对折，俩洞大概能对上。可要是叶子从一边往里卷，左边那个洞挨着哪一层都说不准。要看我想看它还卷着的时候，从叶尖那头瞧。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261208085718-2f6765c5-0ba749600f63"
+  },
+  {
+    "id": "gsm-20261208085718-2f6765c5-0ba749600f63",
+    "date": "2026-12-07T19:34:55.953+08:00",
+    "createdAt": 1796643295953,
+    "author": "leafback7",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "平时走这片叶子底下，仰头只能看见一截叶脉。今天从叶柄那头望过去才发现，左边的小洞，右边差不多同一个地方也有，透着光。\n\n它还没摊开的时候，要是有虫隔着两层叶子啃了一口，等叶子打开，是不是就会留下这么一对洞？谁碰巧见过啃出洞的嫩叶慢慢展开啊，我想看看它卷着时是什么样。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261208085718-2f6765c5-0ba749600f63/media/leaf-holes.webp",
+          "alt": "从叶柄下方仰望，叶脉两侧的小孔透着光。",
+          "width": 1152,
+          "height": 864
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/wait.webp",
+          "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "平时走这片叶子底下，仰头只能看见一截叶脉。今天从叶柄那头望过去才发现，左边的小洞，右边差不多同一个地方也有，透着光。\n\n它还没摊开的时候，要是有虫隔着两层叶子啃了一口，等叶子打开，是不是就会留下这么一对洞？谁碰巧见过啃出洞的嫩叶慢慢展开啊，我想看看它卷着时是什么样。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261208085718-2f6765c5-0ba749600f63/media/leaf-holes.webp",
+          "alt": "从叶柄下方仰望，叶脉两侧的小孔透着光。",
+          "width": 1152,
+          "height": 864
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/wait.webp",
+          "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "平时走这片叶子底下，仰头只能看见一截叶脉。今天从叶柄那头望过去才发现，左边的小洞，右边差不多同一个地方也有，透着光。\n\n它还没摊开的时候，要是有虫隔着两层叶子啃了一口，等叶子打开，是不是就会留下这么一对洞？谁碰巧见过啃出洞的嫩叶慢慢展开啊，我想看看它卷着时是什么样。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261208085718-2f6765c5-0ba749600f63/media/leaf-holes.webp",
+          "alt": "从叶柄下方仰望，叶脉两侧的小孔透着光。",
+          "width": 1152,
+          "height": 864
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/wait.webp",
+          "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261207090447-ee00afcb-1d0f0f313218",
     "date": "2026-12-07T16:41:59.670+08:00",

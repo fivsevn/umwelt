@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261208085718-2f6765c5",
+  "stage": "reviewed",
+  "sourceRevision": "244a85b67425c6a0ee127bf2bd8f2bc0fbbf4c2a",
+  "files": [
+    {
+      "path": "media/posts/2026/12/gsm-20261208085718-2f6765c5-0ba749600f63/media/leaf-holes.webp",
+      "bytes": 98650,
+      "sha256": "e16524eff2b800079b75fd9b1451821a57890daf46a984999f105effb79b7860"
+    },
+    {
+      "path": "work/daily-material.json",
+      "bytes": 11519,
+      "sha256": "2ffcdd42354804dcc71d556eda76d82debfb87e1ffc275cf94713b6c2af9c5ba"
+    },
+    {
+      "path": "work/draft-history-gsm-20261208085718-2f6765c5.json",
+      "bytes": 22128,
+      "sha256": "a52f8dda07c7add4e8c6ad3b6b33c1d109995c3a8e5fe9b142c4077df71f961b"
+    },
+    {
+      "path": "work/operation.json",
+      "bytes": 21567,
+      "sha256": "5934af85b6e3f6bf3611c91ac57f1a4766da3157ff55ef4f026855f42526ddb1"
+    },
+    {
+      "path": "work/reading-index.json",
+      "bytes": 6392,
+      "sha256": "3c95ec9883cb6c26962a5ba6d89b8014c08bc9aaaee3fe37a46750c96bdc64c5"
+    },
+    {
+      "path": "work/reading.md",
+      "bytes": 414647,
+      "sha256": "2eba57c1daef12b6f9cae67ece9b10b7b5f2fc27e7f67d6e66402f15db79bc89"
+    }
+  ]
+}
