@@ -57,79 +57,86 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-07 12:36:39（北京时间）
+采集时间：2026-12-08 16:35:11（北京时间）
 
 ### 讨论 1
 
-1. **发言者 1**：Amphibian and Reptile Conservation \(ARC\) is looking for volunteers to take part in the National Amphibian Survey \(UK\)  
+1. **发言者 1**：Mon blogue expose des gestes écocitoyens et des technologies vertes, dans le domaine du logement, du jardinage, du transport et de l'énergie, du textile et de la mode, l'agriculture et l'alimentation, la santé et le bien-être, la finance responsable, ainsi que des références de livres  
    \[链接隐去\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 Are you among those people who are to take part of this conservation?
 
 ### 讨论 2
 
-1. **发言者 1**：Graphic spiny lizard or mesquite lizard - Mexico City, México, November 2026  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**：Wildlife At Home  
+   "Please see our resources below to make your garden or local green space more welcoming.."  
+   \[链接隐去\]
 
 ### 讨论 3
 
-1. **发言者 1**：Jesus Christ Lizard :awesome:  \| NationalGeographic WaölkinOnSunshine xD yt  
-     
-   \[链接隐去\]
-
-2. **发言者 1**（回复第 1 条）：Hahaaha 🤣🤣🤣 this is sooo fcking hilarious if 1 can't laught at this might be dead inside idk… xD
+1. **发言者 1**：new gecko release on testflight\!\!\! \[链接隐去\]
 
 ### 讨论 4
 
-1. **发言者 1**：🦎 Did you know Snake-eyed Skinks have transparent scales that act like built-in protective goggles? Even in December, these sun-loving lizards amaze us\! Check out community encounters and log yours at \[链接隐去\] SnakeEyedSkink Reptiles wildlife 发言者 1
+1. **发言者 1**：Working on a Wish Dragon sculpt for my Pathfinder 2e adventure.  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 5
+
+RSS 摘要。
+
+1. **发言者 1**：New Venomous Snake Species Discovered in China’s Hengduan Mountains  
+     
+   The discovery of the Shambhala Plateau Viper adds to the known diversity of pit vipers inhabiting the Hengduan Mountains, a globally recognized biodiversity hotspot in southwestern China.
+
+### 讨论 6
 
 1. **发言者 1**：When I went out the back door with my dog, Guapo, a few minutes ago there was a thin checkered garter snake on the back step that slithered away into a crevice before I could take a photo of it. Then I noticed this larger checkered garter snake at the bottom of the step. Guapo did not notice either of them.  
    Wondering if the thinner and smaller snake was a baby, I learned that garter snakes typically bear several live young, unlike about 70% of snakes that lay eggs. I have seen other checkered garter snakes in our back yard, so we may have a whole “knot” of them now. Garter snakes are mildly venomous, but their bite usually poses no serious threat to humans unless the human has an allergic reaction.  
    \[图片或视频省略，未读取画面\]
 
-2. **发言者 2**（回复第 1 条）：发言者 1 neato
+2. **发言者 2**（回复第 1 条）：发言者 1   
+   This is gorgeous\!\!  Perfect mousers.
 
-### 讨论 6
-
-1. **发言者 1**：🐍 Did you know the Black-headed Python uses its glossy, jet-black head to absorb morning heat? Spotting this uncommon beauty is a rare treat\! Check out community logs at \[链接隐去\] BlackHeadedPython Reptiles wildlife 发言者 1
+3. **发言者 3**（回复第 1 条）：发言者 1 neato
 
 ### 讨论 7
 
-1. **发言者 1**：My "I'm a two-meter long lizard but don't worry I'm mostly herbivorous" sign has people asking a lot of questions already answered by my sign.
+1. **发言者 1**：I encountered this elegant gentleman—adorned in a suit of black, turquoise, and yellow scales—resting placidly on his stone terrace and soaking up the sun in Pichidangui.  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 8
 
-1. **发言者 1**：new gecko release on testflight\!\!\! \[链接隐去\]
+1. **发言者 1**：🦎 Did you know Snake-eyed Skinks have transparent scales that act like built-in protective goggles? Even in December, these sun-loving lizards amaze us\! Check out community encounters and log yours at \[链接隐去\] SnakeEyedSkink Reptiles wildlife 发言者 1
 
 ### 讨论 9
 
-1. **发言者 1**：Mon blogue expose des gestes écocitoyens et des technologies vertes, dans le domaine du logement, du jardinage, du transport et de l'énergie, du textile et de la mode, l'agriculture et l'alimentation, la santé et le bien-être, la finance responsable, ainsi que des références de livres  
-   \[链接隐去\]
+1. **发言者 1**：Reptile Decor &amp; Hideaways for Terrariums  
+   Add hides, branches and habitat decor so your reptile feels safe and secure.  
+   URL: \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 10
 
-1. **发言者 1**：What a long tiring day\! Finally caught our sassy princess Niuniu drinking water\!  
-     
-   It’s so difficult to get her to show up voluntarily\!  
-     
-      
-     
-   And Doudou the little troublemaker refuses to pose\!  
-     
-      
-     
-   Can’t wait to capture Doudou’s drinking moment\!
+1. **发言者 1**：Hic sunt dracones Komodoenses for TongueOutTuesday 🐉  
+   \[图片或视频省略，未读取画面\]
+
+2. **发言者 2**（回复第 1 条）：It's such an awesome lizard\! I mean dragon :\)
+
+3. **发言者 3**（回复第 1 条）：Gorgeous\!\!
+
+4. **发言者 1**（回复第 3 条）：Thanks 🙂 Unfortunately, a zookeeper was already jingling the keys as it was closing time and we were the last people in there. 🫣
+
+5. **发言者 1**（回复第 2 条）：Big mean dragon\! ☝️😋
+
+6. **发言者 4**（回复第 1 条）：Oh? Where did you meet one of these?
 
 ### 讨论 11
 
-1. **发言者 1**：This komodo dragon looks like it's really enjoying the sun. Another from my first visit to the SF Zoo, where I enjoyed an afternoon walking around with my camera. photography darktable sanfrancisco zoo sfzoo komododragon lizard nikon d200  
+1. **发言者 1**：Small woods Anole at the zoo  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 12
 
-1. **发言者 1**：Small woods Anole at the zoo  
+1. **发言者 1**：Unbothered  
    \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
