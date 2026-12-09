@@ -1,0 +1,1458 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261209085752-d7c511d0",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看到有人问，家里那只七月出壳的苔藓守宫，能不能有个同住的？它现在住的是18×18×24的生态缸，还小，公母也没看出来。\n\n发帖的人挺想往这个缸里添只蛙，哪种蛙都想过，也想过哀悼守宫。那人另一个缸里就住着几只哀悼守宫和一只蓝箭毒蛙。这回还没定，连再来一只苔藓守宫也算在内，想问问有没有谁见过它们跟别的同住。",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-09T08:58:48.969Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它现在那间生态缸是18×18×24，还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-09T08:58:49.111Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它现在那间生态缸是18×18×24，还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "这小家伙拖着一身碎木屑从我面前爬过去了，有谁认得它？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-09T08:59:56.085Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它现在那间生态缸是18×18×24，还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-09T08:59:56.202Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它现在那间生态缸是18×18×24，还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "author": "guest-486adbe3c686ce5f",
+          "guest": {
+            "name": "8316elle"
+          },
+          "createdAt": "2026-12-09T08:44:38.257Z",
+          "replyTo": null,
+          "text": "谁有蟋蟀的正脸照，嘴合着的那种？我想看看它嘴合上以后那条缝在哪儿。翻了半天全是侧脸，好容易有张正的，两根草挡在嘴前头。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-09T09:00:40.187Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它现在那间生态缸是18×18×24，还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "author": "guest-486adbe3c686ce5f",
+          "guest": {
+            "name": "8316elle"
+          },
+          "createdAt": "2026-12-09T08:44:38.257Z",
+          "replyTo": null,
+          "text": "谁有蟋蟀的正脸照，嘴合着的那种？就想看它嘴合上以后那条缝在哪儿。翻了半天全是侧脸，好容易有张正的，两根草正好挡嘴上。烦死。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-09T09:00:40.335Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它现在那间生态缸是18×18×24，还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "author": "guest-486adbe3c686ce5f",
+          "guest": {
+            "name": "8316elle"
+          },
+          "createdAt": "2026-12-09T08:44:38.257Z",
+          "replyTo": null,
+          "text": "谁有蟋蟀的正脸照，嘴合着的那种？就想看它嘴合上以后那条缝在哪儿。翻了半天全是侧脸，好容易有张正的，两根草正好挡嘴上。烦死。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:01.380Z",
+          "replyTo": null,
+          "text": "耶稣蜥 V(+_+)V~~｜国家地理\n脑子里已经在放《Walking on Sunshine》了 V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-09T09:01:31.124Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它现在那间生态缸是18×18×24，还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "author": "guest-486adbe3c686ce5f",
+          "guest": {
+            "name": "8316elle"
+          },
+          "createdAt": "2026-12-09T08:44:38.257Z",
+          "replyTo": null,
+          "text": "谁有蟋蟀的正脸照，嘴合着的那种？就想看它嘴合上以后那条缝在哪儿。翻了半天全是侧脸，好容易有张正的，两根草正好挡嘴上。烦死。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:01.380Z",
+          "replyTo": null,
+          "text": "耶稣蜥！V(+_+)V~~｜国家地理\n脑子里已经在放《走在阳光里》了 V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-09T09:01:31.267Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它现在那间生态缸是18×18×24，还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "author": "guest-486adbe3c686ce5f",
+          "guest": {
+            "name": "8316elle"
+          },
+          "createdAt": "2026-12-09T08:44:38.257Z",
+          "replyTo": null,
+          "text": "谁有蟋蟀的正脸照，嘴合着的那种？就想看它嘴合上以后那条缝在哪儿。翻了半天全是侧脸，好容易有张正的，两根草正好挡嘴上。烦死。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:01.380Z",
+          "replyTo": null,
+          "text": "耶稣蜥！V(+_+)V~~｜国家地理\n脑子里已经在放《走在阳光里》了 V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-05",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:29.380Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "text": "哈哈哈哈哈这也太他妈好笑了，这都笑不出来的，心里早没动静了吧…… V(^▽^)V~~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-09T09:02:24.766Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它现在那间生态缸是18×18×24，还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "author": "guest-486adbe3c686ce5f",
+          "guest": {
+            "name": "8316elle"
+          },
+          "createdAt": "2026-12-09T08:44:38.257Z",
+          "replyTo": null,
+          "text": "谁有蟋蟀的正脸照，嘴合着的那种？就想看它嘴合上以后那条缝在哪儿。翻了半天全是侧脸，好容易有张正的，两根草正好挡嘴上。烦死。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:01.380Z",
+          "replyTo": null,
+          "text": "耶稣蜥！V(+_+)V~~｜国家地理\n脑子里已经在放《走在阳光里》了 V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-05",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:29.380Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "text": "哈哈哈哈哈这也太他妈好笑了，这都笑不出来的，心里早没动静了吧…… V(^▽^)V~~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-09T09:02:24.927Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它现在那间生态缸是18×18×24，还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "author": "guest-486adbe3c686ce5f",
+          "guest": {
+            "name": "8316elle"
+          },
+          "createdAt": "2026-12-09T08:44:38.257Z",
+          "replyTo": null,
+          "text": "谁有蟋蟀的正脸照，嘴合着的那种？就想看它嘴合上以后那条缝在哪儿。翻了半天全是侧脸，好容易有张正的，两根草正好挡嘴上。烦死。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:01.380Z",
+          "replyTo": null,
+          "text": "耶稣蜥！V(+_+)V~~｜国家地理\n脑子里已经在放《走在阳光里》了 V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-05",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:29.380Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "text": "哈哈哈哈哈这也太他妈好笑了，这都笑不出来的，心里早没动静了吧…… V(^▽^)V~~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-06",
+          "author": "guest-2988cbdcdf90cfb3",
+          "guest": {
+            "name": "小青_6857"
+          },
+          "createdAt": "2026-12-09T08:57:41.539Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "text": "两根草挡哪儿不好，偏挡你想看的那条缝。你这么一说我也想看了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-09T09:02:52.199Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它现在那间生态缸是18×18×24，还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "author": "guest-486adbe3c686ce5f",
+          "guest": {
+            "name": "8316elle"
+          },
+          "createdAt": "2026-12-09T08:44:38.257Z",
+          "replyTo": null,
+          "text": "谁有蟋蟀的正脸照，嘴合着的那种？就想看它嘴合上以后那条缝在哪儿。翻了半天全是侧脸，好容易有张正的，两根草正好挡嘴上。烦死。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:01.380Z",
+          "replyTo": null,
+          "text": "耶稣蜥！V(+_+)V~~｜国家地理\n脑子里已经在放《走在阳光里》了 V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-05",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:29.380Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "text": "哈哈哈哈哈这也太他妈好笑了，这都笑不出来的，心里早没动静了吧…… V(^▽^)V~~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-06",
+          "author": "guest-2988cbdcdf90cfb3",
+          "guest": {
+            "name": "小青_6857"
+          },
+          "createdAt": "2026-12-09T08:57:41.539Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "text": "两根草挡哪儿不好，偏挡你想看的那条缝。你这么一说我也想看了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-09T09:02:52.352Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它现在那间生态缸是18×18×24，还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "author": "guest-486adbe3c686ce5f",
+          "guest": {
+            "name": "8316elle"
+          },
+          "createdAt": "2026-12-09T08:44:38.257Z",
+          "replyTo": null,
+          "text": "谁有蟋蟀的正脸照，嘴合着的那种？就想看它嘴合上以后那条缝在哪儿。翻了半天全是侧脸，好容易有张正的，两根草正好挡嘴上。烦死。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:01.380Z",
+          "replyTo": null,
+          "text": "耶稣蜥！V(+_+)V~~｜国家地理\n脑子里已经在放《走在阳光里》了 V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-05",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:29.380Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "text": "哈哈哈哈哈这也太他妈好笑了，这都笑不出来的，心里早没动静了吧…… V(^▽^)V~~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-06",
+          "author": "guest-2988cbdcdf90cfb3",
+          "guest": {
+            "name": "小青_6857"
+          },
+          "createdAt": "2026-12-09T08:57:41.539Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "text": "两根草挡哪儿不好，偏挡你想看的那条缝。你这么一说我也想看了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-07",
+          "author": "guest-fccd8525dcfa2aba",
+          "guest": {
+            "name": "yui31029"
+          },
+          "createdAt": "2026-12-09T08:52:20.989Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "text": "我盯了半天木屑才看见，左下角居然探着个小脑袋。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-09T09:03:24.261Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它现在那间生态缸是18×18×24，还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "author": "guest-486adbe3c686ce5f",
+          "guest": {
+            "name": "8316elle"
+          },
+          "createdAt": "2026-12-09T08:44:38.257Z",
+          "replyTo": null,
+          "text": "谁有蟋蟀的正脸照，嘴合着的那种？就想看它嘴合上以后那条缝在哪儿。翻了半天全是侧脸，好容易有张正的，两根草正好挡嘴上。烦死。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:01.380Z",
+          "replyTo": null,
+          "text": "耶稣蜥！V(+_+)V~~｜国家地理\n脑子里已经在放《走在阳光里》了 V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-05",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:29.380Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "text": "哈哈哈哈哈这也太他妈好笑了，这都笑不出来的，心里早没动静了吧…… V(^▽^)V~~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-06",
+          "author": "guest-2988cbdcdf90cfb3",
+          "guest": {
+            "name": "小青_6857"
+          },
+          "createdAt": "2026-12-09T08:57:41.539Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "text": "两根草挡哪儿不好，偏挡你想看的那条缝。你这么一说我也想看了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-07",
+          "author": "guest-fccd8525dcfa2aba",
+          "guest": {
+            "name": "yui31029"
+          },
+          "createdAt": "2026-12-09T08:52:20.989Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "text": "看到脑袋了！就在那撮木屑左下头。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-09T09:03:24.380Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它住的生态缸是18×18×24。这只还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "author": "guest-486adbe3c686ce5f",
+          "guest": {
+            "name": "8316elle"
+          },
+          "createdAt": "2026-12-09T08:44:38.257Z",
+          "replyTo": null,
+          "text": "谁有蟋蟀的正脸照，嘴合着的那种？就想看它嘴合上以后那条缝在哪儿。翻了半天全是侧脸，好容易有张正的，两根草正好挡嘴上。烦死。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:01.380Z",
+          "replyTo": null,
+          "text": "耶稣蜥！V(+_+)V~~｜国家地理\n脑子里已经在放《走在阳光里》了 V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-05",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:29.380Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "text": "哈哈哈哈哈这也太他妈好笑了，这都笑不出来的，心里早没动静了吧…… V(^▽^)V~~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-06",
+          "author": "guest-2988cbdcdf90cfb3",
+          "guest": {
+            "name": "小青_6857"
+          },
+          "createdAt": "2026-12-09T08:57:41.539Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "text": "两根草挡哪儿不好，偏挡你想看的那条缝。你这么一说我也想看了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-07",
+          "author": "guest-fccd8525dcfa2aba",
+          "guest": {
+            "name": "yui31029"
+          },
+          "createdAt": "2026-12-09T08:52:20.989Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "text": "看到脑袋了！就在那撮木屑左下头。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-08",
+          "author": "guest-7ead607511c63bfb",
+          "guest": {
+            "name": "5128米粒"
+          },
+          "createdAt": "2026-12-09T08:55:28.553Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-07",
+          "text": "光说“左下头”，我还以为你指的是露出来的整截。你说的是最前头那颗深褐色的小圆头吧？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "alt": "截取主图中木屑筒的开口，黄圈标出浅色身体前端的深褐色小头。",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/head-detail.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-09T09:04:32.701Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它住的生态缸是18×18×24。这只还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "author": "guest-486adbe3c686ce5f",
+          "guest": {
+            "name": "8316elle"
+          },
+          "createdAt": "2026-12-09T08:44:38.257Z",
+          "replyTo": null,
+          "text": "谁有蟋蟀的正脸照，嘴合着的那种？就想看它嘴合上以后那条缝在哪儿。翻了半天全是侧脸，好容易有张正的，两根草正好挡嘴上。烦死。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:01.380Z",
+          "replyTo": null,
+          "text": "耶稣蜥！V(+_+)V~~｜国家地理\n脑子里已经在放《走在阳光里》了 V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-05",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:29.380Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "text": "哈哈哈哈哈这也太他妈好笑了，这都笑不出来的，心里早没动静了吧…… V(^▽^)V~~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-06",
+          "author": "guest-2988cbdcdf90cfb3",
+          "guest": {
+            "name": "小青_6857"
+          },
+          "createdAt": "2026-12-09T08:57:41.539Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "text": "两根草挡哪儿不好，偏挡你想看的那条缝。你这么一说我也想看了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-07",
+          "author": "guest-fccd8525dcfa2aba",
+          "guest": {
+            "name": "yui31029"
+          },
+          "createdAt": "2026-12-09T08:52:20.989Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "text": "看到脑袋了！就在那撮木屑左下头。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-08",
+          "author": "guest-7ead607511c63bfb",
+          "guest": {
+            "name": "5128米粒"
+          },
+          "createdAt": "2026-12-09T08:55:28.553Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-07",
+          "text": "“左下头”那么大一块，谁知道你指哪儿。是圈里这颗深褐色的小脑袋吧？后头那截浅色的也露在外面呢。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "alt": "截取主图中木屑筒的开口，黄圈标出浅色身体前端的深褐色小头。",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/head-detail.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-09T09:04:32.810Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "fa4bae0dbeed6ff416ad7f7a78568c52bc5c269dcddc0a04830c56c00604b842",
+      "planDigest": "3ab3a099a4f215c42621228172c639c3f5adacfd832878402b553dd48829963a",
+      "posts": [
+        {
+          "id": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "author": "smallhide2",
+          "createdAt": "2026-12-09T08:13:00.000Z",
+          "replyTo": null,
+          "text": "看见有人想给七月出壳的小苔藓守宫找个同住的。它住的生态缸是18×18×24。这只还小，看不出公母。\n\n发帖的说，自己另一个缸里就有几只哀悼守宫，跟一只蓝箭毒蛙住一块儿。这回也想添只蛙，什么蛙都行，或者哀悼守宫。问到最后又加了一句：同样是苔藓守宫也算，有谁见过它跟别的住一块儿吗？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "author": "guest-b7b530bf3f906214",
+          "guest": {
+            "name": "7397Jun"
+          },
+          "createdAt": "2026-12-09T08:34:22.989Z",
+          "replyTo": null,
+          "text": "一小撮木屑从我面前爬过去了……谁认得里头这小家伙？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/moving-speck.webp",
+              "alt": "沙粒旁，一颗褐色的小脑袋从碎木屑拼成的筒子一端探出来。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "author": "guest-486adbe3c686ce5f",
+          "guest": {
+            "name": "8316elle"
+          },
+          "createdAt": "2026-12-09T08:44:38.257Z",
+          "replyTo": null,
+          "text": "谁有蟋蟀的正脸照，嘴合着的那种？就想看它嘴合上以后那条缝在哪儿。翻了半天全是侧脸，好容易有张正的，两根草正好挡嘴上。烦死。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:01.380Z",
+          "replyTo": null,
+          "text": "耶稣蜥！V(+_+)V~~｜国家地理\n脑子里已经在放《走在阳光里》了 V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-05",
+          "author": "guest-5e06c42b76b19f2f",
+          "guest": {
+            "name": "277062"
+          },
+          "createdAt": "2026-12-09T08:52:29.380Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-4470ce136962",
+          "text": "哈哈哈哈哈这也太他妈好笑了，这都笑不出来的，心里早没动静了吧…… V(^▽^)V~~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/laugh.webp",
+              "alt": "守宫露着肚皮向后翻倒，张嘴大笑，前后爪弯着，头旁有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-06",
+          "author": "guest-2988cbdcdf90cfb3",
+          "guest": {
+            "name": "小青_6857"
+          },
+          "createdAt": "2026-12-09T08:57:41.539Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-3429014fd601",
+          "text": "两根草挡哪儿不好，偏挡你想看的那条缝。你这么一说我也想看了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-07",
+          "author": "guest-fccd8525dcfa2aba",
+          "guest": {
+            "name": "yui31029"
+          },
+          "createdAt": "2026-12-09T08:52:20.989Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-9ba8713b1be7",
+          "text": "看到脑袋了！就在那撮木屑左下头。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261209085752-d7c511d0-08",
+          "author": "guest-7ead607511c63bfb",
+          "guest": {
+            "name": "5128米粒"
+          },
+          "createdAt": "2026-12-09T08:55:28.553Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-07",
+          "text": "“左下头”那么大一块，谁知道你指哪儿。是木屑堆里头靠左下，还是底下探出来了？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "alt": "上楼原话“看到脑袋了！就在那撮木屑左下头。”其中“左下头”三个字标黄。",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-9ba8713b1be7/media/location-words.webp"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-09T09:06:44.330Z"
+    }
+  ]
+}
