@@ -57,29 +57,9 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-08 16:35:11（北京时间）
+采集时间：2026-12-09 15:56:57（北京时间）
 
 ### 讨论 1
-
-1. **发言者 1**：Mon blogue expose des gestes écocitoyens et des technologies vertes, dans le domaine du logement, du jardinage, du transport et de l'énergie, du textile et de la mode, l'agriculture et l'alimentation, la santé et le bien-être, la finance responsable, ainsi que des références de livres  
-   \[链接隐去\]
-
-### 讨论 2
-
-1. **发言者 1**：Wildlife At Home  
-   "Please see our resources below to make your garden or local green space more welcoming.."  
-   \[链接隐去\]
-
-### 讨论 3
-
-1. **发言者 1**：new gecko release on testflight\!\!\! \[链接隐去\]
-
-### 讨论 4
-
-1. **发言者 1**：Working on a Wish Dragon sculpt for my Pathfinder 2e adventure.  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 5
 
 RSS 摘要。
 
@@ -87,16 +67,34 @@ RSS 摘要。
      
    The discovery of the Shambhala Plateau Viper adds to the known diversity of pit vipers inhabiting the Hengduan Mountains, a globally recognized biodiversity hotspot in southwestern China.
 
+### 讨论 2
+
+1. **发言者 1**：A few days ago I found this little gentleman in our hallway. He was really still when I collected him up and popped him outside, but eventually ran off.. I think he might've been in a bit of shock.  
+   Then tonight I found this other little guy in our bathroom. He was definitely not still when I collected him up, and tried to run straight back inside when I put him in the garden.  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 3
+
+1. **发言者 1**：One of two large Lace Monitors \(\*Varanus varius\)\* we saw on a very hot Sunday morning in Brisbane Water National Park, Central Coast, NSW. Luckily, these incredible creatures are still quite common in this area.  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 4
+
+1. **发言者 1**：Small woods Anole at the zoo  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 5
+
+1. **发言者 1**：\[链接隐去\] ビルマニシキヘビの体重測定🐍 ビルマニシキヘビ バーミーズ 大蛇 snake 体重測定 \# 爬虫類 reptiles 爬虫類カフェ cat neko バーミーズ  
+   \[图片或视频省略，未读取画面\]
+
 ### 讨论 6
 
 1. **发言者 1**：When I went out the back door with my dog, Guapo, a few minutes ago there was a thin checkered garter snake on the back step that slithered away into a crevice before I could take a photo of it. Then I noticed this larger checkered garter snake at the bottom of the step. Guapo did not notice either of them.  
    Wondering if the thinner and smaller snake was a baby, I learned that garter snakes typically bear several live young, unlike about 70% of snakes that lay eggs. I have seen other checkered garter snakes in our back yard, so we may have a whole “knot” of them now. Garter snakes are mildly venomous, but their bite usually poses no serious threat to humans unless the human has an allergic reaction.  
    \[图片或视频省略，未读取画面\]
 
-2. **发言者 2**（回复第 1 条）：发言者 1   
-   This is gorgeous\!\!  Perfect mousers.
-
-3. **发言者 3**（回复第 1 条）：发言者 1 neato
+2. **发言者 2**（回复第 1 条）：发言者 1 neato
 
 ### 讨论 7
 
@@ -105,38 +103,35 @@ RSS 摘要。
 
 ### 讨论 8
 
-1. **发言者 1**：🦎 Did you know Snake-eyed Skinks have transparent scales that act like built-in protective goggles? Even in December, these sun-loving lizards amaze us\! Check out community encounters and log yours at \[链接隐去\] SnakeEyedSkink Reptiles wildlife 发言者 1
+1. **发言者 1**：Jesus Christ Lizard :awesome:  \| NationalGeographic WaölkinOnSunshine xD yt  
+     
+   \[链接隐去\]
+
+2. **发言者 1**（回复第 1 条）：Hahaaha 🤣🤣🤣 this is sooo fcking hilarious if 1 can't laught at this might be dead inside idk… xD
 
 ### 讨论 9
 
-1. **发言者 1**：Reptile Decor &amp; Hideaways for Terrariums  
-   Add hides, branches and habitat decor so your reptile feels safe and secure.  
-   URL: \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**：I have a Chahoua that hatched in July and they’re all set up in an 18x18x24.  
+     
+   i would love to add any type of frog or even a Mourning gecko. I have another tank with Mournings and an azureus dart frog.  
+     
+   it’s bioactive and all that good stuff.  
+     
+   Has anyone tried cohabbing a Chewie with anything else? Even another Chewie. Mine is too young to determine sex
 
 ### 讨论 10
 
-1. **发言者 1**：Hic sunt dracones Komodoenses for TongueOutTuesday 🐉  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：It's such an awesome lizard\! I mean dragon :\)
-
-3. **发言者 3**（回复第 1 条）：Gorgeous\!\!
-
-4. **发言者 1**（回复第 3 条）：Thanks 🙂 Unfortunately, a zookeeper was already jingling the keys as it was closing time and we were the last people in there. 🫣
-
-5. **发言者 1**（回复第 2 条）：Big mean dragon\! ☝️😋
-
-6. **发言者 4**（回复第 1 条）：Oh? Where did you meet one of these?
+1. **发言者 1**：Wildlife At Home  
+   "Please see our resources below to make your garden or local green space more welcoming.."  
+   \[链接隐去\]
 
 ### 讨论 11
 
-1. **发言者 1**：Small woods Anole at the zoo  
+1. **发言者 1**：Unbothered  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 12
 
-1. **发言者 1**：Unbothered  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**：🦎 Did you know Snake-eyed Skinks have transparent scales that act like built-in protective goggles? Even in December, these sun-loving lizards amaze us\! Check out community encounters and log yours at \[链接隐去\] SnakeEyedSkink Reptiles wildlife 发言者 1
 
 <!-- samples:end -->
