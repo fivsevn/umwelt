@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261210085755-ff628326",
+  "stage": "reviewed",
+  "sourceRevision": "c3d8f340332b00db150a22407ea040c2eabcf1c2",
+  "files": [
+    {
+      "path": "media/posts/2026/12/gsm-20261209085752-d7c511d0-0a29014a576f/media/turning-room.webp",
+      "bytes": 139446,
+      "sha256": "518ca12cffd5d9f52c07eb461cf4671838b29c1d2aeea8297518817bdb733175"
+    },
+    {
+      "path": "media/posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+      "bytes": 142888,
+      "sha256": "c494319af7e1582122485c3f6b16d98d7fd54c6a2148e018e5195e5a512bc07a"
+    },
+    {
+      "path": "media/posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+      "bytes": 123284,
+      "sha256": "0aaf869d9e8c8919f91c30df4af8d655e1d0d3e1d7ae97f2f47e3db9bb8b58db"
+    },
+    {
+      "path": "work/daily-material.json",
+      "bytes": 13324,
+      "sha256": "fe4e1f799aa6c250ba929044d9c50e15731f0092702995cb76db4e60e001a4b9"
+    },
+    {
+      "path": "work/draft-history-gsm-20261210085755-ff628326.json",
+      "bytes": 42947,
+      "sha256": "019f103c03cc9cf6a0823684c39e420fc2fef3735068d53596f96717b987b734"
+    },
+    {
+      "path": "work/operation.json",
+      "bytes": 26832,
+      "sha256": "78dcf70d8dbe42cb05c06a045f77046f9ef54b1f799e773507e3614be0bc28d5"
+    },
+    {
+      "path": "work/reading-index.json",
+      "bytes": 7064,
+      "sha256": "77fd470e41acdad1296e53d228663aa3c06057998fc8c9d2a17e41c50760ebad"
+    },
+    {
+      "path": "work/reading.md",
+      "bytes": 420007,
+      "sha256": "383ed4f51f11c9c7f376a3f33cd2b84fd60981aa7d8ac0928edb18251f97d076"
+    }
+  ]
+}

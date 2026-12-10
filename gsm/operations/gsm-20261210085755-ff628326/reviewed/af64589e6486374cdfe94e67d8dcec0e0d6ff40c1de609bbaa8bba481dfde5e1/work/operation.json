@@ -1,0 +1,848 @@
+{
+  "version": 1,
+  "id": "gsm-20261210085755-ff628326",
+  "root": "/workspace/scratch/7c229307b34f/dec10/repo/gsm",
+  "preparedAt": "2026-12-10T08:58:35.474Z",
+  "plan": {
+    "seed": "5082e1939fb741ce6355731a25ae9fcebadeadf50192da198d0f1f0b0e1e201c",
+    "budget": 2,
+    "selectedIds": [
+      "nightshift3",
+      "gecko404",
+      "twosteps8"
+    ],
+    "totalBudget": 120,
+    "replyLottery": {
+      "bands": [
+        {
+          "weight": 30,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "weight": 20,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "weight": 20,
+          "min": 2,
+          "max": 4
+        },
+        {
+          "weight": 15,
+          "min": 5,
+          "max": 12
+        },
+        {
+          "weight": 8,
+          "min": 13,
+          "max": 30
+        },
+        {
+          "weight": 5,
+          "min": 31,
+          "max": 60
+        },
+        {
+          "weight": 2,
+          "min": 61,
+          "max": 100
+        }
+      ],
+      "maxReplies": 100
+    },
+    "lottery": {
+      "version": 1,
+      "rootBudget": {
+        "min": 1,
+        "max": 2
+      },
+      "authors": {
+        "candidates": 3,
+        "recentPosts": 7,
+        "recentMultiplier": 0.5
+      },
+      "authorKind": [
+        {
+          "value": "guest",
+          "weight": 75
+        },
+        {
+          "value": "library",
+          "weight": 25
+        }
+      ],
+      "motivation": [
+        {
+          "value": "ask-help",
+          "weight": 24
+        },
+        {
+          "value": "vent",
+          "weight": 22
+        },
+        {
+          "value": "passing-thought",
+          "weight": 24
+        },
+        {
+          "value": "share",
+          "weight": 18
+        },
+        {
+          "value": "correct",
+          "weight": 6
+        },
+        {
+          "value": "celebrate",
+          "weight": 6
+        }
+      ],
+      "length": [
+        {
+          "value": "fragment",
+          "weight": 45
+        },
+        {
+          "value": "short",
+          "weight": 40
+        },
+        {
+          "value": "long",
+          "weight": 15
+        }
+      ],
+      "conditionCount": {
+        "min": 1,
+        "max": 2
+      },
+      "waitSeconds": [
+        {
+          "weight": 45,
+          "min": 20,
+          "max": 180
+        },
+        {
+          "weight": 40,
+          "min": 181,
+          "max": 1800
+        },
+        {
+          "weight": 15,
+          "min": 1801,
+          "max": 21600
+        }
+      ],
+      "reading": [
+        {
+          "value": "target-only",
+          "weight": 40
+        },
+        {
+          "value": "root-and-target",
+          "weight": 35
+        },
+        {
+          "value": "nearby",
+          "weight": 25
+        }
+      ],
+      "textWindow": [
+        {
+          "value": "full",
+          "weight": 45
+        },
+        {
+          "value": "opening",
+          "weight": 35
+        },
+        {
+          "value": "fragment",
+          "weight": 20
+        }
+      ],
+      "excerptCharacters": 140,
+      "nearbyReplies": {
+        "min": 0,
+        "max": 3
+      },
+      "media": {
+        "images": {
+          "root": {
+            "types": [
+              {
+                "value": "photo",
+                "weight": 70
+              },
+              {
+                "value": "screenshot",
+                "weight": 20
+              },
+              {
+                "value": "illustration",
+                "weight": 10
+              }
+            ]
+          },
+          "reply": {
+            "types": [
+              {
+                "value": "photo",
+                "weight": 50
+              },
+              {
+                "value": "screenshot",
+                "weight": 40
+              },
+              {
+                "value": "illustration",
+                "weight": 10
+              }
+            ]
+          }
+        },
+        "emotes": {
+          "root": {
+            "counts": [
+              {
+                "weight": 90,
+                "min": 1,
+                "max": 1
+              },
+              {
+                "weight": 10,
+                "min": 2,
+                "max": 2
+              }
+            ]
+          },
+          "reply": {
+            "counts": [
+              {
+                "weight": 90,
+                "min": 1,
+                "max": 1
+              },
+              {
+                "weight": 10,
+                "min": 2,
+                "max": 2
+              }
+            ]
+          }
+        },
+        "profiles": [
+          {
+            "id": "text-led",
+            "weight": 35,
+            "root": {
+              "none": 50,
+              "image": 28,
+              "emote": 14,
+              "both": 8
+            },
+            "reply": {
+              "none": 48,
+              "image": 10,
+              "emote": 34,
+              "both": 8
+            }
+          },
+          {
+            "id": "mixed",
+            "weight": 45,
+            "root": {
+              "none": 30,
+              "image": 38,
+              "emote": 17,
+              "both": 15
+            },
+            "reply": {
+              "none": 35,
+              "image": 12,
+              "emote": 39,
+              "both": 14
+            }
+          },
+          {
+            "id": "image-led",
+            "weight": 20,
+            "root": {
+              "none": 15,
+              "image": 45,
+              "emote": 12,
+              "both": 28
+            },
+            "reply": {
+              "none": 25,
+              "image": 18,
+              "emote": 37,
+              "both": 20
+            }
+          }
+        ]
+      },
+      "likes": {
+        "root": [
+          {
+            "weight": 20,
+            "min": 0,
+            "max": 0
+          },
+          {
+            "weight": 73,
+            "min": 1,
+            "max": 20
+          },
+          {
+            "weight": 6,
+            "min": 21,
+            "max": 60
+          },
+          {
+            "weight": 1,
+            "min": 61,
+            "max": 160
+          }
+        ],
+        "reply": [
+          {
+            "weight": 35,
+            "min": 0,
+            "max": 0
+          },
+          {
+            "weight": 62,
+            "min": 1,
+            "max": 12
+          },
+          {
+            "weight": 2,
+            "min": 13,
+            "max": 35
+          },
+          {
+            "weight": 1,
+            "min": 36,
+            "max": 90
+          }
+        ]
+      },
+      "sampling": {
+        "offset": {
+          "min": 0,
+          "max": 30
+        },
+        "count": {
+          "min": 3,
+          "max": 6
+        }
+      },
+      "discussion": {
+        "negativeMotivation": [
+          {
+            "value": "complaint",
+            "weight": 16
+          },
+          {
+            "value": "gossip",
+            "weight": 10
+          },
+          {
+            "value": "dispute",
+            "weight": 8
+          },
+          {
+            "value": "grievance",
+            "weight": 8
+          },
+          {
+            "value": "suspicion",
+            "weight": 8
+          },
+          {
+            "value": "irritation",
+            "weight": 16
+          },
+          {
+            "value": "contempt",
+            "weight": 12
+          },
+          {
+            "value": "envy",
+            "weight": 6
+          },
+          {
+            "value": "pile-on",
+            "weight": 10
+          },
+          {
+            "value": "grudge",
+            "weight": 6
+          }
+        ],
+        "replyStance": [
+          {
+            "value": "support",
+            "weight": 12
+          },
+          {
+            "value": "push-back",
+            "weight": 12
+          },
+          {
+            "value": "doubt",
+            "weight": 8
+          },
+          {
+            "value": "defend",
+            "weight": 8
+          },
+          {
+            "value": "provoke",
+            "weight": 12
+          },
+          {
+            "value": "ask-detail",
+            "weight": 4
+          },
+          {
+            "value": "sidetrack",
+            "weight": 14
+          },
+          {
+            "value": "dismiss",
+            "weight": 12
+          },
+          {
+            "value": "repeat",
+            "weight": 10
+          },
+          {
+            "value": "pile-on",
+            "weight": 8
+          }
+        ],
+        "replyAuthor": [
+          {
+            "value": "new",
+            "weight": 85
+          },
+          {
+            "value": "root",
+            "weight": 8
+          },
+          {
+            "value": "participant",
+            "weight": 7
+          }
+        ],
+        "negativeProbability": 0.5,
+        "minimumNegativeShare": 0.5
+      },
+      "researchMaintenance": {
+        "probability": 0.3,
+        "maxDocuments": 1,
+        "ageWeightDays": 7,
+        "maxAgeWeight": 5
+      },
+      "diversity": {
+        "recentUpdates": 3
+      },
+      "participation": {
+        "version": 2
+      }
+    },
+    "timeWindow": {
+      "start": "2026-12-09T08:57:55.336Z",
+      "end": "2026-12-10T08:57:55.336Z"
+    },
+    "participationSchedules": {
+      "backpackgecko": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "manual"
+      },
+      "gecko404": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "unconfigured"
+      },
+      "gedageda": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "manual"
+      },
+      "isopodafugue": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "manual"
+      },
+      "leafback7": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "unconfigured"
+      },
+      "mango27": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "unconfigured"
+      },
+      "moss9": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "unconfigured"
+      },
+      "nearthermo": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "unconfigured"
+      },
+      "nightshift3": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "unconfigured"
+      },
+      "peachcrumble": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "unconfigured"
+      },
+      "slowblink": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "unconfigured"
+      },
+      "smallhide2": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "unconfigured"
+      },
+      "twosteps8": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "unconfigured"
+      },
+      "wallafterdark": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "unconfigured"
+      },
+      "wednesday6": {
+        "timezone": "Asia/Shanghai",
+        "windows": [],
+        "mode": "unconfigured"
+      }
+    },
+    "caseAdaptation": {
+      "count": 2,
+      "intakeReceipt": {
+        "repository": "fivsevn/umwelt",
+        "path": "gsm/environment/sources-daily-opinions.md",
+        "revision": "1d67e82a298146af3e3b689febec2edbc4e9128b",
+        "documentSha": "1d67e82a298146af3e3b689febec2edbc4e9128b",
+        "documentDigest": "8b0592161a7b3ce7d9fd4a6894cf16d6244b9e3ccc204d805fe0cc3a536f01b2",
+        "collectedAt": "2026-12-10T08:57:07.000Z",
+        "fetchedAt": "2026-12-10T08:57:55.321Z"
+      },
+      "items": [
+        {
+          "postId": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "sourcePath": "environment/sources-daily-opinions.md",
+          "sample": {
+            "id": "sample-25224cd0d59e",
+            "title": "讨论 2",
+            "text": "### 讨论 2\n\n1. **发言者 1**：🦴 NEW: Trace fossils from CorralBluffs in Colorado document how plants, insects, and reptiles rebuilt ecosystems after the asteroid impact 66 million years ago.   \n   Researchers studied beetle borings, aquatic insect burrows, palm roots and leaf damage, and a freshwater turtle nest to trace ecological recovery ahead of the rise of larger mammals.  \n   👉 \\[链接隐去\\]",
+            "context": "采集时间：2026-12-10 16:57:07（北京时间）"
+          }
+        },
+        {
+          "postId": "gsm-20261210085755-ff628326-88fa3af25b12",
+          "sourcePath": "environment/sources-daily-opinions.md",
+          "sample": {
+            "id": "sample-773d8749c764",
+            "title": "讨论 7",
+            "text": "### 讨论 7\n\n1. **发言者 1**：🦎 Did you know Jacky Dragons can rapidly change their skin color to regulate body temperature? Spot these clever little reptiles sunbathing this season\\! Check out community encounters and log yours at \\[链接隐去\\] JackyDragon Reptiles wildlife 发言者 1",
+            "context": "采集时间：2026-12-10 16:57:07（北京时间）"
+          }
+        }
+      ],
+      "rootOrder": [
+        "gsm-20261210085755-ff628326-f224a496b2c1",
+        "gsm-20261210085755-ff628326-e1d28ec174d4",
+        "gsm-20261210085755-ff628326-6a872054ee39",
+        "gsm-20261210085755-ff628326-88fa3af25b12"
+      ]
+    },
+    "researchMaintenance": {
+      "candidates": [
+        {
+          "path": "environment/research-comments.md",
+          "updatedAt": "2026-12-09T09:08:06.000Z"
+        },
+        {
+          "path": "environment/research-everyday-life.md",
+          "updatedAt": "2026-12-09T09:08:06.000Z"
+        },
+        {
+          "path": "environment/research-meme.md",
+          "updatedAt": "2026-12-09T09:08:06.000Z"
+        },
+        {
+          "path": "environment/research-negative.md",
+          "updatedAt": "2026-12-09T09:08:06.000Z"
+        },
+        {
+          "path": "environment/research-worldview.md",
+          "updatedAt": "2026-12-09T09:08:06.000Z"
+        },
+        {
+          "path": "users/research-character.md",
+          "updatedAt": "2026-12-09T09:08:06.000Z"
+        },
+        {
+          "path": "users/research-speech.md",
+          "updatedAt": "2026-12-09T09:08:06.000Z"
+        }
+      ],
+      "selectedPaths": []
+    },
+    "seal": "3af0521c625deacb2ceac1e003ebb479954a89cdc195b31b6e592c63fba21a09"
+  },
+  "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+  "research": [
+    {
+      "url": "https://reptilesmagazine.com/feed/?paged=2",
+      "category": "news",
+      "kind": "feed",
+      "visitedAt": "2026-12-10T08:56:36.650Z",
+      "publishedAt": "2026-11-13T17:12:19.000Z",
+      "summary": "资讯窗口偏移16，连续三则摘要是瓦胡岛捕获球蟒、澳大利亚爬行动物园一条死亡蝰的体长记录以及展览奖项。没有把单只的体长纪录当作普遍特征。"
+    },
+    {
+      "url": "https://community.morphmarket.com/latest.rss",
+      "category": "trend",
+      "kind": "feed",
+      "visitedAt": "2026-12-10T08:56:34.777Z",
+      "publishedAt": "2026-12-10T07:27:35.000Z",
+      "summary": "话题偏移16起三条：新来的小蛇受惊、沿玻璃活动和绿树蟒视频。只读栏目返回文字；另外从第24条偏移起读五则日常，含十二月投稿、两条辨性别的疑问、豹纹守宫体形和上月比赛结果。"
+    },
+    {
+      "url": "https://geckoforums.net/threads/cohabitation.114319/",
+      "category": "daily",
+      "kind": "thread",
+      "visitedAt": "2026-12-10T08:56:57.975Z",
+      "publishedAt": "2026-12-09T01:23:16.000Z",
+      "summary": "打开昨日读过的幼体合住问题，今天可见一位回帖者担心争抢晒点和食物，楼主道谢并表示宁愿一只过得开心。上轮转帖当时未见这些回复。外部说法和站内经历各自保留。"
+    },
+    {
+      "url": "https://scientificinquirer.com/2026/12/09/burrows-nests-and-bite-marks-show-how-life-rebuilt-after-the-dinosaur-killing-asteroid/",
+      "category": "news",
+      "kind": "feed",
+      "visitedAt": "2026-12-10T08:59:37.586Z",
+      "publishedAt": "2026-12-09T21:00:00.000Z",
+      "summary": "核对f224a496b2c1中的科罗拉多遗迹化石报道。报道有根痕、虫孔与推断巢址，对应东八区12月10日清晨已公开。文字保留淡水龟巢的推测性质，未补原链接或照片。"
+    },
+    {
+      "category": "news",
+      "kind": "feed",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12339052/fullTextXML",
+      "visitedAt": "2026-12-10T09:04:02.192Z",
+      "publishedAt": null,
+      "summary": "读到2025年8月11日论文物种介绍中的限定，杰基龙蜥能改变体色深浅及图案反差，调节体温在此处是推测的功能之一。用于88fa3af25b12调温措辞，保留原帖征集观察记录的用途。原文仅标明日期。"
+    }
+  ],
+  "posts": [
+    {
+      "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+      "author": "guest-3c59e57c193b3be0",
+      "guest": {
+        "name": "咸鱼_7714"
+      },
+      "createdAt": "2026-12-10T04:04:12.000Z",
+      "replyTo": null,
+      "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。",
+      "likes": 10,
+      "canon": "derivative",
+      "media": []
+    },
+    {
+      "id": "gsm-20261210085755-ff628326-e1d28ec174d4",
+      "author": "guest-4126254e65bbe1e0",
+      "guest": {
+        "name": "4221木木"
+      },
+      "createdAt": "2026-12-10T08:28:18.497Z",
+      "replyTo": null,
+      "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。",
+      "likes": 1,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+          "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。"
+        }
+      ]
+    },
+    {
+      "id": "gsm-20261210085755-ff628326-6a872054ee39",
+      "author": "guest-a15043aba0a51bf7",
+      "guest": {
+        "name": "没什么5033"
+      },
+      "createdAt": "2026-12-10T08:38:12.493Z",
+      "replyTo": null,
+      "text": "我说怎么一趴下就湿了下巴。偏偏积在我搁下巴这块。",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+          "alt": "灰石面上有一小汪水，水边反着光，底下还能看见石纹。"
+        }
+      ]
+    },
+    {
+      "id": "gsm-20261210085755-ff628326-88fa3af25b12",
+      "author": "guest-18492abf7d07fb69",
+      "guest": {
+        "name": "nana66473"
+      },
+      "createdAt": "2026-12-10T08:57:47.000Z",
+      "replyTo": null,
+      "text": "|v(·_·)~ 你们听说过吗？刚读到一则观察邀请，里头说杰基龙蜥（Jacky Dragon）的肤色能很快变深，可能跟调节体温有关。\n\n这阵子留意一下晒太阳的小家伙呀！看看社区里大家都在哪儿碰见过它们，你也碰见了就添上一笔！",
+      "likes": 5,
+      "canon": "derivative",
+      "media": []
+    },
+    {
+      "id": "gsm-20261210085755-ff628326-05",
+      "author": "guest-1374aa698614c6fc",
+      "guest": {
+        "name": "Ryo6531"
+      },
+      "createdAt": "2026-12-09T08:59:52.336Z",
+      "replyTo": "gsm-20261209085752-d7c511d0-0a29014a576f",
+      "text": "“什么蛙都行”？想添蛙的那位倒是挺好说话。\n\n你们看我这边树皮底下，右边那块平地，空着吧。我从里头出来，得先把脑袋往那边一拐，后脚蹬两下，尾巴才能从树皮底下带出来。要是有谁往那儿一坐，我就得原路倒回去。我在里头趴半天，那块地就能空半天，可我出来还得用啊。\n\n另一个缸那几只住一块儿，跟这只小的愿不愿意分地方有什么关系？",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/gsm-20261209085752-d7c511d0-0a29014a576f/media/turning-room.webp",
+          "alt": "从树皮底下往外看，出口右边有一块平整的空地。"
+        },
+        {
+          "kind": "emote",
+          "src": "assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+        },
+        {
+          "kind": "emote",
+          "src": "assets/emotes/gsm/ignore.webp",
+          "alt": "守宫转过身背对前方，只回头斜看，粗尾巴盘在脚边。"
+        }
+      ]
+    },
+    {
+      "id": "gsm-20261210085755-ff628326-06",
+      "author": "guest-30300aa32ba15353",
+      "guest": {
+        "name": "阿佑6148"
+      },
+      "createdAt": "2026-12-09T09:12:36.336Z",
+      "replyTo": "gsm-20261210085755-ff628326-05",
+      "text": "那你尾巴怎么出来，跟它愿不愿意分地方又有什么关系？",
+      "likes": 7,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+        }
+      ]
+    }
+  ],
+  "status": "prepared",
+  "reviews": [
+    {
+      "postId": "gsm-20261210085755-ff628326-f224a496b2c1",
+      "negative": false,
+      "reason": "读到小小蛀孔也能保留下来感到惊奇。用根迹和可能的巢保留化石解释的限度，未把巢址当成龟窝里还有龟。"
+    },
+    {
+      "postId": "gsm-20261210085755-ff628326-e1d28ec174d4",
+      "negative": false,
+      "reason": "睡醒后和睡前相比，随口分享门口蘑菇开伞的变化。照片只记录此刻。"
+    },
+    {
+      "postId": "gsm-20261210085755-ff628326-6a872054ee39",
+      "negative": true,
+      "reason": "不满积水正好占了惯常搁下巴的位置，沿用刚趴下便沾湿的经历。"
+    },
+    {
+      "postId": "gsm-20261210085755-ff628326-88fa3af25b12",
+      "negative": false,
+      "reason": "传递观察活动的好奇和邀请。保留可查找物种的原名与社区记录的动作，调温写成可能的解释。"
+    },
+    {
+      "postId": "gsm-20261210085755-ff628326-05",
+      "negative": true,
+      "reason": "讽刺想添蛙的人倒是随和，拿自己经常空着却需要转身的出口反驳按别缸先例安排合住。没有假称知道那只守宫的想法。"
+    },
+    {
+      "postId": "gsm-20261210085755-ff628326-06",
+      "negative": true,
+      "reason": "沿用上楼反问的句式和不信表情，挤兑对方同样拿自己说别的守宫，未擅自下合住结论。"
+    }
+  ],
+  "researchMaintenance": [],
+  "guestNames": {
+    "guest-3c59e57c193b3be0": "咸鱼_7714",
+    "guest-4126254e65bbe1e0": "4221木木",
+    "guest-a15043aba0a51bf7": "没什么5033",
+    "guest-18492abf7d07fb69": "nana66473",
+    "guest-1374aa698614c6fc": "Ryo6531",
+    "guest-30300aa32ba15353": "阿佑6148"
+  },
+  "timingExceptions": {
+    "gsm-20261210085755-ff628326-f224a496b2c1": {
+      "createdAt": "2026-12-10T04:04:12.000Z",
+      "reason": "公开报道时间为12月9日21:00 UTC，即上海12月10日05:00，安排在午间读到消息。"
+    },
+    "gsm-20261210085755-ff628326-88fa3af25b12": {
+      "createdAt": "2026-12-10T08:57:47.000Z",
+      "reason": "社区邀约只确认到今天16:57采集时可读，安排在该时刻之后。"
+    }
+  },
+  "mediaReviews": [
+    {
+      "postId": "gsm-20261210085755-ff628326-e1d28ec174d4",
+      "src": "posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+      "type": "life-photo",
+      "scene": "生成的近地仰视生活画面，窝口向外看木屑中的浅色小蘑菇，侧面能看见伞底放射状的细褶。"
+    },
+    {
+      "postId": "gsm-20261210085755-ff628326-6a872054ee39",
+      "src": "posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+      "type": "life-photo",
+      "scene": "生成的近景生活照片，搁下巴的石头表面浅凹积水，退开低头看见水边和反光。"
+    },
+    {
+      "postId": "gsm-20261210085755-ff628326-05",
+      "src": "posts/2026/12/gsm-20261209085752-d7c511d0-0a29014a576f/media/turning-room.webp",
+      "type": "life-photo",
+      "scene": "生成的本人住处示意性生活照片，低矮树皮缝往外看的右边留出沙土地面，角色要借这里转弯。画面属于回帖人，未展示上楼提到的幼体住处。"
+    }
+  ],
+  "diversityReview": {
+    "postsDigest": "d0a9139b8e0ea2ad89777abdba7a8bf3066a304c98e861d6137ad71c7d326a2e",
+    "historyDigest": "c2521e878192ee97be8c3c8f08b4ae08e97dc2cd9aad6615748a32b1fefa599d",
+    "content": "对过近三轮原帖、当轮案例和各自初稿。上轮两条原创都在找虫的具体部位，本轮4221木木只报门口小菇开伞，没什么5033嫌水偏积在惯用的托下巴处。虽然也说石头，和前几轮喝水回来要认缺口的问题各有由来。两条原创本轮都没有回复空间。f224a496b2c1借甲虫蛀孔引出遗迹化石，从公开报道核对过巢址的推测性质；88fa3af25b12保留社区征集口气，说明调温只是可能解释。二者以守宫网上读到的信息为限，没替发言者安上研究工作或变色能力。原来的两段都无楼层，不补回帖。另回到上一轮洞口待机转来的幼体合住问题：05挑的是“什么蛙都行”，以自己的转身处反问，06读过两楼，照搬“又有什么关系”挤兑05。站外原发言者的后续未成为站内守宫亲历。楼内只争拿自己的住处作例子算不算数，不替幼体表态。负面为积水抱怨和这一来一回的两句质疑。",
+    "images": "对照最近三轮木屑虫、标黄的楼层截图、叶背透光孔及多种站内表情。三张新图均采用生成的生活照片质感，打开归档 WebP 分别核过。e1d28ec174d4贴地仰看一朵已开伞的菇，明处可见细褶；圆滚滚是睡前的记忆。6a872054ee39低头近看竖幅灰石，浅凹里有一汪清水，反光和石纹都在。05以自己的低树皮缝朝右外侧看，沙地空着，保留转弯余地；与蘑菇帖同是低视点，横幅干燥地面和深色树皮占画面主要位置，没把它混作上轮幼体的生态缸。05的斜眼与扭头表情连用，06把其中的斜眼又发回来。两条原创主帖的普通照片、回帖照片和表情均已落实，两条案例的探头、惊讶用站内颜文字，隐去的链接和外站图片未作附件。"
+  }
+}

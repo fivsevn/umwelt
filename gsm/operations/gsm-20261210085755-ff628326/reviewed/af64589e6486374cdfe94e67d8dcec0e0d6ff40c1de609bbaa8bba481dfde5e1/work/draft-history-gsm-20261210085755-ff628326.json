@@ -1,0 +1,952 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261210085755-ff628326",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+      "planDigest": "d941e755341d17dca317d2eb3d0d883fa9e45c4015af396b29d09ad9ab13a2e7",
+      "posts": [
+        {
+          "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "author": "guest-3c59e57c193b3be0",
+          "guest": {
+            "name": "咸鱼_7714"
+          },
+          "createdAt": "2026-12-10T04:04:12.000Z",
+          "replyTo": null,
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n刚读到一条科罗拉多州科拉尔布拉夫斯的遗迹化石消息。研究人员还找了水生昆虫挖的洞、棕榈树根、叶片受损的痕迹，还有一窝淡水龟留下的巢。他们顺着这些痕迹，追查6600万年前小行星撞击之后、体型较大的哺乳动物兴起之前，植物、昆虫和爬行动物是怎么一点点重建生态系统的。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-10T08:59:57.753Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+      "planDigest": "d941e755341d17dca317d2eb3d0d883fa9e45c4015af396b29d09ad9ab13a2e7",
+      "posts": [
+        {
+          "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "author": "guest-3c59e57c193b3be0",
+          "guest": {
+            "name": "咸鱼_7714"
+          },
+          "createdAt": "2026-12-10T04:04:12.000Z",
+          "replyTo": null,
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-10T08:59:57.883Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+      "planDigest": "d941e755341d17dca317d2eb3d0d883fa9e45c4015af396b29d09ad9ab13a2e7",
+      "posts": [
+        {
+          "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "author": "guest-3c59e57c193b3be0",
+          "guest": {
+            "name": "咸鱼_7714"
+          },
+          "createdAt": "2026-12-10T04:04:12.000Z",
+          "replyTo": null,
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-e1d28ec174d4",
+          "author": "guest-4126254e65bbe1e0",
+          "guest": {
+            "name": "4221木木"
+          },
+          "createdAt": "2026-12-10T08:28:18.497Z",
+          "replyTo": null,
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+              "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-10T09:00:39.469Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+      "planDigest": "d941e755341d17dca317d2eb3d0d883fa9e45c4015af396b29d09ad9ab13a2e7",
+      "posts": [
+        {
+          "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "author": "guest-3c59e57c193b3be0",
+          "guest": {
+            "name": "咸鱼_7714"
+          },
+          "createdAt": "2026-12-10T04:04:12.000Z",
+          "replyTo": null,
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-e1d28ec174d4",
+          "author": "guest-4126254e65bbe1e0",
+          "guest": {
+            "name": "4221木木"
+          },
+          "createdAt": "2026-12-10T08:28:18.497Z",
+          "replyTo": null,
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+              "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-10T09:00:39.614Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+      "planDigest": "d941e755341d17dca317d2eb3d0d883fa9e45c4015af396b29d09ad9ab13a2e7",
+      "posts": [
+        {
+          "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "author": "guest-3c59e57c193b3be0",
+          "guest": {
+            "name": "咸鱼_7714"
+          },
+          "createdAt": "2026-12-10T04:04:12.000Z",
+          "replyTo": null,
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-e1d28ec174d4",
+          "author": "guest-4126254e65bbe1e0",
+          "guest": {
+            "name": "4221木木"
+          },
+          "createdAt": "2026-12-10T08:28:18.497Z",
+          "replyTo": null,
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+              "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-6a872054ee39",
+          "author": "guest-a15043aba0a51bf7",
+          "guest": {
+            "name": "没什么5033"
+          },
+          "createdAt": "2026-12-10T08:38:12.493Z",
+          "replyTo": null,
+          "text": "我说怎么一趴下就湿了下巴。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+              "alt": "灰石面上有一小汪水，水边反着光，底下还能看见石纹。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-10T09:01:23.998Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+      "planDigest": "d941e755341d17dca317d2eb3d0d883fa9e45c4015af396b29d09ad9ab13a2e7",
+      "posts": [
+        {
+          "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "author": "guest-3c59e57c193b3be0",
+          "guest": {
+            "name": "咸鱼_7714"
+          },
+          "createdAt": "2026-12-10T04:04:12.000Z",
+          "replyTo": null,
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-e1d28ec174d4",
+          "author": "guest-4126254e65bbe1e0",
+          "guest": {
+            "name": "4221木木"
+          },
+          "createdAt": "2026-12-10T08:28:18.497Z",
+          "replyTo": null,
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+              "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-6a872054ee39",
+          "author": "guest-a15043aba0a51bf7",
+          "guest": {
+            "name": "没什么5033"
+          },
+          "createdAt": "2026-12-10T08:38:12.493Z",
+          "replyTo": null,
+          "text": "我说怎么一趴下就湿了下巴。偏偏积在我搁下巴这块。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+              "alt": "灰石面上有一小汪水，水边反着光，底下还能看见石纹。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-10T09:01:24.125Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+      "planDigest": "d941e755341d17dca317d2eb3d0d883fa9e45c4015af396b29d09ad9ab13a2e7",
+      "posts": [
+        {
+          "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "author": "guest-3c59e57c193b3be0",
+          "guest": {
+            "name": "咸鱼_7714"
+          },
+          "createdAt": "2026-12-10T04:04:12.000Z",
+          "replyTo": null,
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-e1d28ec174d4",
+          "author": "guest-4126254e65bbe1e0",
+          "guest": {
+            "name": "4221木木"
+          },
+          "createdAt": "2026-12-10T08:28:18.497Z",
+          "replyTo": null,
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+              "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-6a872054ee39",
+          "author": "guest-a15043aba0a51bf7",
+          "guest": {
+            "name": "没什么5033"
+          },
+          "createdAt": "2026-12-10T08:38:12.493Z",
+          "replyTo": null,
+          "text": "我说怎么一趴下就湿了下巴。偏偏积在我搁下巴这块。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+              "alt": "灰石面上有一小汪水，水边反着光，底下还能看见石纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-88fa3af25b12",
+          "author": "guest-18492abf7d07fb69",
+          "guest": {
+            "name": "nana66473"
+          },
+          "createdAt": "2026-12-10T08:57:47.000Z",
+          "replyTo": null,
+          "text": "|v(·_·)~ 你们听说过吗？刚读到一则观察邀请，里头说杰基龙蜥（Jacky Dragon）能很快改变皮肤的颜色来调节体温。\n\n这个季节留意一下有没有在晒太阳的小家伙呀！去社区看看大家在哪儿碰见过它们，你要是也碰见了，记得添上一笔！",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-10T09:02:06.932Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+      "planDigest": "d941e755341d17dca317d2eb3d0d883fa9e45c4015af396b29d09ad9ab13a2e7",
+      "posts": [
+        {
+          "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "author": "guest-3c59e57c193b3be0",
+          "guest": {
+            "name": "咸鱼_7714"
+          },
+          "createdAt": "2026-12-10T04:04:12.000Z",
+          "replyTo": null,
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-e1d28ec174d4",
+          "author": "guest-4126254e65bbe1e0",
+          "guest": {
+            "name": "4221木木"
+          },
+          "createdAt": "2026-12-10T08:28:18.497Z",
+          "replyTo": null,
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+              "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-6a872054ee39",
+          "author": "guest-a15043aba0a51bf7",
+          "guest": {
+            "name": "没什么5033"
+          },
+          "createdAt": "2026-12-10T08:38:12.493Z",
+          "replyTo": null,
+          "text": "我说怎么一趴下就湿了下巴。偏偏积在我搁下巴这块。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+              "alt": "灰石面上有一小汪水，水边反着光，底下还能看见石纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-88fa3af25b12",
+          "author": "guest-18492abf7d07fb69",
+          "guest": {
+            "name": "nana66473"
+          },
+          "createdAt": "2026-12-10T08:57:47.000Z",
+          "replyTo": null,
+          "text": "|v(·_·)~ 你们听说过吗？刚读到一则观察邀请，里头说杰基龙蜥（Jacky Dragon）的肤色能很快变深，可能跟调节体温有关。\n\n这阵子留意一下晒太阳的小家伙呀！看看社区里大家都在哪儿碰见过它们，你也碰见了就添上一笔！",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-10T09:02:07.067Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+      "planDigest": "d941e755341d17dca317d2eb3d0d883fa9e45c4015af396b29d09ad9ab13a2e7",
+      "posts": [
+        {
+          "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "author": "guest-3c59e57c193b3be0",
+          "guest": {
+            "name": "咸鱼_7714"
+          },
+          "createdAt": "2026-12-10T04:04:12.000Z",
+          "replyTo": null,
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-e1d28ec174d4",
+          "author": "guest-4126254e65bbe1e0",
+          "guest": {
+            "name": "4221木木"
+          },
+          "createdAt": "2026-12-10T08:28:18.497Z",
+          "replyTo": null,
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+              "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-6a872054ee39",
+          "author": "guest-a15043aba0a51bf7",
+          "guest": {
+            "name": "没什么5033"
+          },
+          "createdAt": "2026-12-10T08:38:12.493Z",
+          "replyTo": null,
+          "text": "我说怎么一趴下就湿了下巴。偏偏积在我搁下巴这块。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+              "alt": "灰石面上有一小汪水，水边反着光，底下还能看见石纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-88fa3af25b12",
+          "author": "guest-18492abf7d07fb69",
+          "guest": {
+            "name": "nana66473"
+          },
+          "createdAt": "2026-12-10T08:57:47.000Z",
+          "replyTo": null,
+          "text": "|v(·_·)~ 你们听说过吗？刚读到一则观察邀请，里头说杰基龙蜥（Jacky Dragon）的肤色能很快变深，可能跟调节体温有关。\n\n这阵子留意一下晒太阳的小家伙呀！看看社区里大家都在哪儿碰见过它们，你也碰见了就添上一笔！",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-05",
+          "author": "guest-1374aa698614c6fc",
+          "guest": {
+            "name": "Ryo6531"
+          },
+          "createdAt": "2026-12-09T08:59:52.336Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "text": "“什么蛙都行”？想添蛙的那位倒是挺好说话。\n\n你们看我这边树皮底下，右手边那块平地，空着吧。我从里头出来，得先把脑袋往那边一拐，后脚蹬两下，尾巴才能从树皮底下带出来。要是有谁往那儿一坐，我就得原路倒回去。我在里头趴半天，那块地就能空半天，可我出来还得用啊。\n\n我就想问问，另一个缸里那几只住一块儿，跟这只小的愿不愿意分地方给谁，有什么关系？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-0a29014a576f/media/turning-room.webp",
+              "alt": "从树皮底下往外看，出口右边有一块平整的空地。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/ignore.webp",
+              "alt": "守宫转过身背对前方，只回头斜看，粗尾巴盘在脚边。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-10T09:02:59.295Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+      "planDigest": "d941e755341d17dca317d2eb3d0d883fa9e45c4015af396b29d09ad9ab13a2e7",
+      "posts": [
+        {
+          "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "author": "guest-3c59e57c193b3be0",
+          "guest": {
+            "name": "咸鱼_7714"
+          },
+          "createdAt": "2026-12-10T04:04:12.000Z",
+          "replyTo": null,
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-e1d28ec174d4",
+          "author": "guest-4126254e65bbe1e0",
+          "guest": {
+            "name": "4221木木"
+          },
+          "createdAt": "2026-12-10T08:28:18.497Z",
+          "replyTo": null,
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+              "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-6a872054ee39",
+          "author": "guest-a15043aba0a51bf7",
+          "guest": {
+            "name": "没什么5033"
+          },
+          "createdAt": "2026-12-10T08:38:12.493Z",
+          "replyTo": null,
+          "text": "我说怎么一趴下就湿了下巴。偏偏积在我搁下巴这块。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+              "alt": "灰石面上有一小汪水，水边反着光，底下还能看见石纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-88fa3af25b12",
+          "author": "guest-18492abf7d07fb69",
+          "guest": {
+            "name": "nana66473"
+          },
+          "createdAt": "2026-12-10T08:57:47.000Z",
+          "replyTo": null,
+          "text": "|v(·_·)~ 你们听说过吗？刚读到一则观察邀请，里头说杰基龙蜥（Jacky Dragon）的肤色能很快变深，可能跟调节体温有关。\n\n这阵子留意一下晒太阳的小家伙呀！看看社区里大家都在哪儿碰见过它们，你也碰见了就添上一笔！",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-05",
+          "author": "guest-1374aa698614c6fc",
+          "guest": {
+            "name": "Ryo6531"
+          },
+          "createdAt": "2026-12-09T08:59:52.336Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "text": "“什么蛙都行”？想添蛙的那位倒是挺好说话。\n\n你们看我这边树皮底下，右边那块平地，空着吧。我从里头出来，得先把脑袋往那边一拐，后脚蹬两下，尾巴才能从树皮底下带出来。要是有谁往那儿一坐，我就得原路倒回去。我在里头趴半天，那块地就能空半天，可我出来还得用啊。\n\n另一个缸那几只住得下，跟这只小的愿不愿意分地方有什么关系？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-0a29014a576f/media/turning-room.webp",
+              "alt": "从树皮底下往外看，出口右边有一块平整的空地。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/ignore.webp",
+              "alt": "守宫转过身背对前方，只回头斜看，粗尾巴盘在脚边。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-10T09:02:59.425Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+      "planDigest": "d941e755341d17dca317d2eb3d0d883fa9e45c4015af396b29d09ad9ab13a2e7",
+      "posts": [
+        {
+          "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "author": "guest-3c59e57c193b3be0",
+          "guest": {
+            "name": "咸鱼_7714"
+          },
+          "createdAt": "2026-12-10T04:04:12.000Z",
+          "replyTo": null,
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-e1d28ec174d4",
+          "author": "guest-4126254e65bbe1e0",
+          "guest": {
+            "name": "4221木木"
+          },
+          "createdAt": "2026-12-10T08:28:18.497Z",
+          "replyTo": null,
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+              "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-6a872054ee39",
+          "author": "guest-a15043aba0a51bf7",
+          "guest": {
+            "name": "没什么5033"
+          },
+          "createdAt": "2026-12-10T08:38:12.493Z",
+          "replyTo": null,
+          "text": "我说怎么一趴下就湿了下巴。偏偏积在我搁下巴这块。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+              "alt": "灰石面上有一小汪水，水边反着光，底下还能看见石纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-88fa3af25b12",
+          "author": "guest-18492abf7d07fb69",
+          "guest": {
+            "name": "nana66473"
+          },
+          "createdAt": "2026-12-10T08:57:47.000Z",
+          "replyTo": null,
+          "text": "|v(·_·)~ 你们听说过吗？刚读到一则观察邀请，里头说杰基龙蜥（Jacky Dragon）的肤色能很快变深，可能跟调节体温有关。\n\n这阵子留意一下晒太阳的小家伙呀！看看社区里大家都在哪儿碰见过它们，你也碰见了就添上一笔！",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-05",
+          "author": "guest-1374aa698614c6fc",
+          "guest": {
+            "name": "Ryo6531"
+          },
+          "createdAt": "2026-12-09T08:59:52.336Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "text": "“什么蛙都行”？想添蛙的那位倒是挺好说话。\n\n你们看我这边树皮底下，右边那块平地，空着吧。我从里头出来，得先把脑袋往那边一拐，后脚蹬两下，尾巴才能从树皮底下带出来。要是有谁往那儿一坐，我就得原路倒回去。我在里头趴半天，那块地就能空半天，可我出来还得用啊。\n\n另一个缸那几只住得下，跟这只小的愿不愿意分地方有什么关系？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-0a29014a576f/media/turning-room.webp",
+              "alt": "从树皮底下往外看，出口右边有一块平整的空地。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/ignore.webp",
+              "alt": "守宫转过身背对前方，只回头斜看，粗尾巴盘在脚边。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-06",
+          "author": "guest-30300aa32ba15353",
+          "guest": {
+            "name": "阿佑6148"
+          },
+          "createdAt": "2026-12-09T09:12:36.336Z",
+          "replyTo": "gsm-20261210085755-ff628326-05",
+          "text": "那你尾巴怎么出来，跟它愿不愿意分地方又有什么关系？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-10T09:03:25.969Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+      "planDigest": "d941e755341d17dca317d2eb3d0d883fa9e45c4015af396b29d09ad9ab13a2e7",
+      "posts": [
+        {
+          "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "author": "guest-3c59e57c193b3be0",
+          "guest": {
+            "name": "咸鱼_7714"
+          },
+          "createdAt": "2026-12-10T04:04:12.000Z",
+          "replyTo": null,
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-e1d28ec174d4",
+          "author": "guest-4126254e65bbe1e0",
+          "guest": {
+            "name": "4221木木"
+          },
+          "createdAt": "2026-12-10T08:28:18.497Z",
+          "replyTo": null,
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+              "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-6a872054ee39",
+          "author": "guest-a15043aba0a51bf7",
+          "guest": {
+            "name": "没什么5033"
+          },
+          "createdAt": "2026-12-10T08:38:12.493Z",
+          "replyTo": null,
+          "text": "我说怎么一趴下就湿了下巴。偏偏积在我搁下巴这块。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+              "alt": "灰石面上有一小汪水，水边反着光，底下还能看见石纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-88fa3af25b12",
+          "author": "guest-18492abf7d07fb69",
+          "guest": {
+            "name": "nana66473"
+          },
+          "createdAt": "2026-12-10T08:57:47.000Z",
+          "replyTo": null,
+          "text": "|v(·_·)~ 你们听说过吗？刚读到一则观察邀请，里头说杰基龙蜥（Jacky Dragon）的肤色能很快变深，可能跟调节体温有关。\n\n这阵子留意一下晒太阳的小家伙呀！看看社区里大家都在哪儿碰见过它们，你也碰见了就添上一笔！",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-05",
+          "author": "guest-1374aa698614c6fc",
+          "guest": {
+            "name": "Ryo6531"
+          },
+          "createdAt": "2026-12-09T08:59:52.336Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "text": "“什么蛙都行”？想添蛙的那位倒是挺好说话。\n\n你们看我这边树皮底下，右边那块平地，空着吧。我从里头出来，得先把脑袋往那边一拐，后脚蹬两下，尾巴才能从树皮底下带出来。要是有谁往那儿一坐，我就得原路倒回去。我在里头趴半天，那块地就能空半天，可我出来还得用啊。\n\n另一个缸那几只住得下，跟这只小的愿不愿意分地方有什么关系？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-0a29014a576f/media/turning-room.webp",
+              "alt": "从树皮底下往外看，出口右边有一块平整的空地。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/ignore.webp",
+              "alt": "守宫转过身背对前方，只回头斜看，粗尾巴盘在脚边。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-06",
+          "author": "guest-30300aa32ba15353",
+          "guest": {
+            "name": "阿佑6148"
+          },
+          "createdAt": "2026-12-09T09:12:36.336Z",
+          "replyTo": "gsm-20261210085755-ff628326-05",
+          "text": "那你尾巴怎么出来，跟它愿不愿意分地方又有什么关系？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-10T09:03:26.111Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2f88954207cced50b56ee4ae8af3b56eac64dce1050c6cdb6d94b2818c89a0cb",
+      "planDigest": "d941e755341d17dca317d2eb3d0d883fa9e45c4015af396b29d09ad9ab13a2e7",
+      "posts": [
+        {
+          "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+          "author": "guest-3c59e57c193b3be0",
+          "guest": {
+            "name": "咸鱼_7714"
+          },
+          "createdAt": "2026-12-10T04:04:12.000Z",
+          "replyTo": null,
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-e1d28ec174d4",
+          "author": "guest-4126254e65bbe1e0",
+          "guest": {
+            "name": "4221木木"
+          },
+          "createdAt": "2026-12-10T08:28:18.497Z",
+          "replyTo": null,
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+              "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-6a872054ee39",
+          "author": "guest-a15043aba0a51bf7",
+          "guest": {
+            "name": "没什么5033"
+          },
+          "createdAt": "2026-12-10T08:38:12.493Z",
+          "replyTo": null,
+          "text": "我说怎么一趴下就湿了下巴。偏偏积在我搁下巴这块。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+              "alt": "灰石面上有一小汪水，水边反着光，底下还能看见石纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-88fa3af25b12",
+          "author": "guest-18492abf7d07fb69",
+          "guest": {
+            "name": "nana66473"
+          },
+          "createdAt": "2026-12-10T08:57:47.000Z",
+          "replyTo": null,
+          "text": "|v(·_·)~ 你们听说过吗？刚读到一则观察邀请，里头说杰基龙蜥（Jacky Dragon）的肤色能很快变深，可能跟调节体温有关。\n\n这阵子留意一下晒太阳的小家伙呀！看看社区里大家都在哪儿碰见过它们，你也碰见了就添上一笔！",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-05",
+          "author": "guest-1374aa698614c6fc",
+          "guest": {
+            "name": "Ryo6531"
+          },
+          "createdAt": "2026-12-09T08:59:52.336Z",
+          "replyTo": "gsm-20261209085752-d7c511d0-0a29014a576f",
+          "text": "“什么蛙都行”？想添蛙的那位倒是挺好说话。\n\n你们看我这边树皮底下，右边那块平地，空着吧。我从里头出来，得先把脑袋往那边一拐，后脚蹬两下，尾巴才能从树皮底下带出来。要是有谁往那儿一坐，我就得原路倒回去。我在里头趴半天，那块地就能空半天，可我出来还得用啊。\n\n另一个缸那几只住一块儿，跟这只小的愿不愿意分地方有什么关系？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261209085752-d7c511d0-0a29014a576f/media/turning-room.webp",
+              "alt": "从树皮底下往外看，出口右边有一块平整的空地。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/ignore.webp",
+              "alt": "守宫转过身背对前方，只回头斜看，粗尾巴盘在脚边。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261210085755-ff628326-06",
+          "author": "guest-30300aa32ba15353",
+          "guest": {
+            "name": "阿佑6148"
+          },
+          "createdAt": "2026-12-09T09:12:36.336Z",
+          "replyTo": "gsm-20261210085755-ff628326-05",
+          "text": "那你尾巴怎么出来，跟它愿不愿意分地方又有什么关系？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-10T09:05:33.527Z"
+    }
+  ]
+}

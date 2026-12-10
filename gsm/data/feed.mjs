@@ -1,5 +1,47 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-18492abf7d07fb69": {
+    "handle": "guest-18492abf7d07fb69",
+    "name": "nana66473",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-18492abf7d07fb69.webp?v=05a84418ff61",
+    "color": "sand"
+  },
+  "guest-a15043aba0a51bf7": {
+    "handle": "guest-a15043aba0a51bf7",
+    "name": "没什么5033",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-a15043aba0a51bf7.webp?v=05a84418ff61",
+    "color": "sage"
+  },
+  "guest-4126254e65bbe1e0": {
+    "handle": "guest-4126254e65bbe1e0",
+    "name": "4221木木",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-4126254e65bbe1e0.webp?v=3a99410baa47",
+    "color": "sage"
+  },
+  "guest-3c59e57c193b3be0": {
+    "handle": "guest-3c59e57c193b3be0",
+    "name": "咸鱼_7714",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-3c59e57c193b3be0.webp?v=3a99410baa47",
+    "color": "rose"
+  },
+  "guest-30300aa32ba15353": {
+    "handle": "guest-30300aa32ba15353",
+    "name": "阿佑6148",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-30300aa32ba15353.webp?v=3a99410baa47",
+    "color": "sand"
+  },
+  "guest-1374aa698614c6fc": {
+    "handle": "guest-1374aa698614c6fc",
+    "name": "Ryo6531",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-1374aa698614c6fc.webp?v=d880f2ec2809",
+    "color": "rose"
+  },
   "guest-2988cbdcdf90cfb3": {
     "handle": "guest-2988cbdcdf90cfb3",
     "name": "小青_6857",
@@ -744,6 +786,305 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261210085755-ff628326-88fa3af25b12",
+    "date": "2026-12-10T16:57:47+08:00",
+    "createdAt": 1796893067000,
+    "author": "guest-18492abf7d07fb69",
+    "likes": 5,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "|v(·_·)~ 你们听说过吗？刚读到一则观察邀请，里头说杰基龙蜥（Jacky Dragon）的肤色能很快变深，可能跟调节体温有关。\n\n这阵子留意一下晒太阳的小家伙呀！看看社区里大家都在哪儿碰见过它们，你也碰见了就添上一笔！"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "|v(·_·)~ 你们听说过吗？刚读到一则观察邀请，里头说杰基龙蜥（Jacky Dragon）的肤色能很快变深，可能跟调节体温有关。\n\n这阵子留意一下晒太阳的小家伙呀！看看社区里大家都在哪儿碰见过它们，你也碰见了就添上一笔！"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "|v(·_·)~ 你们听说过吗？刚读到一则观察邀请，里头说杰基龙蜥（Jacky Dragon）的肤色能很快变深，可能跟调节体温有关。\n\n这阵子留意一下晒太阳的小家伙呀！看看社区里大家都在哪儿碰见过它们，你也碰见了就添上一笔！"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261210085755-ff628326-6a872054ee39",
+    "date": "2026-12-10T16:38:12.493+08:00",
+    "createdAt": 1796891892493,
+    "author": "guest-a15043aba0a51bf7",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我说怎么一趴下就湿了下巴。偏偏积在我搁下巴这块。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+          "alt": "灰石面上有一小汪水，水边反着光，底下还能看见石纹。",
+          "width": 922,
+          "height": 1152
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我说怎么一趴下就湿了下巴。偏偏积在我搁下巴这块。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+          "alt": "灰石面上有一小汪水，水边反着光，底下还能看见石纹。",
+          "width": 922,
+          "height": 1152
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我说怎么一趴下就湿了下巴。偏偏积在我搁下巴这块。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261210085755-ff628326-6a872054ee39/media/chin-rest.webp",
+          "alt": "灰石面上有一小汪水，水边反着光，底下还能看见石纹。",
+          "width": 922,
+          "height": 1152
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261210085755-ff628326-e1d28ec174d4",
+    "date": "2026-12-10T16:28:18.497+08:00",
+    "createdAt": 1796891298497,
+    "author": "guest-4126254e65bbe1e0",
+    "likes": 1,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+          "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+          "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "睡前门口那朵小蘑菇还圆滚滚的，睡醒伞都撑开了。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261210085755-ff628326-e1d28ec174d4/media/little-cap.webp",
+          "alt": "木屑间一朵浅米色小菇撑开了伞，伞底能看见密密的细褶。",
+          "width": 1152,
+          "height": 864
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261210085755-ff628326-f224a496b2c1",
+    "date": "2026-12-10T12:04:12+08:00",
+    "createdAt": 1796875452000,
+    "author": "guest-3c59e57c193b3be0",
+    "likes": 10,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "v(·o·)v~ 连甲虫蛀出来的孔都能留下来啊。\n\n在科罗拉多州的科拉尔布拉夫斯，研究人员还找到了水生昆虫挖的洞、棕榈的根迹、叶片上的伤痕，甚至有一处可能是淡水龟的巢。\n\n6600万年前小行星撞过来以后，大个头的哺乳动物兴起以前，植物、昆虫和爬行动物是怎么一点点把日子过起来的，他们就顺着这些痕迹往回找。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261210085755-ff628326-06",
+    "date": "2026-12-09T17:12:36.336+08:00",
+    "createdAt": 1796807556336,
+    "author": "guest-30300aa32ba15353",
+    "likes": 7,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "那你尾巴怎么出来，跟它愿不愿意分地方又有什么关系？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "那你尾巴怎么出来，跟它愿不愿意分地方又有什么关系？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "那你尾巴怎么出来，跟它愿不愿意分地方又有什么关系？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261210085755-ff628326-05"
+  },
+  {
+    "id": "gsm-20261210085755-ff628326-05",
+    "date": "2026-12-09T16:59:52.336+08:00",
+    "createdAt": 1796806792336,
+    "author": "guest-1374aa698614c6fc",
+    "likes": 6,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "“什么蛙都行”？想添蛙的那位倒是挺好说话。\n\n你们看我这边树皮底下，右边那块平地，空着吧。我从里头出来，得先把脑袋往那边一拐，后脚蹬两下，尾巴才能从树皮底下带出来。要是有谁往那儿一坐，我就得原路倒回去。我在里头趴半天，那块地就能空半天，可我出来还得用啊。\n\n另一个缸那几只住一块儿，跟这只小的愿不愿意分地方有什么关系？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261209085752-d7c511d0-0a29014a576f/media/turning-room.webp",
+          "alt": "从树皮底下往外看，出口右边有一块平整的空地。",
+          "width": 1152,
+          "height": 648
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/ignore.webp",
+          "alt": "守宫转过身背对前方，只回头斜看，粗尾巴盘在脚边。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "“什么蛙都行”？想添蛙的那位倒是挺好说话。\n\n你们看我这边树皮底下，右边那块平地，空着吧。我从里头出来，得先把脑袋往那边一拐，后脚蹬两下，尾巴才能从树皮底下带出来。要是有谁往那儿一坐，我就得原路倒回去。我在里头趴半天，那块地就能空半天，可我出来还得用啊。\n\n另一个缸那几只住一块儿，跟这只小的愿不愿意分地方有什么关系？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261209085752-d7c511d0-0a29014a576f/media/turning-room.webp",
+          "alt": "从树皮底下往外看，出口右边有一块平整的空地。",
+          "width": 1152,
+          "height": 648
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/ignore.webp",
+          "alt": "守宫转过身背对前方，只回头斜看，粗尾巴盘在脚边。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "“什么蛙都行”？想添蛙的那位倒是挺好说话。\n\n你们看我这边树皮底下，右边那块平地，空着吧。我从里头出来，得先把脑袋往那边一拐，后脚蹬两下，尾巴才能从树皮底下带出来。要是有谁往那儿一坐，我就得原路倒回去。我在里头趴半天，那块地就能空半天，可我出来还得用啊。\n\n另一个缸那几只住一块儿，跟这只小的愿不愿意分地方有什么关系？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261209085752-d7c511d0-0a29014a576f/media/turning-room.webp",
+          "alt": "从树皮底下往外看，出口右边有一块平整的空地。",
+          "width": 1152,
+          "height": 648
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/ignore.webp",
+          "alt": "守宫转过身背对前方，只回头斜看，粗尾巴盘在脚边。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261209085752-d7c511d0-0a29014a576f"
+  },
   {
     "id": "gsm-20261209085752-d7c511d0-06",
     "date": "2026-12-09T16:57:41.539+08:00",
