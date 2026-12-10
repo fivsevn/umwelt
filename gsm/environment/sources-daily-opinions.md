@@ -57,9 +57,13 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-10 16:57:07（北京时间）
+采集时间：2026-12-10 19:34:18（北京时间）
 
 ### 讨论 1
+
+1. **发言者 1**：Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’ \[链接隐去\]
+
+### 讨论 2
 
 RSS 摘要。
 
@@ -67,146 +71,63 @@ RSS 摘要。
      
    The discovery of the Shambhala Plateau Viper adds to the known diversity of pit vipers inhabiting the Hengduan Mountains, a globally recognized biodiversity hotspot in southwestern China.
 
-### 讨论 2
-
-1. **发言者 1**：🦴 NEW: Trace fossils from CorralBluffs in Colorado document how plants, insects, and reptiles rebuilt ecosystems after the asteroid impact 66 million years ago.   
-   Researchers studied beetle borings, aquatic insect burrows, palm roots and leaf damage, and a freshwater turtle nest to trace ecological recovery ahead of the rise of larger mammals.  
-   👉 \[链接隐去\]
-
 ### 讨论 3
-
-1. **发言者 1**：I encountered this elegant gentleman—adorned in a suit of black, turquoise, and yellow scales—resting placidly on his stone terrace and soaking up the sun in Pichidangui.  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 4
-
-1. **发言者 1**：Reptile Decor &amp; Hideaways for Terrariums  
-   Add hides, branches and habitat decor so your reptile feels safe and secure.  
-   URL: \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 5
-
-父回复关系未提供。
-
-1. **发言者 1**：Trait Request: Mimosa \(Corn snake\)  
-     
-   Submitted by: \[某参与者\]  
-     
-   Species  
-   Corn snake  
-     
-   Name of gene  
-   Mimosa  
-     
-   First produced by  
-   Don’t know.  
-     
-   Year first produced  
-   0000  
-     
-   Inheritance type  
-   Polygenic  
-     
-   In complex with other genes?  
-   Not provided  
-     
-   Other names / aliases  
-   Not provided  
-     
-   Description  
-   None.  
-     
-   Appearance - Head  
-   Not provided  
-     
-   Appearance - Body  
-   Not provided  
-     
-   Appearance - Belly  
-   Not provided  
-     
-   Appearance - Tail  
-   Not provided  
-     
-   Proven lines  
-   Not provided  
-     
-   Related genes  
-   Not provided  
-     
-   Proven  
-   Not provided  
-     
-   Unique  
-   Don’t know.  
-     
-   Problems  
-   Not provided  
-     
-   History  
-   Don’t know.  
-     
-   Disagreement or controversy  
-   Not provided  
-     
-   References  
-   Not provided
-
-2. **发言者 2**：For this \(and your other submission\) there are twenty fields that need to be filled out and you have provided \(minimal\) information to only three of them and also failed to provide any of the requested photo documentation  
-     
-   Without any information, the traits will not be added
-
-### 讨论 6
 
 1. **发言者 1**：Wildlife At Home  
    "Please see our resources below to make your garden or local green space more welcoming.."  
    \[链接隐去\]
 
-### 讨论 7
-
-1. **发言者 1**：🦎 Did you know Jacky Dragons can rapidly change their skin color to regulate body temperature? Spot these clever little reptiles sunbathing this season\! Check out community encounters and log yours at \[链接隐去\] JackyDragon Reptiles wildlife 发言者 1
-
-### 讨论 8
+### 讨论 4
 
 1. **发言者 1**：Small woods Anole at the zoo  
    \[图片或视频省略，未读取画面\]
 
+### 讨论 5
+
+1. **发言者 1**：Unbothered  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 6
+
+1. **发言者 1**：I encountered this elegant gentleman—adorned in a suit of black, turquoise, and yellow scales—resting placidly on his stone terrace and soaking up the sun in Pichidangui.  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 7
+
+1. **发言者 1**：One of two large Lace Monitors \(\*Varanus varius\)\* we saw on a very hot Sunday morning in Brisbane Water National Park, Central Coast, NSW. Luckily, these incredible creatures are still quite common in this area.  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 8
+
+1. **发言者 1**：new gecko release on testflight\!\!\! \[链接隐去\]
+
+2. **发言者 1**（引用未收录发言）：@\[联系方式隐去\] I have always been pretty anal about UX but rarely have the patience to do all the tedious markup myself.  now I can just badger an LLM to fix anything i dont like to my specifications
+
 ### 讨论 9
-
-1. **发言者 1**：My "I'm a two-meter long lizard but don't worry I'm mostly herbivorous" sign has people asking a lot of questions already answered by my sign.
-
-### 讨论 10
-
-父回复关系未提供。
-
-1. **发言者 1**：Indonesian Tree Boas  
-     
-   Hello everybody\! I am a newer snake owner, only got into the hobby this year. I have two Indonesian Tree Boas; m/f; both wild caught both juveniles.  
-     
-   I placed them in a divided 4x2x2 after getting them\(their permanent enclosure is mid-waterproofing\), but left a small crack in between their divider so they could hang out if they wanted. I had read from a few posts that these snakes enjoy being kept together.  
-     
-   Sure enough, every single time I seperate them; I find them both back on the same side of the enclosure. Both sides are setup identically with temp/humidity/water/and manzanita.  
-     
-   Assuming this behaviour continues, I plan to just house them together in a large enclosure since they seemingly want to be together anyways? Looking for any and all guidance and opinions.
-
-2. **发言者 2**：One issue with housing any snakes together is that feeding becomes a more complicated process. Separating them for feeding is prudent, but not all snakes tolerate that sort of upheaval prior to eating.  
-     
-   I’m very skeptical of claims about what herps “enjoy”.  Often this is more of a rationalization of what a keeper wants to do to satisfy their own preconceptions.
-
-3. **发言者 1**：I see. I wouldn’t say I have any preconceptions, every other snake I own \(burms and BCIs\) are kept seperate. These two chose to move to each other’s enclosures as mentioned.
-
-### 讨论 11
 
 1. **发言者 1**：A few years ago I was walking along the Pierce Road in Harvard Forest, and encountered this Garter Snake basking in the middle of the road. It had formed itself into the shape of the symbol for Infinity. I assumed that this was some sort of message, but am still pondering it.  
    \[图片或视频省略，未读取画面\]
 
-2. **发言者 2**（回复第 1 条）：Class\!
+### 讨论 10
 
-3. **发言者 3**（回复第 1 条）：发言者 1 Beautiful.
+1. **发言者 1**：\[链接隐去\] ビルマニシキヘビの体重測定🐍 ビルマニシキヘビ バーミーズ 大蛇 snake 体重測定 \# 爬虫類 reptiles 爬虫類カフェ cat neko バーミーズ  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 11
+
+1. **发言者 1**：Good morning Jerry.  
+   He opted for the ramp on his head sleeping position again last night.  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 12
 
-1. **发言者 1**：new gecko release on testflight\!\!\! \[链接隐去\]
+1. **发言者 1**：Shingleback Lizard - Tiliqua rugosa  
+     
+   The bulkiest of the blue-tongues, the Shingleback Lizard are common on the plains west of the Great Dividing Range where rainfall is low and throughout the semi-arid habitats of inland Australia as well as coastal parts of Western Australia and South Australia.  
+     
+   Shinglebacks in New South Wales are usually dark brown all over, with or without yellow spots. The belly of blue-tongues is usually pale with darker variegations. The eye is small and reddish-brown to grey. The tongue is dark blue and the lining of the mouth is bright pink.  
+     
+   The Shingleback has a very large head, a very short blunt tail and large rough scales. Males have a proportionally larger head and stockier body than females but females grow slightly bigger than males. \(Text Source: Australian Museum\)  
+   \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
