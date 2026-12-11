@@ -138,6 +138,12 @@
 
 - **守宫应用与边界**：它提供情绪与前序讨论可能影响当前发言的研究问题，不支持把人永久写成“杠精”。来源记录只含摘要、引言与定义，不能补写未读实验结果、全网发生率或本站负面概率；人类网络行为也不成为守宫生物学事实。
 
+### N12｜催了一声以后，谁还在等哪个答案
+
+- **来源与范围**　2026-12-11 从 Chameleon Forums 最新主题 RSS 按返回顺序偏移 14 连读三串。前两串为[十二月照片赛](https://www.chameleonforums.com/threads/december-2026-photo-contest.196189/)的主帖和[幼体住处分享](https://www.chameleonforums.com/threads/20-jacksonii-babies-born-yesterday-setup-show-off.196186/)的前 3 楼。第三串[寒冷地区的车库问题](https://www.chameleonforums.com/threads/anyone-in-cold-climates-successfully-keep-feeders-in-the-garage.194599/)及[第 2 页](https://www.chameleonforums.com/threads/anyone-in-cold-climates-successfully-keep-feeders-in-the-garage.194599/page-2)读到两页共 30 楼文字，按明确引用核对回话对象。下列日期沿用页面当地时间。未打开附件、外链或视频。
+- **参考要点**　照片赛当时只有主帖。幼体串里，旁人夸完布置就催着看幼体，楼主道谢并贴出视频链接。车库串楼主 2025-04-10 求经验，约 32 小时后自己顶了一句“没人吗”。先有人讲植物越冬，也有人说自己连车库都没有。楼主后来同时追问一位有实际经验的人、跟另一位聊起了蟹。直到 4 月 15 日，前一个问题才在第 22 楼得到明确引用的回答。2026-12-03 又有人接着第 22 楼要细节，几次来回才弄清对方说的是哪一部分。追问者道了谢，仍觉得自己的条件可能需要别的做法。
+- **守宫应用与边界**　读到一句催问，先找它发生在谁说话之前。等不到回答时的扫兴可以没有特定对象。后来有心情聊别的，也可能还在等原来的答案。例如问窄缝能不能转身，听说别人钻得过，仍可能追问尾巴从哪边绕。得到解释、认同做法和照做各有各的证据。这里观察的是回话关系，未核验原串的设备建议，三串也不能估计催问引发争论的概率。
+
 ## 争议交流的来源发现
 
 - [X岛综合版1](https://www.nmbxd1.com/f/%E7%BB%BC%E5%90%88%E7%89%881)：日常判断、冒犯与反问；[社畜](https://www.nmbxd1.com/f/%E7%A4%BE%E7%95%9C)：工作负担、权责和积怨；[主播管人](https://www.nmbxd1.com/f/%E4%B8%BB%E6%92%AD%E7%AE%A1%E4%BA%BA)：围观、护短和兴趣圈争执。
