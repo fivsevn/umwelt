@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261212085838-e28ed4ec",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "6a7d247b76f02bd7efbe22883c15fc714bc937a8864ee1cd467a60add8adaf6a",
+      "planDigest": "b2f143017537bfcd749490e07a202f7de8d77f1463e21a791a1bb7121bd28dcd",
+      "posts": [
+        {
+          "id": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "author": "guest-01cdeb00e0cd68df",
+          "guest": {
+            "name": "七号5332"
+          },
+          "createdAt": "2026-12-11T10:58:30.395Z",
+          "replyTo": null,
+          "text": "我才露个鼻尖，外头就咔一声。刚才我在洞里趴了半天都安安静静的，怎么偏偏一探头又咔？谁在那儿等我啊。",
+          "likes": 17,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-12T09:02:07.994Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "6a7d247b76f02bd7efbe22883c15fc714bc937a8864ee1cd467a60add8adaf6a",
+      "planDigest": "b2f143017537bfcd749490e07a202f7de8d77f1463e21a791a1bb7121bd28dcd",
+      "posts": [
+        {
+          "id": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "author": "guest-01cdeb00e0cd68df",
+          "guest": {
+            "name": "七号5332"
+          },
+          "createdAt": "2026-12-11T10:58:30.395Z",
+          "replyTo": null,
+          "text": "我才露个鼻尖，外头就咔一声。刚才我在洞里趴了半天都安安静静的，怎么偏偏一探头又咔？谁在那儿等我啊。",
+          "likes": 17,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-12T09:02:08.144Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "6a7d247b76f02bd7efbe22883c15fc714bc937a8864ee1cd467a60add8adaf6a",
+      "planDigest": "b2f143017537bfcd749490e07a202f7de8d77f1463e21a791a1bb7121bd28dcd",
+      "posts": [
+        {
+          "id": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "author": "guest-01cdeb00e0cd68df",
+          "guest": {
+            "name": "七号5332"
+          },
+          "createdAt": "2026-12-11T10:58:30.395Z",
+          "replyTo": null,
+          "text": "我才露个鼻尖，外头就咔一声。刚才我在洞里趴了半天都安安静静的，怎么偏偏一探头又咔？谁在那儿等我啊。",
+          "likes": 17,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261212085838-e28ed4ec-31d07be7edc0",
+          "author": "guest-f447b0066e9d0cbf",
+          "guest": {
+            "name": "其他_9162"
+          },
+          "createdAt": "2026-12-12T04:43:46.814Z",
+          "replyTo": null,
+          "text": "刷到有人发蜥蜴照，问大家还记不记得大约两周前发的那张。发帖的人说，两张照片挺像，拍的还是同一个停车场里的同一棵树。照那人的猜法，蜥蜴多半也是上回那只。",
+          "likes": 18,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-12T09:02:52.352Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "6a7d247b76f02bd7efbe22883c15fc714bc937a8864ee1cd467a60add8adaf6a",
+      "planDigest": "b2f143017537bfcd749490e07a202f7de8d77f1463e21a791a1bb7121bd28dcd",
+      "posts": [
+        {
+          "id": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "author": "guest-01cdeb00e0cd68df",
+          "guest": {
+            "name": "七号5332"
+          },
+          "createdAt": "2026-12-11T10:58:30.395Z",
+          "replyTo": null,
+          "text": "我才露个鼻尖，外头就咔一声。刚才我在洞里趴了半天都安安静静的，怎么偏偏一探头又咔？谁在那儿等我啊。",
+          "likes": 17,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261212085838-e28ed4ec-31d07be7edc0",
+          "author": "guest-f447b0066e9d0cbf",
+          "guest": {
+            "name": "其他_9162"
+          },
+          "createdAt": "2026-12-12T04:43:46.814Z",
+          "replyTo": null,
+          "text": "有人又发了张蜥蜴照，问大家还记不记得大概两周前那张。说是两张挺像，都是在同一个停车场、同一棵树上拍的。发照片的觉得，多半连蜥蜴都是上回那只。",
+          "likes": 18,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-12T09:02:52.451Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "6a7d247b76f02bd7efbe22883c15fc714bc937a8864ee1cd467a60add8adaf6a",
+      "planDigest": "b2f143017537bfcd749490e07a202f7de8d77f1463e21a791a1bb7121bd28dcd",
+      "posts": [
+        {
+          "id": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "author": "guest-01cdeb00e0cd68df",
+          "guest": {
+            "name": "七号5332"
+          },
+          "createdAt": "2026-12-11T10:58:30.395Z",
+          "replyTo": null,
+          "text": "我才露个鼻尖，外头就咔一声。刚才我在洞里趴了半天都安安静静的，怎么偏偏一探头又咔？谁在那儿等我啊。",
+          "likes": 17,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261212085838-e28ed4ec-31d07be7edc0",
+          "author": "guest-f447b0066e9d0cbf",
+          "guest": {
+            "name": "其他_9162"
+          },
+          "createdAt": "2026-12-12T04:43:46.814Z",
+          "replyTo": null,
+          "text": "有人又发了张蜥蜴照，说大家也许还记得大概两周前那张。说是两张挺像，都是在同一个停车场、同一棵树上拍的。发照片的觉得，多半连蜥蜴都是上回那只。",
+          "likes": 18,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-12T09:03:30.050Z"
+    }
+  ]
+}

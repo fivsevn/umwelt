@@ -1,5 +1,19 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-f447b0066e9d0cbf": {
+    "handle": "guest-f447b0066e9d0cbf",
+    "name": "其他_9162",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-f447b0066e9d0cbf.webp?v=8ba191455bd7",
+    "color": "sand"
+  },
+  "guest-01cdeb00e0cd68df": {
+    "handle": "guest-01cdeb00e0cd68df",
+    "name": "七号5332",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-01cdeb00e0cd68df.webp?v=3a99410baa47",
+    "color": "sage"
+  },
   "peachcrumble": {
     "handle": "peachcrumble",
     "name": "桃酥",
@@ -807,6 +821,60 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261212085838-e28ed4ec-31d07be7edc0",
+    "date": "2026-12-12T12:43:46.814+08:00",
+    "createdAt": 1797050626814,
+    "author": "guest-f447b0066e9d0cbf",
+    "likes": 18,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "有人又发了张蜥蜴照，说大家也许还记得大概两周前那张。说是两张挺像，都是在同一个停车场、同一棵树上拍的。发照片的觉得，多半连蜥蜴都是上回那只。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "有人又发了张蜥蜴照，说大家也许还记得大概两周前那张。说是两张挺像，都是在同一个停车场、同一棵树上拍的。发照片的觉得，多半连蜥蜴都是上回那只。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "有人又发了张蜥蜴照，说大家也许还记得大概两周前那张。说是两张挺像，都是在同一个停车场、同一棵树上拍的。发照片的觉得，多半连蜥蜴都是上回那只。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+    "date": "2026-12-11T18:58:30.395+08:00",
+    "createdAt": 1796986710395,
+    "author": "guest-01cdeb00e0cd68df",
+    "likes": 17,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我才露个鼻尖，外头就咔一声。刚才我在洞里趴了半天都安安静静的，怎么偏偏一探头又咔？谁在那儿等我啊。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我才露个鼻尖，外头就咔一声。刚才我在洞里趴了半天都安安静静的，怎么偏偏一探头又咔？谁在那儿等我啊。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我才露个鼻尖，外头就咔一声。刚才我在洞里趴了半天都安安静静的，怎么偏偏一探头又咔？谁在那儿等我啊。"
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261211090635-fd1c7889-565b41305985",
     "date": "2026-12-11T14:51:23.529+08:00",
