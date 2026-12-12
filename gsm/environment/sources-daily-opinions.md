@@ -57,15 +57,24 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-11 20:19:45（北京时间）
+采集时间：2026-12-12 20:28:54（北京时间）
 
 ### 讨论 1
 
-1. **发言者 1**：Wildlife At Home  
-   "Please see our resources below to make your garden or local green space more welcoming.."  
-   \[链接隐去\]
+1. **发言者 1**：DIY Reptile Heat Lamp Setup: Safety Tips  
+   Set up a reptile heat lamp the safe way with practical tips and tricks.  
+   URL: \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 2
+
+1. **发言者 1**：Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’ \[链接隐去\]
+
+### 讨论 3
+
+1. **发言者 1**：I keep leopard geckos and want to move one into a larger enclosure. The stackable 110-gallon black terrarium caught my eye, and I was reading through unipaws 110 Gallon Reptile Tank Review: Stackable Black Terrarium to figure out whether the stacked design actually works for a terrestrial species. What I can't get comfortable with is ventilation. With tanks stacked, airflow seems limited, and I worry the bottom unit traps humidity and stale air. I also need room for a proper heat gradient and deep substrate for digging, and I'm not sure the 110-gallon footprint gives enough floor area compared to its height. Has anyone here used stackable terrariums like this for leopard geckos, and did ventilation or humidity end up being an issue?
+
+### 讨论 4
 
 RSS 摘要。
 
@@ -73,28 +82,45 @@ RSS 摘要。
      
    The discovery of the Shambhala Plateau Viper adds to the known diversity of pit vipers inhabiting the Hengduan Mountains, a globally recognized biodiversity hotspot in southwestern China.
 
-### 讨论 3
-
-1. **发言者 1**：You might recall that I posted a very similar picture a couple of weeks ago. Well, this picture was taken in the same parking lot and on the same tree. It’s very probably the same lizard.  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 4
-
-1. **发言者 1**：One of two large Lace Monitors \(\*Varanus varius\)\* we saw on a very hot Sunday morning in Brisbane Water National Park, Central Coast, NSW. Luckily, these incredible creatures are still quite common in this area.  
-   \[图片或视频省略，未读取画面\]
-
 ### 讨论 5
+
+1. **发言者 1**：new gecko release on testflight\!\!\! \[链接隐去\]
+
+2. **发言者 1**（引用未收录发言）：@\[联系方式隐去\] I have always been pretty anal about UX but rarely have the patience to do all the tedious markup myself.  now I can just badger an LLM to fix anything i dont like to my specifications
+
+### 讨论 6
+
+1. **发言者 1**：Big-eyed Krokosua Squeaking Frogs 🐸 make a shrieking sound 🔊 when frightened. They're critically endangered in Ghana WestAfrica due to palmoil deforestation. Help them survive herpetology BoycottPalmOil 🌴🪔☠️⛔️ Boycott4Wildlife  
+   \[链接隐去\]
+
+### 讨论 7
+
+1. **发言者 1**：5 Crazy Facts About Reptiles  
+   Fun reptile facts that will surprise pet owners and animal lovers alike.  
+   URL: \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 8
+
+RSS 摘要。
+
+1. **发言者 1**：Florida Man Faces 57 Charges For Illegal Possession of Protected and Venomous Reptiles  
+     
+   Florida Fish and Wildlife Conservation Commission investigators charged David Eric Lewis, 55, with six felony counts of selling a venomous reptile, five felony counts of unlawful use of a two-way communication device, and 46 misdemeanors.
+
+### 讨论 9
+
+1. **发言者 1**：I encountered this elegant gentleman—adorned in a suit of black, turquoise, and yellow scales—resting placidly on his stone terrace and soaking up the sun in Pichidangui.  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 10
 
 1. **发言者 1**：Is a Turtle a Reptile? The Answer Explained  
    Learn why turtles are reptiles and what that means for their care.  
    URL: \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 6
-
-1. **发言者 1**：I keep leopard geckos and want to move one into a larger enclosure. The stackable 110-gallon black terrarium caught my eye, and I was reading through unipaws 110 Gallon Reptile Tank Review: Stackable Black Terrarium to figure out whether the stacked design actually works for a terrestrial species. What I can't get comfortable with is ventilation. With tanks stacked, airflow seems limited, and I worry the bottom unit traps humidity and stale air. I also need room for a proper heat gradient and deep substrate for digging, and I'm not sure the 110-gallon footprint gives enough floor area compared to its height. Has anyone here used stackable terrariums like this for leopard geckos, and did ventilation or humidity end up being an issue?
-
-### 讨论 7
+### 讨论 11
 
 1. **发言者 1**：A few years ago I was walking along the Pierce Road in Harvard Forest, and encountered this Garter Snake basking in the middle of the road. It had formed itself into the shape of the symbol for Infinity. I assumed that this was some sort of message, but am still pondering it.  
    \[图片或视频省略，未读取画面\]
@@ -103,39 +129,11 @@ RSS 摘要。
 
 3. **发言者 3**（回复第 1 条）：发言者 1 Beautiful.
 
-### 讨论 8
-
-1. **发言者 1**：🦎 Did you know Snake-eyed Skinks have transparent scales that act like built-in protective goggles? Even in December, these sun-loving lizards amaze us\! Check out community encounters and log yours at \[链接隐去\] SnakeEyedSkink Reptiles wildlife 发言者 1
-
-### 讨论 9
-
-1. **发言者 1**：Student discovers new snake species in a 55-year-old museum collection.  
-   In 1972, a herpetologist called the mysterious garter snake ‘taxonomically puzzling.’  
-   \[链接隐去\] 发言者 1 museums snakes herpetology  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 10
-
-1. **发言者 1**：A juvenile Wagler's Pit Viper \(Tropidolaemus wagleri\) spotted moving about on the walkway railing at Windsor Nature Park, Singapore on 1 Feb 2026. Venomous, so I stayed alert. But this one appeared more curious than threatening over the attention it was getting from passerbys.  
-   On iNaturalist \[ \[链接隐去\] \].  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 what a beauty\!
-
-3. **发言者 3**（回复第 1 条）：That juvenile pit viper has such striking patterning against the railing.
-
-4. **发言者 4**（回复第 1 条）：发言者 1 Is it native to the area, or escaped from some zoo ?
-
-5. **发言者 1**（回复第 3 条）：发言者 3 It is an ambush predator, waiting for prey to pass by, so it usually stays still and uses its patterning for camouflaged.
-
-6. **发言者 1**（回复第 4 条）：发言者 4 It is native to the region.
-
-### 讨论 11
-
-1. **发言者 1**：new gecko release on testflight\!\!\! \[链接隐去\]
-
 ### 讨论 12
 
-1. **发言者 1**：Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’ \[链接隐去\]
+1. **发言者 1**：FotoVorschlag 📷  
+   'Quadratisch''  
+   Irgendeine Schuppe wird schon zum Thema passen.  
+   \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
