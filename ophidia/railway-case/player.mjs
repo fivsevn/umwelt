@@ -12,7 +12,6 @@ export function playJourney(journey, story, translated, language, returnTickets,
   $('codaReturn').textContent = ['返回车票', 'Back to the tickets', '切符に戻る'][locale];
   const resumeKey = 'umwelt-ophidia-voyages-v2-' + journey;
   const events = new AbortController();
-  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let inCoda = false;
   let id = 'opening',
     line = 0,
@@ -130,10 +129,7 @@ export function playJourney(journey, story, translated, language, returnTickets,
     const text = localLine();
     $('spokenText').textContent = $('speaker').textContent + (language === 'en' ? '. ' : '。') + text;
     $('game').dataset.state = 'dialogue';
-    if (motion.matches) {
-      finishLine();
-      return;
-    }
+    // Match the demo's reading rhythm. Reduced motion still disables CSS effects.
     const characters = Array.from(text);
     $('dialoguePanel').classList.add('is-typing');
     typing = true;
@@ -251,9 +247,6 @@ export function playJourney(journey, story, translated, language, returnTickets,
     }
     enter(node.next);
   }
-  motion.addEventListener?.('change', event => {
-    if (event.matches && typing) finishLine();
-  }, {signal:events.signal});
   $('codaReturn').addEventListener('click', returnTickets, {signal:events.signal});
   $('continueButton').addEventListener('click', advance, {signal:events.signal});
   $('viewport').addEventListener('click', (event) => {
