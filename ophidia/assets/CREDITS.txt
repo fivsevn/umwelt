@@ -6,6 +6,9 @@ scene renders, using the species photographs credited below as visual guides.
 The models establish camera, composition and pose; the final snake appearance
 and clothing were refined in the images. These are not unedited Blender renders.
 The three ticket illustrations are original artwork generated with image_gen.
+Ten additional carriage views in railway-case/ were rendered from the project model.
+The gravy boat, six coins and thimble inserts are image_gen variations based
+on the existing ferry, railway and night flight artwork.
 Original reference photographs and modeling sources are not bundled here.
 
 Species photograph references

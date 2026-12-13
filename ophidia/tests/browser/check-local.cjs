@@ -6,6 +6,7 @@ const {pathToFileURL} = require('node:url');
 const {chromium, webkit} = require('playwright');
 
 const base = (process.env.BASE_URL || 'http://127.0.0.1:8788').replace(/\/$/, '');
+const demoURL = `${base}/ophidia/?demo=1`;
 const output = process.env.QA_OUTPUT || path.join(require('node:os').tmpdir(), 'ophidia-review', 'three-stories');
 const homeOnly = process.argv.includes('--home-only');
 const recoveryOnly = process.argv.includes('--recovery-only');
@@ -107,7 +108,7 @@ async function layoutAndImage(page, story, expectedShot, expectedPose) {
       scrollY: document.documentElement.scrollHeight > innerHeight + 1,
       src: image.currentSrc, shot: image.dataset.shot, pose: image.dataset.pose,
       dimensions: [image.naturalWidth, image.naturalHeight],
-      styles: ['#scenery', '#sceneImage'].map(selector => {
+      styles: ['.scenery', '#sceneImage'].map(selector => {
         const css = getComputedStyle(document.querySelector(selector));
         return {selector, animation: css.animationName, transform: css.transform, filter: css.filter, rendering: css.imageRendering};
       }),
@@ -269,6 +270,28 @@ async function assertFirstLine(page, story, language) {
   assert.equal(await page.locator('.choice-button').count(), 0);
   await layoutAndImage(page, story, 'main', 'normal');
 }
+async function productionTickets(page, engine, layout) {
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto(`${base}/ophidia/`);
+  await ticketsReady(page);
+  for (const story of stories) {
+    const file = story.id === 'red-eye' ? 'night' : story.id;
+    const {scenes} = await import(`../../voyages/${file}.mjs`);
+    const [first, second] = scenes.opening.lines;
+    await ticket(page, story.id).click();
+    await page.waitForURL(url => url.pathname.endsWith('/ophidia/railway-case/index.html')
+      && url.searchParams.get('story') === story.id);
+    const dialogue = page.locator(`#game[data-story="${story.id}"][data-state="dialogue"] #dialogueText`);
+    await dialogue.filter({hasText: first[1]}).waitFor();
+    await layoutAndImage(page, story);
+    await page.locator('#continueButton').click();
+    await dialogue.filter({hasText: second[1]}).waitFor();
+    await page.goBack();
+    await ticketsReady(page);
+    results.push({engine, layout, story:story.id, scenario:'production-ticket-opens-and-advances', passed:true});
+  }
+  await page.emulateMedia({reducedMotion:'no-preference'});
+}
 async function homeChecks(page, expectedPrograms, name) {
   await page.goto(`${base}/`);
   const programs = await page.locator('.desktop-icon').evaluateAll(icons => icons.map(icon => ({
@@ -291,7 +314,7 @@ async function resilience(browser) {
     await route.continue();
   });
   try {
-    await page.goto(`${base}/ophidia/`); await ticketsReady(page);
+    await page.goto(demoURL); await ticketsReady(page);
     await ticket(page, 'railway').click();
     await page.waitForFunction(() => document.querySelector('#game').dataset.state === 'loading');
     assert.equal(await page.locator('#dialoguePanel').isVisible(), false);
@@ -330,7 +353,7 @@ async function resilience(browser) {
     await route.continue();
   });
   try {
-    await stalePage.goto(`${base}/ophidia/`); await ticketsReady(stalePage);
+    await stalePage.goto(demoURL); await ticketsReady(stalePage);
     await ticket(stalePage,'ferry').click();
     await stalePage.waitForFunction(() => document.querySelector('#game').dataset.state === 'loading');
     await stalePage.keyboard.press('Escape'); await ticketsReady(stalePage);
@@ -353,7 +376,7 @@ async function resilience(browser) {
     await route.continue();
   });
   try {
-    await timeoutPage.goto(`${base}/ophidia/`,{waitUntil:'domcontentloaded'}); await ticketsReady(timeoutPage);
+    await timeoutPage.goto(demoURL,{waitUntil:'domcontentloaded'}); await ticketsReady(timeoutPage);
     await ticket(timeoutPage,'ferry').click();
     await timeoutPage.waitForFunction(() => document.querySelector('#game').dataset.state === 'error',null,{timeout:20000});
     assert.equal(await timeoutPage.locator('#assetError').isVisible(),true);
@@ -370,7 +393,7 @@ async function resilience(browser) {
   });
   const privatePage=await privateContext.newPage(); activePage=privatePage;
   try {
-    await privatePage.goto(`${base}/ophidia/#railway`); await assertFirstLine(privatePage,stories[1],'zh');
+    await privatePage.goto(`${demoURL}#railway`); await assertFirstLine(privatePage,stories[1],'zh');
     results.push({scenario:'storage-unavailable-direct-story-link',passed:true});
   } finally {await privateContext.close();}
 }
@@ -397,7 +420,7 @@ async function errorKeyboardRecovery(browser,engineName) {
     await route.continue();
   });
   try {
-    await page.goto(`${base}/ophidia/`);await ticketsReady(page);await ticket(page,'ferry').click();
+    await page.goto(demoURL);await ticketsReady(page);await ticket(page,'ferry').click();
     await page.waitForFunction(()=>document.querySelector('#game').dataset.state==='error');
     assert.equal(await page.locator('#settingsMenu').isVisible(),false);
     assert.equal(await page.locator('#ticketPanel').evaluate(node=>node.inert),true);
@@ -434,7 +457,7 @@ async function ticketFailureAndFreshGesture(browser, engineName) {
     await route.continue();
   });
   try {
-    await page.goto(`${base}/ophidia/`,{waitUntil:'domcontentloaded'});
+    await page.goto(demoURL,{waitUntil:'domcontentloaded'});
     await page.waitForFunction(() => document.querySelector('#game').dataset.state === 'error');
     await page.locator('#cancelLoadButton').click();
     await page.waitForFunction(() => document.querySelector('#game').dataset.state === 'tickets');
@@ -452,7 +475,7 @@ async function ticketFailureAndFreshGesture(browser, engineName) {
   const gestureContext=await browser.newContext({viewport:{width:390,height:844}});
   const gesturePage=await gestureContext.newPage();activePage=gesturePage;
   try {
-    const story=stories[2];await gesturePage.goto(`${base}/ophidia/#red-eye`);await ready(gesturePage,story.id);
+    const story=stories[2];await gesturePage.goto(`${demoURL}#red-eye`);await ready(gesturePage,story.id);
     let shot='main',pose='normal',seen=false;
     for(const line of story.opening){
       await reveal(gesturePage);assert.equal(await gesturePage.locator('#dialogueText').innerText(),line.text.zh);
@@ -485,7 +508,8 @@ async function ticketFailureAndFreshGesture(browser, engineName) {
         page.on('response', response => { if (response.status() >= 400) bad.push(response.url()); });
         try {
           if (!homeOnly) {
-            await page.goto(`${base}/ophidia/`); await ticketsReady(page);
+            await productionTickets(page, engineName, label);
+            await page.goto(demoURL); await ticketsReady(page);
             await fitAndHit(page,'#ticketChoices button',width,height);
             await screenshot(page,`${engineName}-${label}-tickets`);
             for (const [index,story] of stories.entries()) {
@@ -514,7 +538,7 @@ async function ticketFailureAndFreshGesture(browser, engineName) {
             assert.equal(await page.locator('html').getAttribute('data-language'),'ja','language persists on ticket page');
             if(label==='desktop'){
               for(const story of stories){
-                await page.goto(`${base}/ophidia/#${story.id}`);await assertFirstLine(page,story,'ja');
+                await page.goto(`${demoURL}#${story.id}`);await assertFirstLine(page,story,'ja');
                 await returnToTickets(page);
                 results.push({engine:engineName,scenario:'direct-ticket-link-opens-first-line',story:story.id,passed:true});
               }

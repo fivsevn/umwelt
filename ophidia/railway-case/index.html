@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN" data-language="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#211b19">
+  <title>体温调节</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./case.css">
+</head>
+<body>
+  <main class="game-window" id="game">
+    <section class="viewport" id="viewport">
+      <div class="scenery" aria-hidden="true">
+        <img class="scene-layer" id="sceneImage" width="360" height="640"
+             alt="" draggable="false">
+      </div>
+      <div class="glass-shade" aria-hidden="true"></div>
+      <section class="ticket-panel" id="ticketPanel" hidden>
+        <nav class="ticket-choices" id="ticketChoices" aria-label="选择一张票"></nav>
+      </section>
+      <div id="inspectLayer" hidden></div>
+      <section class="dialogue-panel" id="dialoguePanel" hidden>
+        <div class="dialogue-card">
+          <div class="dialogue-heading"><span id="speaker"></span></div>
+          <p class="dialogue-text" id="dialogueText"></p>
+          <span class="screen-reader-only" id="spokenText" aria-live="polite" aria-atomic="true"></span>
+          <button class="continue-button" id="continueButton" type="button" aria-label="继续"><span class="continue-glyph" aria-hidden="true">▾</span></button>
+        </div>
+        <div class="choices" id="choices" hidden></div>
+      </section>
+      <section class="coda" id="coda" aria-labelledby="codaText" hidden>
+        <div class="coda-inner">
+          <p id="codaText" tabindex="-1"></p>
+          <button id="codaReturn" type="button">返回车票</button>
+        </div>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

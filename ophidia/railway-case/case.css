@@ -1,0 +1,72 @@
+#inspectLayer {
+  position: absolute;
+  inset: 0;
+}
+
+#inspectLayer button {
+  position: absolute;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  -webkit-appearance: none;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#inspectLayer button:not(:focus-visible) {
+  outline: none;
+}
+
+#inspectLayer button:focus-visible {
+  outline: 1px dashed var(--paper);
+  outline-offset: -2px;
+}
+
+.coda {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: end;
+  isolation: isolate;
+}
+.coda::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgb(0 0 0 / 23%);
+  animation: settle 1.5s ease-out both;
+}
+.coda-inner {
+  padding: 12% max(7%, env(safe-area-inset-right)) max(7%, env(safe-area-inset-bottom)) max(7%, env(safe-area-inset-left));
+  background: linear-gradient(transparent, #130f0b99 47%, #130f0bd0);
+  text-shadow: 0 2px 4px #080604;
+}
+#codaText {
+  margin: 0;
+  max-height: 60svh;
+  overflow: auto;
+  font-size: clamp(12px, 4.2cqw, 17px);
+  line-height: 1.7;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+#codaText:focus { outline: none; }
+#codaReturn {
+  margin: 1.35em 0 0;
+  padding: .6em 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: clamp(12px, 3.4cqw, 14px);
+  text-underline-offset: .3em;
+}
+#codaReturn:hover { text-decoration: underline; color: var(--paper); }
+#codaText, #codaReturn { animation: settle 1.5s ease-out both; }
+@keyframes settle { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .coda::before, #codaText, #codaReturn, .continue-glyph { animation: none; }
+}
+@media (max-height: 450px) {
+  .dialogue-panel { max-height: 86%; overflow-y: auto; scrollbar-width: thin; }
+}

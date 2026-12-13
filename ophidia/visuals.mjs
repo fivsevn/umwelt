@@ -36,8 +36,9 @@ export const frames = {
     },
   },
 };
+export const railwayTicket = {src:'./assets/tickets/railway.webp', width:264, height:124};
 export const tickets = {
   ferry: {src:'./assets/tickets/ferry.webp', width:296, height:124},
-  railway: {src:'./assets/tickets/railway.webp', width:264, height:124},
+  railway: railwayTicket,
   'red-eye': {src:'./assets/tickets/red-eye.webp', width:312, height:102},
 };

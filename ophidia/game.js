@@ -1,6 +1,7 @@
 import {gameTitle, gameDocumentTitle} from '../shared/games.mjs';
 import {stories} from './stories.mjs';
 
+const query = new URLSearchParams(location.search);
 const $ = id => document.getElementById(id);
 const languages = ['zh', 'en', 'ja'];
 let language = 'zh';
@@ -10,6 +11,7 @@ try {
   if (languages.includes(saved)) language = saved;
   else if (languages.includes(inherited)) language = inherited;
 } catch { /* Language storage is optional. */ }
+if (languages.includes(query.get('lang'))) language = query.get('lang');
 const copy = {
   zh: {error:'图像未能加载。', retry:'重试', next:'继续', restart:'重新开始', home:'返回主页', settings:'设置', language:'语言', tickets:'选择一张票', returnTickets:'返回选票', dialogue:'对话', choices:'选择', you:'你', snake:'蛇'},
   en: {error:'The images could not load.', retry:'Try again', next:'Continue', restart:'Start again', home:'Home', settings:'Settings', language:'Language', tickets:'Choose a ticket', returnTickets:'Back to the tickets', dialogue:'Conversation', choices:'Choose', you:'YOU', snake:'SNAKE'},
@@ -145,6 +147,14 @@ async function loadTickets(retry = false) {
 async function enterStory(id, retry = false) {
   const story = stories.find(item => item.id === id);
   if (!story) return;
+  if (query.get('demo') !== '1') {
+    const casePage = new URL('./railway-case/index.html', location.href);
+    casePage.searchParams.set('story', id);
+    if (query.has('lang')) casePage.searchParams.set('lang', language);
+    if (location.hash === '#' + id) location.replace(casePage.href);
+    else location.assign(casePage.href);
+    return;
+  }
   clearStory();
   activeStory = story;
   const generation = ++loadGeneration;

@@ -2,7 +2,13 @@
 
 [运行与目录](../README.md) · [测试说明](../tests/README.md) · [素材署名与许可](../assets/CREDITS.txt)
 
-## 故事数据
+## 三篇故事
+
+从选票页进入 `railway-case/`。三张票分别加载 `voyages/ferry.mjs`、`voyages/railway.mjs` 和 `voyages/night.mjs`。每篇从 `opening` 开始，场景以 `next`、`choices`、`look` 或 `end` 收尾。画面默认取 `view`，可用 `shots` 按对白下标切换特写。搜查时只显示 `look.view`，点击区域用画面百分比定位。每个结局都有独立的 `codas` 文本。
+
+英文和日文版以场景为单位，按先对白后选项的顺序与中文对应。更动行数时同步调整两份译文、镜头下标及存档。运行 `node --test ophidia/tests/*.test.mjs` 可检查路径、译文和图像。下文的旧故事结构适用于 `?demo=1`。
+
+## 演示故事数据
 
 `stories.mjs` 登记 `ferry`、`railway`、`red-eye`。渡轮对白在 `ferry-story.mjs`，车厢与夜航在 `new-stories.mjs`；`story-helpers.mjs` 提供三语行与选项的构造函数。
 
