@@ -1,0 +1,2030 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261213090347-b963b0b5",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-13T09:04:51.463Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-13T09:04:51.629Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-13T09:05:16.929Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-13T09:05:17.066Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-13T09:05:49.581Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-13T09:05:49.692Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-13T09:06:30.109Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-13T09:06:30.225Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-05",
+          "author": "guest-282f8c5b67247771",
+          "guest": {
+            "name": "毛豆6329"
+          },
+          "createdAt": "2026-12-13T08:58:10.259Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "真美。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-13T09:06:49.330Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-05",
+          "author": "guest-282f8c5b67247771",
+          "guest": {
+            "name": "毛豆6329"
+          },
+          "createdAt": "2026-12-13T08:58:10.259Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "真美。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-13T09:06:49.450Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-05",
+          "author": "guest-282f8c5b67247771",
+          "guest": {
+            "name": "毛豆6329"
+          },
+          "createdAt": "2026-12-13T08:58:10.259Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "真美。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-06",
+          "author": "guest-4ec698205e77fc26",
+          "guest": {
+            "name": "路人甲_9410"
+          },
+          "createdAt": "2026-12-13T05:48:55.185Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "text": "我窝口这根也是，进去刮左脸，出来刮右脸。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261213090347-b963b0b5-3e7b9d7c20a3/media/grass-at-opening.webp",
+              "alt": "从暗处望向窝口，一根干草斜伸过通道，草尖有细丝。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-13T09:07:26.050Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-05",
+          "author": "guest-282f8c5b67247771",
+          "guest": {
+            "name": "毛豆6329"
+          },
+          "createdAt": "2026-12-13T08:58:10.259Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "真美。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-06",
+          "author": "guest-4ec698205e77fc26",
+          "guest": {
+            "name": "路人甲_9410"
+          },
+          "createdAt": "2026-12-13T05:48:55.185Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "text": "我窝口这根也是，进去刮左脸，出来刮右脸。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261213090347-b963b0b5-3e7b9d7c20a3/media/grass-at-opening.webp",
+              "alt": "从暗处望向窝口，一根干草斜伸过通道，草尖有细丝。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-13T09:07:26.209Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-05",
+          "author": "guest-282f8c5b67247771",
+          "guest": {
+            "name": "毛豆6329"
+          },
+          "createdAt": "2026-12-13T08:58:10.259Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "真美。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-06",
+          "author": "guest-4ec698205e77fc26",
+          "guest": {
+            "name": "路人甲_9410"
+          },
+          "createdAt": "2026-12-13T05:48:55.185Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "text": "我窝口这根也是，进去刮左脸，出来刮右脸。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261213090347-b963b0b5-3e7b9d7c20a3/media/grass-at-opening.webp",
+              "alt": "从暗处望向窝口，一根干草斜伸过通道，草尖有细丝。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-07",
+          "author": "guest-b30e01a338cef6bd",
+          "guest": {
+            "name": "996R."
+          },
+          "createdAt": "2026-12-12T09:05:27.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "text": "终于轮到我贴这张探头了！刚想说这就是你，仔细一看，图里这只连爪子都搭石头上了。你才露个鼻尖，它倒先把整张脸送出去了。算了，这只当我吧，你洞口刚有点动静，我已经从帖子后头探出来看热闹了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/peek.webp",
+              "alt": "守宫从石头后探出头，一只前爪扣住石边，石旁有草，头边有黄色强调线。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-13T09:08:07.972Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-05",
+          "author": "guest-282f8c5b67247771",
+          "guest": {
+            "name": "毛豆6329"
+          },
+          "createdAt": "2026-12-13T08:58:10.259Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "真美。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-06",
+          "author": "guest-4ec698205e77fc26",
+          "guest": {
+            "name": "路人甲_9410"
+          },
+          "createdAt": "2026-12-13T05:48:55.185Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "text": "我窝口这根也是，进去刮左脸，出来刮右脸。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261213090347-b963b0b5-3e7b9d7c20a3/media/grass-at-opening.webp",
+              "alt": "从暗处望向窝口，一根干草斜伸过通道，草尖有细丝。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-07",
+          "author": "guest-b30e01a338cef6bd",
+          "guest": {
+            "name": "996R."
+          },
+          "createdAt": "2026-12-12T09:05:27.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "text": "终于轮到我贴这张探头了！刚想说这就是你，仔细一看，图里这只连爪子都搭石头上了。你才露个鼻尖，它倒先把整张脸送出去了。算了，这只当我吧，你洞口刚有点动静，我已经从帖子后头探出来看热闹了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/peek.webp",
+              "alt": "守宫从石头后探出头，一只前爪扣住石边，石旁有草，头边有黄色强调线。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-13T09:08:08.080Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-05",
+          "author": "guest-282f8c5b67247771",
+          "guest": {
+            "name": "毛豆6329"
+          },
+          "createdAt": "2026-12-13T08:58:10.259Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "真美。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-06",
+          "author": "guest-4ec698205e77fc26",
+          "guest": {
+            "name": "路人甲_9410"
+          },
+          "createdAt": "2026-12-13T05:48:55.185Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "text": "我窝口这根也是，进去刮左脸，出来刮右脸。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261213090347-b963b0b5-3e7b9d7c20a3/media/grass-at-opening.webp",
+              "alt": "从暗处望向窝口，一根干草斜伸过通道，草尖有细丝。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-07",
+          "author": "guest-b30e01a338cef6bd",
+          "guest": {
+            "name": "996R."
+          },
+          "createdAt": "2026-12-12T09:05:27.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "text": "终于轮到我贴这张探头了！刚想说这就是你，仔细一看，图里这只连爪子都搭石头上了。你才露个鼻尖，它倒先把整张脸送出去了。算了，这只当我吧，你洞口刚有点动静，我已经从帖子后头探出来看热闹了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/peek.webp",
+              "alt": "守宫从石头后探出头，一只前爪扣住石边，石旁有草，头边有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-08",
+          "author": "guest-a657b3936ea2d97a",
+          "guest": {
+            "name": "嗯嗯4224"
+          },
+          "createdAt": "2026-12-12T09:27:34.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-31d07be7edc0",
+          "text": "我也去那棵树上趴着，下回是不是就轮到大家记得我了？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-13T09:08:32.176Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-05",
+          "author": "guest-282f8c5b67247771",
+          "guest": {
+            "name": "毛豆6329"
+          },
+          "createdAt": "2026-12-13T08:58:10.259Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "真美。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-06",
+          "author": "guest-4ec698205e77fc26",
+          "guest": {
+            "name": "路人甲_9410"
+          },
+          "createdAt": "2026-12-13T05:48:55.185Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "text": "我窝口这根也是，进去刮左脸，出来刮右脸。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261213090347-b963b0b5-3e7b9d7c20a3/media/grass-at-opening.webp",
+              "alt": "从暗处望向窝口，一根干草斜伸过通道，草尖有细丝。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-07",
+          "author": "guest-b30e01a338cef6bd",
+          "guest": {
+            "name": "996R."
+          },
+          "createdAt": "2026-12-12T09:05:27.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "text": "终于轮到我贴这张探头了！刚想说这就是你，仔细一看，图里这只连爪子都搭石头上了。你才露个鼻尖，它倒先把整张脸送出去了。算了，这只当我吧，你洞口刚有点动静，我已经从帖子后头探出来看热闹了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/peek.webp",
+              "alt": "守宫从石头后探出头，一只前爪扣住石边，石旁有草，头边有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-08",
+          "author": "guest-a657b3936ea2d97a",
+          "guest": {
+            "name": "嗯嗯4224"
+          },
+          "createdAt": "2026-12-12T09:27:34.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-31d07be7edc0",
+          "text": "我也去那棵树上趴着，下回是不是就轮到大家记得我了？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-13T09:08:32.290Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-05",
+          "author": "guest-282f8c5b67247771",
+          "guest": {
+            "name": "毛豆6329"
+          },
+          "createdAt": "2026-12-13T08:58:10.259Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "真美。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-06",
+          "author": "guest-4ec698205e77fc26",
+          "guest": {
+            "name": "路人甲_9410"
+          },
+          "createdAt": "2026-12-13T05:48:55.185Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "text": "我窝口这根也是，进去刮左脸，出来刮右脸。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261213090347-b963b0b5-3e7b9d7c20a3/media/grass-at-opening.webp",
+              "alt": "从暗处望向窝口，一根干草斜伸过通道，草尖有细丝。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-07",
+          "author": "guest-b30e01a338cef6bd",
+          "guest": {
+            "name": "996R."
+          },
+          "createdAt": "2026-12-12T09:05:27.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "text": "终于轮到我贴这张探头了！刚想说这就是你，仔细一看，图里这只连爪子都搭石头上了。你才露个鼻尖，它倒先把整张脸送出去了。算了，这只当我吧，你洞口刚有点动静，我已经从帖子后头探出来看热闹了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/peek.webp",
+              "alt": "守宫从石头后探出头，一只前爪扣住石边，石旁有草，头边有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-08",
+          "author": "guest-a657b3936ea2d97a",
+          "guest": {
+            "name": "嗯嗯4224"
+          },
+          "createdAt": "2026-12-12T09:27:34.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-31d07be7edc0",
+          "text": "我也去那棵树上趴着，下回是不是就轮到大家记得我了？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-09",
+          "author": "guest-8b2ac4fbf95e89cd",
+          "guest": {
+            "name": "9860R."
+          },
+          "createdAt": "2026-12-12T09:30:10.994Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-08",
+          "text": "轮到你？万一拍的明明是你，底下还在喊“上回那只又来了”，你打算怎么证明是你？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/melon.webp",
+              "alt": "守宫坐着用两只前爪抱住西瓜片，瞪圆眼睛看向一边，粗尾巴盘在身侧。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-13T09:09:03.634Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-05",
+          "author": "guest-282f8c5b67247771",
+          "guest": {
+            "name": "毛豆6329"
+          },
+          "createdAt": "2026-12-13T08:58:10.259Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "真美。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-06",
+          "author": "guest-4ec698205e77fc26",
+          "guest": {
+            "name": "路人甲_9410"
+          },
+          "createdAt": "2026-12-13T05:48:55.185Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "text": "我窝口这根也是，进去刮左脸，出来刮右脸。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261213090347-b963b0b5-3e7b9d7c20a3/media/grass-at-opening.webp",
+              "alt": "从暗处望向窝口，一根干草斜伸过通道，草尖有细丝。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-07",
+          "author": "guest-b30e01a338cef6bd",
+          "guest": {
+            "name": "996R."
+          },
+          "createdAt": "2026-12-12T09:05:27.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "text": "终于轮到我贴这张探头了！刚想说这就是你，仔细一看，图里这只连爪子都搭石头上了。你才露个鼻尖，它倒先把整张脸送出去了。算了，这只当我吧，你洞口刚有点动静，我已经从帖子后头探出来看热闹了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/peek.webp",
+              "alt": "守宫从石头后探出头，一只前爪扣住石边，石旁有草，头边有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-08",
+          "author": "guest-a657b3936ea2d97a",
+          "guest": {
+            "name": "嗯嗯4224"
+          },
+          "createdAt": "2026-12-12T09:27:34.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-31d07be7edc0",
+          "text": "我也去那棵树上趴着，下回是不是就轮到大家记得我了？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-09",
+          "author": "guest-8b2ac4fbf95e89cd",
+          "guest": {
+            "name": "9860R."
+          },
+          "createdAt": "2026-12-12T09:30:10.994Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-08",
+          "text": "轮到你？万一拍的明明是你，底下还在喊“上回那只又来了”，你打算怎么证明是你？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/melon.webp",
+              "alt": "守宫坐着用两只前爪抱住西瓜片，瞪圆眼睛看向一边，粗尾巴盘在身侧。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-13T09:09:03.776Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-05",
+          "author": "guest-282f8c5b67247771",
+          "guest": {
+            "name": "毛豆6329"
+          },
+          "createdAt": "2026-12-13T08:58:10.259Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "真美。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-06",
+          "author": "guest-4ec698205e77fc26",
+          "guest": {
+            "name": "路人甲_9410"
+          },
+          "createdAt": "2026-12-13T05:48:55.185Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "text": "我窝口这根也是，进去刮左脸，出来刮右脸。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261213090347-b963b0b5-3e7b9d7c20a3/media/grass-at-opening.webp",
+              "alt": "从暗处望向窝口，一根干草斜伸过通道，草尖有细丝。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-07",
+          "author": "guest-b30e01a338cef6bd",
+          "guest": {
+            "name": "996R."
+          },
+          "createdAt": "2026-12-12T09:05:27.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "text": "终于轮到我贴这张探头了！刚想说这就是你，仔细一看，图里这只连爪子都搭石头上了。你才露个鼻尖，它倒先把整张脸送出去了。算了，这只当我吧，你洞口刚有点动静，我已经从帖子后头探出来看热闹了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/peek.webp",
+              "alt": "守宫从石头后探出头，一只前爪扣住石边，石旁有草，头边有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-08",
+          "author": "guest-a657b3936ea2d97a",
+          "guest": {
+            "name": "嗯嗯4224"
+          },
+          "createdAt": "2026-12-12T09:27:34.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-31d07be7edc0",
+          "text": "我也去那棵树上趴着，下回是不是就轮到大家记得我了？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-09",
+          "author": "guest-8b2ac4fbf95e89cd",
+          "guest": {
+            "name": "9860R."
+          },
+          "createdAt": "2026-12-12T09:30:10.994Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-08",
+          "text": "轮到你？万一拍的明明是你，底下还在喊“上回那只又来了”，你打算怎么证明是你？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/melon.webp",
+              "alt": "守宫坐着用两只前爪抱住西瓜片，瞪圆眼睛看向一边，粗尾巴盘在身侧。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-10",
+          "author": "nightshift3",
+          "createdAt": "2026-12-12T09:21:03.994Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-07",
+          "text": "你这张探头到底憋了多久啊？我还真顺着你那句“有点动静”往下看，想知道楼主再露头的时候还响不响。结果看完就记住一件事，你那只爪子搭石头上了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-13T09:09:32.755Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得蛇是在给自己捎个什么话。捎的什么话呢？说是到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-05",
+          "author": "guest-282f8c5b67247771",
+          "guest": {
+            "name": "毛豆6329"
+          },
+          "createdAt": "2026-12-13T08:58:10.259Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "真美。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-06",
+          "author": "guest-4ec698205e77fc26",
+          "guest": {
+            "name": "路人甲_9410"
+          },
+          "createdAt": "2026-12-13T05:48:55.185Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "text": "我窝口这根也是，进去刮左脸，出来刮右脸。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261213090347-b963b0b5-3e7b9d7c20a3/media/grass-at-opening.webp",
+              "alt": "从暗处望向窝口，一根干草斜伸过通道，草尖有细丝。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-07",
+          "author": "guest-b30e01a338cef6bd",
+          "guest": {
+            "name": "996R."
+          },
+          "createdAt": "2026-12-12T09:05:27.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "text": "终于轮到我贴这张探头了！刚想说这就是你，仔细一看，图里这只连爪子都搭石头上了。你才露个鼻尖，它倒先把整张脸送出去了。算了，这只当我吧，你洞口刚有点动静，我已经从帖子后头探出来看热闹了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/peek.webp",
+              "alt": "守宫从石头后探出头，一只前爪扣住石边，石旁有草，头边有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-08",
+          "author": "guest-a657b3936ea2d97a",
+          "guest": {
+            "name": "嗯嗯4224"
+          },
+          "createdAt": "2026-12-12T09:27:34.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-31d07be7edc0",
+          "text": "我也去那棵树上趴着，下回是不是就轮到大家记得我了？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-09",
+          "author": "guest-8b2ac4fbf95e89cd",
+          "guest": {
+            "name": "9860R."
+          },
+          "createdAt": "2026-12-12T09:30:10.994Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-08",
+          "text": "轮到你？万一拍的明明是你，底下还在喊“上回那只又来了”，你打算怎么证明是你？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/melon.webp",
+              "alt": "守宫坐着用两只前爪抱住西瓜片，瞪圆眼睛看向一边，粗尾巴盘在身侧。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-10",
+          "author": "nightshift3",
+          "createdAt": "2026-12-12T09:21:03.994Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-07",
+          "text": "你这张探头到底憋了多久啊？我还真顺着你那句“有点动静”往下看，想知道楼主再露头的时候还响不响。结果看完就记住一件事，你那只爪子搭石头上了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-13T09:09:32.873Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "4b19f26a3d35369fcc12f3e46a3020b42f3542a8a8fccb0da7acbe2231dbbb57",
+      "planDigest": "e68c716fecdf714f7fd717d0839096648520ce93aa370f42f292fc219b40943b",
+      "posts": [
+        {
+          "id": "gsm-20261213090347-b963b0b5-33088d0bbafa",
+          "author": "guest-269aef4ac20fa210",
+          "guest": {
+            "name": "圆圆431"
+          },
+          "createdAt": "2026-12-12T12:41:20.207Z",
+          "replyTo": null,
+          "text": "刚刷到个标题，《爬行动物的五个惊人冷知识》。简介说，养宠物的、喜欢动物的，看了都会吃一惊。我倒想看看，能不能把我这只守宫也惊着。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "author": "guest-6ceee13cdc92f032",
+          "guest": {
+            "name": "小年9298"
+          },
+          "createdAt": "2026-12-13T05:46:47.185Z",
+          "replyTo": null,
+          "text": "鼻尖底下这根草，我喘一口气它就挠我一下。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "author": "guest-943bbc62f22527a6",
+          "guest": {
+            "name": "562半拍"
+          },
+          "createdAt": "2026-12-13T08:43:50.108Z",
+          "replyTo": null,
+          "text": "有人说，几年前在哈佛森林的皮尔斯路上散步，碰见一条袜带蛇在路当中晒太阳，把自己盘成了个“∞”。那人觉得，这蛇大概有话想跟他说。说的什么呢？他到现在还在琢磨。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-04",
+          "author": "guest-a40e2d1a3a96363c",
+          "guest": {
+            "name": "慢半步8108"
+          },
+          "createdAt": "2026-12-13T08:46:44.335Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "绝了！",
+          "likes": 6,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-05",
+          "author": "guest-282f8c5b67247771",
+          "guest": {
+            "name": "毛豆6329"
+          },
+          "createdAt": "2026-12-13T08:58:10.259Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-6863a567f706",
+          "text": "真美。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-06",
+          "author": "guest-4ec698205e77fc26",
+          "guest": {
+            "name": "路人甲_9410"
+          },
+          "createdAt": "2026-12-13T05:48:55.185Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-3e7b9d7c20a3",
+          "text": "我窝口这根也是，进去刮左脸，出来刮右脸。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261213090347-b963b0b5-3e7b9d7c20a3/media/grass-at-opening.webp",
+              "alt": "从暗处望向窝口，一根干草斜伸过通道，草尖有细丝。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-07",
+          "author": "guest-b30e01a338cef6bd",
+          "guest": {
+            "name": "996R."
+          },
+          "createdAt": "2026-12-12T09:05:27.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-10a47adf8ea7",
+          "text": "终于轮到我贴这张探头了！刚想说这就是你，仔细一看，图里这只连爪子都搭石头上了。你才露个鼻尖，它倒先把整张脸送出去了。算了，这只当我吧，你洞口刚有点动静，我已经从帖子后头探出来看热闹了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/peek.webp",
+              "alt": "守宫从石头后探出头，一只前爪扣住石边，石旁有草，头边有黄色强调线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-08",
+          "author": "guest-a657b3936ea2d97a",
+          "guest": {
+            "name": "嗯嗯4224"
+          },
+          "createdAt": "2026-12-12T09:27:34.994Z",
+          "replyTo": "gsm-20261212085838-e28ed4ec-31d07be7edc0",
+          "text": "我也去那棵树上趴着，下回是不是就轮到大家记得我了？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-09",
+          "author": "guest-8b2ac4fbf95e89cd",
+          "guest": {
+            "name": "9860R."
+          },
+          "createdAt": "2026-12-12T09:30:10.994Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-08",
+          "text": "轮到你？万一拍的明明是你，底下还在喊“上回那只又来了”，你打算怎么证明是你？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/melon.webp",
+              "alt": "守宫坐着用两只前爪抱住西瓜片，瞪圆眼睛看向一边，粗尾巴盘在身侧。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261213090347-b963b0b5-10",
+          "author": "nightshift3",
+          "createdAt": "2026-12-12T09:21:03.994Z",
+          "replyTo": "gsm-20261213090347-b963b0b5-07",
+          "text": "你这张探头到底憋了多久啊？我还真顺着你那句“有点动静”往下看，想知道楼主再露头的时候还响不响。结果看完就记住一件事，你那只爪子搭石头上了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-13T09:10:08.829Z"
+    }
+  ]
+}

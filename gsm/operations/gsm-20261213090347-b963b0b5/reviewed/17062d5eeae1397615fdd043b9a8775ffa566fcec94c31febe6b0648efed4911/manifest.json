@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261213090347-b963b0b5",
+  "stage": "reviewed",
+  "sourceRevision": "28fbbfaec2decf88f6fa1a4fd3bc6dca8c6542b7",
+  "files": [
+    {
+      "path": "media/posts/2026/12/gsm-20261213090347-b963b0b5-3e7b9d7c20a3/media/grass-at-opening.webp",
+      "bytes": 98450,
+      "sha256": "d555773537d91a5a41b3473ee1172fb7a825ecb808e7f7398342bd870b4aab23"
+    },
+    {
+      "path": "work/daily-material.json",
+      "bytes": 11724,
+      "sha256": "3c0a506ebd9968e601aea2d5ebd90e8559cda2144a313be9728cc057c3b7d1e2"
+    },
+    {
+      "path": "work/draft-history-gsm-20261213090347-b963b0b5.json",
+      "bytes": 79341,
+      "sha256": "8b264f38bf0a62b5f52d5621ebfe153e956adbfb425f60dc71d1472a255ef64d"
+    },
+    {
+      "path": "work/operation.json",
+      "bytes": 29239,
+      "sha256": "664b98b5bc323ed5abea1275bececbe5f90f1d9f69ea0bf289c0180cc2e8b5a4"
+    },
+    {
+      "path": "work/reading-index.json",
+      "bytes": 5888,
+      "sha256": "219d6b49b536981e588f671ca23d1c68ce10f7d266bfc1b3c4e112148b696830"
+    },
+    {
+      "path": "work/reading.md",
+      "bytes": 419650,
+      "sha256": "010b3e9aef492cc2bb43d94be2742e188ea9fa17cc3d9b673d183b8de31ef41d"
+    }
+  ]
+}
