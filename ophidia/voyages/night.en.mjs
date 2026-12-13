@@ -1,3 +1,6 @@
+// Inactive draft. Preserve previous lines in place and reserve new slots until translation.
+const pending = '…';
+
 export default {
   opening: [
     "Come in.",
@@ -6,6 +9,10 @@ export default {
     "I didn’t knock. I’ve been in line at the back of the plane. All that came by was the coffee cart. Want a cup?",
     "Don’t call them back. I’d finally drifted off when I heard two knocks from that empty seat of yours.",
     "The first one woke me up. The second was ever so soft, as if whoever it was didn’t want to wake me.",
+    pending,
+    pending,
+    pending,
+    pending,
     "Who are you letting in this time?",
     "You’ve been sitting over there all along, haven’t you? Did you see anyone come and knock?",
     "I’m right across the aisle. I can count your yawns from here. Nobody came by to knock.",
@@ -16,8 +23,8 @@ export default {
     "Sure. Next time somebody knocks, I’ll say “Come in” for you.",
     "Wait till they bend down first.",
     "Do they have to bow?",
-    "Let them bend down and see me first. If they hear “Come in” at their feet, look down and see a snake, they back right out.",
-    "Children, though, you can let straight in.",
+    "Let them bend down and see me first. If they hear “Come in” at their feet, look down and see a snake, they back right out.", // source revised
+    "Children, though, you can let straight in.", // source revised
     "Stay put. No need to bend down. As a child he played the keeper of a little door onstage. Just as fussy about opening it then.",
     "The theater reopens next week. They want to show the little door. They’ve found it. I’m bringing back the fellow who opened it.",
     "Is that the original costume, too?",
@@ -26,9 +33,9 @@ export default {
     "Depends whose finger you go by. You held up your little finger. Mom held up her thumb.",
   ],
   whichSound: [
-    "You’ve warmed up my armrest. Has your tail been there the whole time you were asleep?",
-    "I only put it there when you left.",
-    "I was sitting here the first two times. What exactly did you hear? Do it for me.",
+    "You’ve warmed up my armrest. Has your tail been there the whole time you were asleep?", // source revised
+    "I only put it there when you left.", // source revised
+    "I was sitting here the first two times. What exactly did you hear? Do it for me.", // source revised
     "Knock. Come in. Click.",
     "That last little sound, I only hear it when I turn my head this way. Like something small knocking against something else in a pocket.",
     "Even half asleep, you remembered to turn and look at whoever it was when you said “Come in.”",
@@ -82,7 +89,8 @@ export default {
   softLanding: [
     "From here I can see one end of your pillow sticking up, and the little pompom on the tip of your cap is swinging too.",
     "Shall we take one each?",
-    "I’ll just leave you my head to study at your leisure and go stand in line at the back.",
+    "I’ll just leave you my head to study at your leisure and go stand in line at the back.", // source revised
+    pending,
     "Start by holding one of them still for me. Either the pillow or the tip of my cap.",
   ],
   testPillow: [
@@ -98,7 +106,7 @@ export default {
     "Hear that? I barely turned it and something clicked inside.",
   ],
   capAlone: [
-    "When I was little, that thing hit me on the nose every time I ran. I told Mom over and over. She always said she’d fix it tomorrow.",
+    "When I was little, that thing hit me on the nose every time I ran. I told Mom over and over. She always said she’d fix it tomorrow.", // source revised
     "Mind your nose. I’m going to tap the pompom against the armrest.",
     "That’s the door!",
     "Which door?",
@@ -154,6 +162,9 @@ export default {
     "I had to catch the last bus. She needed the thimble to finish the brim. We agreed she’d send it with the socks the next day.",
     "If I’m going to run errands, somebody ought to sew me a pocket.",
     "She did, didn’t she?",
+    pending,
+    pending,
+    pending,
     "You might’ve looked in it sooner. No wonder you kept saying how dark it was under the seats all through dinner.",
     "I’ll hold out my hand. Don’t let the one with the round top get away too. I’ve already lost a pen down this seat.",
     "Tug the white thread at the tip. Worried the other one will fall out? Lift the brim first and check the stitches underneath.",
@@ -216,6 +227,8 @@ export default {
     "I never opened the door for her in rehearsal.",
     "Not once?",
     "I’d wonder who the rooster was talking to. I’d peek out and bang, bang, bang! The wood rang and I’d dive back into the suitcase.",
+    pending,
+    pending,
     "Once I knocked the lid shut before I could get in.",
     "Nowhere left to hide.",
     "No. I lay there on the lid crying and listening to them talk about whether to get another one.",
@@ -246,7 +259,7 @@ export default {
     "Who?",
     "Me. I’ve got just the place for you. You can crow there and I promise you won’t wake a soul.",
     "Where?",
-    "Right by my ear. I’ve been awake for ages.",
+    "Right by my ear. I’ve been awake for ages.", // source revised
   ],
   outsideKnock: [
     "I know a good place. Go and crow in Grandma’s dream.",
@@ -271,13 +284,15 @@ export default {
     "So I stuck out a foot and said, “I don’t know how to tie my shoes. Could you help me?”",
     "You found her a good spot.",
     "She had such quick hands. I was only halfway through undoing the other one and she’d already tied the first.",
-    "She was there for ages. I opened the door, ran to the edge of the stage and bowed to her. The tip of my cap hit me on the nose.",
+    "She was there for ages. I opened the door, ran to the edge of the stage and bowed to her. The tip of my cap hit me on the nose.", // source revised
     "Yes. As you bowed, she undid the lace she’d just tied.",
   ],
   morning: [
     "When you went to learn dressmaking from her later, did she know it was you?",
     "On my very first day she brought out two shoelaces and said, “This time you’re going to learn.”",
-    "I’ll ask her. It’s still dark at home. She’ll be sewing with the radio on. I used to stay up with her. One song, and when I opened my eyes the window was light.",
+    "I’ll ask her. It’s still dark at home. She’ll be sewing with the radio on. I used to stay up with her. One song, and when I opened my eyes the window was light.", // source revised
+    pending,
+    pending,
     "This window’s nearly light too. Still a little while till breakfast.",
     "Your mother wants to know the minute we land if the cap’s still tight. Record her a message now and we’ll send it then.",
     "All right. Lend me your phone… Wait. Did I leave the rooster downstairs?",
@@ -310,7 +325,7 @@ export default {
   ],
   sleep: [
     "Shall I hold your cap? If anyone comes, I’ll say the fellow in the cap did two shows last night. Closed for the morning.",
-    "Leave it on. If I rest the tip on the pillow, I can run out and knock on doors in my dreams and never wake you.",
+    "Leave it on. If I rest the tip on the pillow, I can run out and knock on doors in my dreams and never wake you.", // source revised
     "How should I wake you when the breakfast cart comes?",
     "Say “Breakfast’s here.” Then I’ll know I’m on a plane. I won’t have to look for the door and work out who I’m playing today.",
     "Could you tuck your foot in a little?",

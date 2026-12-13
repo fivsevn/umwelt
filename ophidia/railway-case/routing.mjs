@@ -11,6 +11,7 @@ export function openJourneys(routes, tickets) {
   const $ = id => document.getElementById(id);
   const offline = document.documentElement.hasAttribute('data-offline');
   const collection = document.documentElement.hasAttribute('data-collection');
+  $('homeLink').hidden = offline;
   const language = readLanguage();
   const locale = languages.indexOf(language);
   const query = new URLSearchParams(location.search);
@@ -36,7 +37,7 @@ export function openJourneys(routes, tickets) {
     if (offline) visitOffline('tickets');
     else {
       const url = new URL('../index.html', location.href);
-      if (query.has('lang')) url.searchParams.set('lang', language);
+      if (languages.includes(query.get('lang'))) url.searchParams.set('lang', query.get('lang'));
       location.replace(url.href);
     }
   }

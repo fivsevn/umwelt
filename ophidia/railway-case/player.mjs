@@ -12,6 +12,8 @@ export function playJourney(journey, story, translated, language, returnTickets,
   $('codaReturn').textContent = ['返回车票', 'Back to the tickets', '切符に戻る'][locale];
   const resumeKey = 'umwelt-ophidia-voyages-v2-' + journey;
   const events = new AbortController();
+  const menu = $('settingsMenu');
+  const toggle = $('settingsToggle');
   let inCoda = false;
   let id = 'opening',
     line = 0,
@@ -217,7 +219,7 @@ export function playJourney(journey, story, translated, language, returnTickets,
     $('codaText').focus({preventScroll:true});
   }
   function advance() {
-    if (inCoda) return;
+    if (inCoda || !menu.hidden) return;
     if (retryFrame) {
       retryFrame();
       return;
@@ -247,12 +249,49 @@ export function playJourney(journey, story, translated, language, returnTickets,
     }
     enter(node.next);
   }
+  function setSettingsOpen(open, restoreFocus = false) {
+    menu.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    if (open) $('currentLanguage').focus();
+    else if (restoreFocus) toggle.focus({preventScroll:true});
+  }
+  setSettingsOpen(false);
+  toggle.addEventListener('click', () => setSettingsOpen(menu.hidden, true), {signal:events.signal});
+  $('restartButton').addEventListener('click', () => {
+    setSettingsOpen(false);
+    flags.clear();
+    enter('opening');
+    $('continueButton').hidden = false;
+    $('continueButton').focus({preventScroll:true});
+  }, {signal:events.signal});
+  $('returnTicketsButton').addEventListener('click', returnTickets, {signal:events.signal});
+  // Catch the dismissing tap before it reaches an answer or the continue arrow.
+  document.addEventListener('click', (event) => {
+    if (menu.hidden || event.target.closest('.settings-control')) return;
+    event.preventDefault();
+    event.stopPropagation();
+    setSettingsOpen(false, true);
+  }, {capture:true, signal:events.signal});
   $('codaReturn').addEventListener('click', returnTickets, {signal:events.signal});
   $('continueButton').addEventListener('click', advance, {signal:events.signal});
   $('viewport').addEventListener('click', (event) => {
+    if (event.target.closest('.settings-control')) return;
     if (!event.target.closest('button')) advance();
   }, {signal:events.signal});
   document.addEventListener('keydown', (event) => {
+    if (!menu.hidden) {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        setSettingsOpen(false, true);
+      } else if (event.key === 'Tab') {
+        event.preventDefault();
+        const controls = [...menu.querySelectorAll('button:not(:disabled), a:not([hidden])')];
+        const index = controls.indexOf(document.activeElement);
+        const next = (index + (event.shiftKey ? -1 : 1) + controls.length) % controls.length;
+        controls[next].focus();
+      }
+      return;
+    }
     if (inCoda || event.repeat || event.altKey || event.ctrlKey || event.metaKey) return;
     if (looking && !retryFrame) {
       if (event.key === 'Escape') {
@@ -287,6 +326,7 @@ export function playJourney(journey, story, translated, language, returnTickets,
   return () => {
     ++generation;
     events.abort();
+    setSettingsOpen(false);
     stopTyping();
     $('coda').hidden = true;
     $('dialoguePanel').hidden = true;

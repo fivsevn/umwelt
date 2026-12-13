@@ -23,7 +23,23 @@
       <div id="inspectLayer" hidden></div>
       <section class="dialogue-panel" id="dialoguePanel" hidden>
         <div class="dialogue-card">
-          <div class="dialogue-heading"><span id="speaker"></span></div>
+          <div class="dialogue-heading" id="dialogueHeading">
+            <span id="speaker"></span>
+            <div class="settings-control" id="settingsControl">
+              <button id="settingsToggle" class="settings-toggle" type="button" aria-label="设置" aria-expanded="false" aria-controls="settingsMenu" aria-haspopup="dialog"><span aria-hidden="true">⋯</span></button>
+              <section id="settingsMenu" class="settings-menu" role="dialog" aria-modal="true" aria-label="设置" hidden>
+                <p class="settings-label" id="languageLabel">语言</p>
+                <div class="languages" role="group" aria-labelledby="languageLabel">
+                  <button type="button" id="currentLanguage" data-language="zh" aria-pressed="true" title="简体中文">中</button>
+                  <button type="button" data-language="en" aria-pressed="false" title="English（暂未开放）" disabled>EN</button>
+                  <button type="button" data-language="ja" aria-pressed="false" title="日本語（暂未开放）" disabled>日</button>
+                </div>
+                <button id="restartButton" class="settings-action" type="button">重新开始</button>
+                <button id="returnTicketsButton" class="settings-action" type="button">返回选票</button>
+                <a href="../../" id="homeLink" class="settings-action">返回主页</a>
+              </section>
+            </div>
+          </div>
           <p class="dialogue-text" id="dialogueText"></p>
           <span class="screen-reader-only" id="spokenText" aria-live="polite" aria-atomic="true"></span>
           <button class="continue-button" id="continueButton" type="button" aria-label="继续"><span class="continue-glyph" aria-hidden="true">▾</span></button>

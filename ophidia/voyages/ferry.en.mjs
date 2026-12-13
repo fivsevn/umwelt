@@ -1,3 +1,6 @@
+// Inactive draft. Preserve previous lines in place and reserve new slots until translation.
+const pending = '…';
+
 export default {
   opening: [
     "Which will you have today, your grandpa or the boat he used to steer?",
@@ -12,11 +15,18 @@ export default {
     "You’re really leaving?",
     "Generous man, the new owner. Gave me a cardboard box and said I could have anything I liked in the kitchen.",
     "I said I liked the oven. He nudged the box a little closer.",
+    pending,
+    pending,
+    pending,
+    pending,
+    pending,
   ],
   album: [
-    "Speaking of lunch, remember that blank wall in the waiting room, Uncle? We’ve finally picked the photos for it.",
-    "You brought the family scrapbook? Hold on, the table’s wet. Slide that cup a little closer to you.",
-    "It’s fine. I put a menu under it. They want to blow up the photo in the middle so you can see it from the ferry.",
+    "Speaking of lunch, remember that blank wall in the waiting room, Uncle? We’ve finally picked the photos for it.", // source revised
+    "You brought the family scrapbook? Hold on, the table’s wet. Slide that cup a little closer to you.", // source revised
+    pending,
+    pending,
+    "It’s fine. I put a menu under it. They want to blow up the photo in the middle so you can see it from the ferry.", // source revised
     "That slip of paper in your book’s about to fall in the coffee.",
     "Mom’s bookmark. It’s been in coffee once already. Smell that burnt end. I’ll wrap it in the receipt and tuck it under the cup.",
     "That’s from when you used it to scrape pans as a kid. So you’ve settled on the one your mother took?",
@@ -26,7 +36,7 @@ export default {
   ],
   mug: [
     "Why won’t it turn… Oh, the cup’s sitting on the corner of the page too.",
-    "You turn it. I’ll hold the cup. If I’d known you’d need the whole table, I’d have skipped the coffee.",
+    "You turn it. I’ll hold the cup. If I’d known you’d need the whole table, I’d have skipped the coffee.", // source revised
   ],
   mark: [
     "Lend me your tail to hold this cellophane down? It curls right back up as soon as I let go.",
@@ -73,7 +83,7 @@ export default {
   ],
   jug: [
     "This gravy jug? Most of the handle’s broken off. How do you hold it?",
-    "There’s a hook left at the top. My chin fits just so. After all these years I couldn’t bear to part with it.",
+    "There’s a hook left at the top. My chin fits just so. After all these years I couldn’t bear to part with it.", // source revised
     "Spout to the left, same as the bow. Turn the handle a little more toward me.",
     "Since when does a jug have a heading?",
     "See the stern? No negative. I copied the print three times. Each time a bit was missing. The darker I went, the whiter it got.",
@@ -125,7 +135,15 @@ export default {
     "What will you tell them? Where was it taken?",
     "I thought it was in a house on shore. Could still be. Come on, how much tableware did you steal off the ferry that year?",
     "I only took cups. Our boat was on the bottom. I always thought the cups were ours too.",
-    "Cups are easy. Think about those power lines. How did they get those home?",
+    pending,
+    pending,
+    pending,
+    pending,
+    pending,
+    pending,
+    pending,
+    pending,
+    "Cups are easy. Think about those power lines. How did they get those home?", // source revised
     "The top one grazes the roof. The spout hides a bit of the lower one. Looking out the window now, I can’t see a single pole.",
   ],
   deck: [
@@ -150,7 +168,10 @@ export default {
   ],
   rails: [
     "Still wrong. Both rails are too high. Even the lower one’s almost touching the roof.",
-    "These seats used to be lower. Your mother hated the extra height. Once the cushions went in, she’d pull hers out first thing.",
+    pending,
+    pending,
+    pending,
+    "These seats used to be lower. Your mother hated the extra height. Once the cushions went in, she’d pull hers out first thing.", // source revised
     "I’ll try resting my chin on the edge of the table.",
     "Let me stand up and see.",
   ],
@@ -215,7 +236,12 @@ export default {
     "“Ice field to share. Gravy extra.” All three names. Mom took the photo, Uncle built the set. It does say “Smokestack” by your name.",
     "Funny seeing my name in such tidy print. In her letters your mother always put two eyes under my name and gave it a long nose.",
     "Uncle, you left a silver spoon in the lake when you built the set. The paper’s photo goes down two fingers farther than ours.",
-    "Look closer. My first time eating fish with a fork. Two bites in, it fell in that groove along the table. Never saw it again.",
+    "Look closer. My first time eating fish with a fork. Two bites in, it fell in that groove along the table. Never saw it again.", // source revised
+    pending,
+    pending,
+    pending,
+    pending,
+    pending,
     "It’s a fork, face down. The tips printed as a row of black dots. In ours all that’s left is half the handle.",
     "If you’re worried they’ll say she fooled the paper with potatoes, put this page up beside it.",
     "Two things four months apart in the paper. How did they turn into one in my hands?",
@@ -324,8 +350,8 @@ export default {
     "They can crouch down.",
     "I could still do that last week. Put a handle on the edge of the table so I can pull myself back up.",
     "I’ll need it back by eight that morning. My little place opens at nine. The first table’s booked already.",
-    "You’re really opening a place? Know anyone who’ll come and peel potatoes for you at daybreak?",
-    "I know a man who sold a boat yesterday. I hear he could still crouch down last week.",
+    "You’re really opening a place? Know anyone who’ll come and peel potatoes for you at daybreak?", // source revised
+    "I know a man who sold a boat yesterday. I hear he could still crouch down last week.", // source revised
     "All right, I’ll write out the loan slip. Have you two picked a name yet?",
     "Let’s use that headline from the paper. The three of us made money with it once.",
     "Oh, tell the carpenter to make that groove a little shallower. I’ve spent half my life looking for a fork.",
@@ -337,6 +363,8 @@ export default {
     "Here she ate the last one. After cleaning up she’d sit right there, holding her answer behind her teeth till she’d finished chewing.",
     "I’d think we’d talked for an hour. Looking back, I spent most of it waiting for her to chew.",
     "Here, the first one. Little hole just there. Quick, take it before the jam drips through.",
+    pending,
+    pending,
     "Uncle, was there something else you were going to tell me?",
     "You eat. I’ll smooth the book out for your picture.",
     "That announcement’s for the drivers to go back to their cars. We’ve got a while yet before we dock.",

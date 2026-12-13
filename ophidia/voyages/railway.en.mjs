@@ -1,3 +1,6 @@
+// Inactive draft. Preserve previous lines in place and reserve new slots until translation.
+const pending = '…';
+
 export default {
   opening: [
     "I’ll give you six coins for the use of your left elbow.",
@@ -5,6 +8,7 @@ export default {
     "I’d like your elbow to move out. Lift a corner of your bag and see what else you’re holding down with it.",
     "Oh! Was that your chin digging into me? Did I hurt you?",
     "I’ll live. I brought thirty-six frames today, but only one chin. Any further and I’d have had to give up fitting glasses.",
+    pending,
     "I did bring two elbows, but it takes both to mend an umbrella. Which table did the association rent you?",
     "The one under your elbow. Six coins if you’ll take that elbow home and see that it stays there on Tuesdays.",
   ],
@@ -14,7 +18,7 @@ export default {
     "That was the deposit. I get it all back at the end of winter. Rent’s extra. Twelve a month.",
     "Well, there you are. I’ve saved you twelve on the first month’s rent alone.",
     "Think what you’d save me on groceries if I gave up dinner. Three people are due to collect their umbrellas today. Will you tell them?",
-    "Gladly. You’ve met a spectacled cobra who loves to coil round elbows. If they doubt it, I’ll come out and give them a good look.",
+    "Gladly. You’ve met a spectacled cobra who loves to coil round elbows. If they doubt it, I’ll come out and give them a good look.", // source revised
     "There’s a whole carriage waiting behind you. I’ve yet to hand over the first table and you’re already talking about a transfer?",
   ],
   counter: [
@@ -27,13 +31,13 @@ export default {
     "May I have mine back? It took me ages to get it flat, and the minute you picked it up it curled again.",
   ],
   twoMouths: [
-    "Have you been here since you got on? I saw you slip a signed form under those books and thought mine must be the next table.",
+    "Have you been here since you got on? I saw you slip a signed form under those books and thought mine must be the next table.", // source revised
     "Then how did you come to be sitting opposite me?",
     "I checked my form. It said ‘window’. I thought, once the customers arrive, the lady in the hat will have to let me have the window.",
     "Open the window. Someone on the platform hands in an umbrella. Someone in the aisle hands over their glasses. Worked all last winter.",
-    "Perhaps you saw a beautiful snake and couldn’t bear to leave. A little further down, the form tells you how to find your table.",
+    "Perhaps you saw a beautiful snake and couldn’t bear to leave. A little further down, the form tells you how to find your table.", // source revised
     "Let’s swap forms and follow the directions. If we find two tables, I’ll apologise to your left elbow.",
-    "I haven’t got one. You may apologise to me.",
+    "I haven’t got one. You may apologise to me.", // source revised
     "Tuck that pen behind your ear and bring the two books and the flask, would you? I’ll feel safer if you come with both hands full.",
   ],
   exchange: [
@@ -50,7 +54,7 @@ export default {
     "‘Walk up the aisle from the rear to the middle door. Last pair of facing benches on the left, aisle end of the table between them.’",
     "Mine says, ‘With your back to the middle door, face the rear. First window on the right, window end of the table.’",
     "Hang on. With your back to the door, your right is the side I’ve got my hand up on, isn’t it?",
-    "Yes. If I had hands, I’d be waving back with my right one.",
+    "Yes. If I had hands, I’d be waving back with my right one.", // source revised
   ],
   greenBook: [
     "Here I am. You with the books, would you put them on the table I’ve found, by the window? Hang on to the flask a little longer.",
@@ -79,7 +83,12 @@ export default {
   ears: [
     "My first appointment’s a watchmaker. From afar he looks perfectly level. Up close, his left ear’s this much higher than his right.",
     "If the tilt of your hat’s anything to go by, the minute he looks down at a watch his glasses will slide down his nose.",
-    "So I have to make him a crooked pair to sit straight. One fitting, one bend of the arm. How many Tuesdays do you make that?",
+    "So I have to make him a crooked pair to sit straight. One fitting, one bend of the arm. How many Tuesdays do you make that?", // source revised
+    pending,
+    pending,
+    pending,
+    pending,
+    pending,
     "I stamped both forms ‘worktable’. I made them out from last year’s plan. There are two arrows here, one at each end.",
     "I’ll gladly sign for the arrows. Before I sign for a table, I want the piece of string I tied the knots in myself.",
   ],
@@ -123,14 +132,17 @@ export default {
   otherHalf: [
     "What if I lay the string down the middle, draw a line along it, and you sit facing each other, half each…",
     "Fine. Your diagram says draw across the string, so we turn it sideways. From my side to hers… the second knot’s over her tail.",
-    "Draw up a timetable, too. While I grind lenses, she holds her umbrella up. While she threads a needle, I keep the lenses in my mouth.",
+    "Draw up a timetable, too. While I grind lenses, she holds her umbrella up. While she threads a needle, I keep the lenses in my mouth.", // source revised
     "You’d need a new stamp for ‘from opening to closing’. If I left my little scissors on the table, she’d have to mind them all morning.",
     "Forget I spoke. I’ll amend the old plan when I get back. Keep both arrows, put a circle in the middle for one worktable.",
     "Whose form gets the circle, then? Wait. This form I’m holding is the one you slipped under the green book, isn’t it?",
   ],
   perforation: [
     "Yes. All this time and you’ve never unfolded it. Thumb on the perforations, fold the bottom half down.",
-    "You signed the bottom half, ‘Present in person’. The space for a signature under ‘Worktable inspected and accepted’ is blank.",
+    "You signed the bottom half, ‘Present in person’. The space for a signature under ‘Worktable inspected and accepted’ is blank.", // source revised
+    pending,
+    pending,
+    pending,
     "Once you sign the top half, I tear it off and paste it in the register. So far all I’ve got on your page is a sheet of blotting paper.",
     "If I’d already claimed the table, I’d have simply asked you to lift your arm. Do you think I’m always this generous?",
     "Lend me your pen. Suppose I sign first?",
@@ -154,13 +166,17 @@ export default {
     "Haven’t you missed one? There’s a free table right here.",
     "I must check every form in this carriage. If two of the first four were also given the same table, they get to pick before you.",
     "I did hear a tinker and a bookbinder in the aisle just now, each very politely inviting the other to put their tools away.",
-    "Fifth… I know you. The woman ahead of me had a yellow umbrella. She turned round and asked why I was tugging at her sleeve.",
+    "Fifth… I know you. The woman ahead of me had a yellow umbrella. She turned round and asked why I was tugging at her sleeve.", // source revised
+    pending,
+    pending,
     "Oh, that was you! I’d gone quite a way when I felt another tug. A broken rib had caught my sleeve on the inside of the umbrella.",
     "You said you’d have to find a good umbrella mender when you got home.",
     "I did. She promised me a new rib this morning. You’re trying to pay her six coins to go back on her word.",
   ],
   theSix: [
     "Six, all here. Just nod and the steward will count out eighteen more from your envelope. Twenty-four, every last one.",
+    pending,
+    pending,
     "I leaned on your chin a bit and you offered me six. Would you have offered five if I’d leaned a little less?",
     "I’d happily give you five. If your only complaint is that I’m offering too much, we’ll have a very easy morning.",
     "Let’s hear from the keeper of the purse. I get eighteen back, six stay in the envelope. Where do you take those six after market?",
@@ -191,6 +207,7 @@ export default {
   purse: [
     "So I sell you an elbow, then I have to dip into my own envelope for the six coins to pay your bill.",
     "The credit’s for next month. Today’s six come out of my pocket. Just last week I paid to have the big glasses outside my shop rehung.",
+    pending,
     "The ones above the watchmaker’s? When the wind blows the whole street can hear them blink.",
     "Those very ones. It blew all night. This morning one eye was in the bakery. I’d be delighted to pay you next month if you can wait.",
     "You should hear the last line too. ‘The outgoing holder may not apply for another stall this season.’ Even if you change trades.",
@@ -217,7 +234,7 @@ export default {
     "Please cross out ‘Accepted’ on my form. Write ‘Transfer’ and I’ll sign underneath.",
     "Mender signs over table, takes eighteen back plus twelve from optician, counted here. Optician takes over, six off next month’s rent.",
     "Thirty in all. That’s right. I sign here. There, your turn.",
-    "Signed. Tear along the perforations and leave me the bottom half. I’ll use it to mark my place at ‘no credit under any circumstances’.",
+    "Signed. Tear along the perforations and leave me the bottom half. I’ll use it to mark my place at ‘no credit under any circumstances’.", // source revised
     "There’s still the first month’s rent.",
     "I was hoping we could come to an arrangement. Eight today, the other four as soon as I fit another pair of glasses.",
     "Thank you for your many years of custom. It has long been our policy…",
@@ -243,7 +260,7 @@ export default {
     "A little slower, please. Let me slip this sheet of paper into the register. Right, listen.",
     "‘By the measure, the areas granted for sole use on the two forms coincide exactly. Neither party signed for the table.’ Better?",
     "Yes. I’d like a copy, please.",
-    "So would I. If number five gets it in writing, why should number six go home empty-handed?",
+    "So would I. If number five gets it in writing, why should number six go home empty-handed?", // source revised
     "Twenty-four on deposit each, sealed till Thursday. Neither of you can open today. I’ll shut the window. Say your hellos while you can.",
   ],
   stillWaiting: [
@@ -253,5 +270,8 @@ export default {
     "Lift your hand a little as you pull it through. That rib will catch your left sleeve.",
     "Wait for me. The watchmaker’s gone too. He held up his watch to me. I couldn’t see what time he was pointing to.",
     "Come over here. You’d know him from behind, wouldn’t you? I’ll go down with you and help you look.",
+    pending,
+    pending,
+    pending,
   ],
 };
