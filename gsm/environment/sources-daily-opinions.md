@@ -57,26 +57,60 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-13 18:17:34（北京时间）
+采集时间：2026-12-14 18:59:52（北京时间）
 
 ### 讨论 1
 
-1. **发言者 1**：A juvenile Wagler's Pit Viper \(Tropidolaemus wagleri\) spotted moving about on the walkway railing at Windsor Nature Park, Singapore on 1 Feb 2026. Venomous, so I stayed alert. But this one appeared more curious than threatening over the attention it was getting from passerbys.  
-   On iNaturalist \[ \[链接隐去\] \].  
+1. **发言者 1**：Watching from the water.  
+   An American Alligator rests among the aquatic vegetation at Cullinan Park. Its dark, textured scales provide excellent camouflage, while the positioning of its eyes, ears and nostrils allows it to remain largely submerged.  
+   📍 Cullinan Park, Sugar Land, TX  
+   📸 Sony α7R VI \+ FE 600mm GM \+ 1.4× TC  
    \[图片或视频省略，未读取画面\]
 
-2. **发言者 2**（回复第 1 条）：发言者 1 what a beauty\!
-
-3. **发言者 3**（回复第 1 条）：That juvenile pit viper has such striking patterning against the railing.
-
-4. **发言者 4**（回复第 1 条）：发言者 1 Is it native to the area, or escaped from some zoo ?
-
-5. **发言者 1**（回复第 3 条）：发言者 3 It is an ambush predator, waiting for prey to pass by, so it usually stays still and uses its patterning for camouflaged.
-
-6. **发言者 5**（回复第 1 条）：发言者 1   
-   Cute 🐍
-
 ### 讨论 2
+
+RSS 摘要。
+
+1. **发言者 1**：Florida Man Faces 57 Charges For Illegal Possession of Protected and Venomous Reptiles  
+     
+   Florida Fish and Wildlife Conservation Commission investigators charged David Eric Lewis, 55, with six felony counts of selling a venomous reptile, five felony counts of unlawful use of a two-way communication device, and 46 misdemeanors.
+
+### 讨论 3
+
+1. **发言者 1**：Student discovers new snake species in a 55-year-old museum collection.  
+   In 1972, a herpetologist called the mysterious garter snake ‘taxonomically puzzling.’  
+   \[链接隐去\] 发言者 1 museums snakes herpetology  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 4
+
+1. **发言者 1**：Whenever I see these tiny baby geckos I start feeling all parental.  They look so alone in the world.  
+   \[图片或视频省略，未读取画面\]
+
+2. **发言者 2**（回复第 1 条）：发言者 1 So cute\!
+
+### 讨论 5
+
+1. **发言者 1**：News: 🦎 Over 1,000 reptile species depend entirely on rocky habitats, yet rock crushing machines in Australia can obliterate boulderfields at one hectare per hour. Rock-dwellers are 51% more likely to be critically endangered. Protect them now\!  ⛔️ \[某参与者\] Boycott4Wildlife Reptiles  
+   \[链接隐去\]
+
+### 讨论 6
+
+RSS 摘要。
+
+1. **发言者 1**：New Venomous Snake Species Discovered in China’s Hengduan Mountains  
+     
+   The discovery of the Shambhala Plateau Viper adds to the known diversity of pit vipers inhabiting the Hengduan Mountains, a globally recognized biodiversity hotspot in southwestern China.
+
+### 讨论 7
+
+1. **发言者 1**：Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’ \[链接隐去\]
+
+### 讨论 8
+
+1. **发言者 1**：I keep leopard geckos and want to move one into a larger enclosure. The stackable 110-gallon black terrarium caught my eye, and I was reading through unipaws 110 Gallon Reptile Tank Review: Stackable Black Terrarium to figure out whether the stacked design actually works for a terrestrial species. What I can't get comfortable with is ventilation. With tanks stacked, airflow seems limited, and I worry the bottom unit traps humidity and stale air. I also need room for a proper heat gradient and deep substrate for digging, and I'm not sure the 110-gallon footprint gives enough floor area compared to its height. Has anyone here used stackable terrariums like this for leopard geckos, and did ventilation or humidity end up being an issue?
+
+### 讨论 9
 
 1. **发言者 1**：FotoVorschlag 📷  
    'Quadratisch''  
@@ -85,69 +119,31 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 2. **发言者 2**（回复第 1 条）：发言者 1 😂
 
-3. **发言者 3**（回复第 1 条）：发言者 1   
+3. **发言者 3**（回复第 1 条）：发言者 1 😃🤗
+
+4. **发言者 4**（回复第 1 条）：发言者 1   
    Jaaaaa🤣 🐊
 
-4. **发言者 4**（回复第 1 条）：发言者 1 cool\!\!\!\! Auch Dein Kommentar ist witzig\!
+5. **发言者 5**（回复第 1 条）：发言者 1 cool\!\!\!\! Auch Dein Kommentar ist witzig\!
 
-5. **发言者 5**（回复第 1 条）：发言者 1   
+6. **发言者 6**（回复第 1 条）：发言者 1   
    Huch. 🤢🤢🤢
-
-### 讨论 3
-
-RSS 摘要。
-
-1. **发言者 1**：Florida Man Faces 57 Charges For Illegal Possession of Protected and Venomous Reptiles  
-     
-   Florida Fish and Wildlife Conservation Commission investigators charged David Eric Lewis, 55, with six felony counts of selling a venomous reptile, five felony counts of unlawful use of a two-way communication device, and 46 misdemeanors.
-
-### 讨论 4
-
-1. **发言者 1**：why are you doing that gecko  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 5
-
-1. **发言者 1**：Big-eyed Krokosua Squeaking Frogs 🐸 make a shrieking sound 🔊 when frightened. They're critically endangered in Ghana WestAfrica due to palmoil deforestation. Help them survive herpetology BoycottPalmOil 🌴🪔☠️⛔️ Boycott4Wildlife  
-   \[链接隐去\]
-
-### 讨论 6
-
-1. **发言者 1**：Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’ \[链接隐去\]
-
-### 讨论 7
-
-1. **发言者 1**：News: 🦎 Over 1,000 reptile species depend entirely on rocky habitats, yet rock crushing machines in Australia can obliterate boulderfields at one hectare per hour. Rock-dwellers are 51% more likely to be critically endangered. Protect them now\!  ⛔️ \[某参与者\] Boycott4Wildlife Reptiles  
-   \[链接隐去\]
-
-### 讨论 8
-
-RSS 摘要。
-
-1. **发言者 1**：New Venomous Snake Species Discovered in China’s Hengduan Mountains  
-     
-   The discovery of the Shambhala Plateau Viper adds to the known diversity of pit vipers inhabiting the Hengduan Mountains, a globally recognized biodiversity hotspot in southwestern China.
-
-### 讨论 9
-
-1. **发言者 1**：Agama atra.  
-   One of my favourite shots.  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：💜💜💜
 
 ### 讨论 10
 
-1. **发言者 1**：Small woods Anole at the zoo  
+1. **发言者 1**：Ameiva ameiva es un lagarto veloz que persigue a sus presas, caza persiguiendo a sus presas, que incluyen a anfibios, insectos, arañas, caracoles y otros reptiles, como lagartos y anfisbenas. 📷Franck Gueff reptiles  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 11
 
-1. **发言者 1**：I keep leopard geckos and want to move one into a larger enclosure. The stackable 110-gallon black terrarium caught my eye, and I was reading through unipaws 110 Gallon Reptile Tank Review: Stackable Black Terrarium to figure out whether the stacked design actually works for a terrestrial species. What I can't get comfortable with is ventilation. With tanks stacked, airflow seems limited, and I worry the bottom unit traps humidity and stale air. I also need room for a proper heat gradient and deep substrate for digging, and I'm not sure the 110-gallon footprint gives enough floor area compared to its height. Has anyone here used stackable terrariums like this for leopard geckos, and did ventilation or humidity end up being an issue?
+1. **发言者 1**：DIY Reptile Heat Lamp Setup: Safety Tips  
+   Set up a reptile heat lamp the safe way with practical tips and tricks.  
+   URL: \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 12
 
-1. **发言者 1**：Ameiva ameiva es un lagarto veloz que persigue a sus presas, caza persiguiendo a sus presas, que incluyen a anfibios, insectos, arañas, caracoles y otros reptiles, como lagartos y anfisbenas. 📷Franck Gueff reptiles  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**：Make a Hibernaculum With Froglife  
+   \[链接隐去\]
 
 <!-- samples:end -->
