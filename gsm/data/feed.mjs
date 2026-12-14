@@ -1,5 +1,26 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-0f1436ac9e8613f9": {
+    "handle": "guest-0f1436ac9e8613f9",
+    "name": "小椰8878",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-0f1436ac9e8613f9.webp?v=3a99410baa47",
+    "color": "sage"
+  },
+  "guest-a81d6d218483ca5a": {
+    "handle": "guest-a81d6d218483ca5a",
+    "name": "小青3061",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-a81d6d218483ca5a.webp?v=05a84418ff61",
+    "color": "sage"
+  },
+  "moss9": {
+    "handle": "moss9",
+    "name": "阿苔",
+    "bio": "水滴也值得看一会儿。",
+    "avatarImage": "/gsm/assets/avatars/moss9.webp?v=fc1a392905b0",
+    "color": "sand"
+  },
   "guest-282f8c5b67247771": {
     "handle": "guest-282f8c5b67247771",
     "name": "毛豆6329",
@@ -300,13 +321,6 @@ export const profiles = {
     "bio": "",
     "avatarImage": "/gsm/assets/avatars/guest-ef0f386fa6f39128.webp?v=05a84418ff61",
     "color": "rose"
-  },
-  "moss9": {
-    "handle": "moss9",
-    "name": "阿苔",
-    "bio": "水滴也值得看一会儿。",
-    "avatarImage": "/gsm/assets/avatars/moss9.webp?v=fc1a392905b0",
-    "color": "sand"
   },
   "guest-7a27aec8b6b5b1b3": {
     "handle": "guest-7a27aec8b6b5b1b3",
@@ -884,6 +898,108 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261214090146-8a7b775f-7314083cfa44",
+    "date": "2026-12-14T13:34:16.402+08:00",
+    "createdAt": 1797226456402,
+    "author": "guest-0f1436ac9e8613f9",
+    "likes": 4,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "给我拍的那几张里，我最喜欢的那张糊得只剩半个脑袋。清楚的那几张都是我趴着等虫，糊的那张我扑到了。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "给我拍的那几张里，我最喜欢的那张糊得只剩半个脑袋。清楚的那几张都是我趴着等虫，糊的那张我扑到了。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "给我拍的那几张里，我最喜欢的那张糊得只剩半个脑袋。清楚的那几张都是我趴着等虫，糊的那张我扑到了。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261214090146-8a7b775f-0bb652de523f",
+    "date": "2026-12-14T11:17:34.583+08:00",
+    "createdAt": 1797218254583,
+    "author": "guest-a81d6d218483ca5a",
+    "likes": 12,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "看到一则保护克罗科苏阿尖叫蛙的倡议。里头说，这种蛙长着一双大眼睛 v(●_●)v~ 一受惊就会尖叫。V(O_O)V~!\n\n西非加纳的林子里就有这种蛙，已经极危了。倡议里说，有人为种油棕砍掉了它们住的林子。\n\n帮它们活下去啊！v(;_;)V~ 为了野生动物，抵制棕榈油！V(¬_¬)V~"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "看到一则保护克罗科苏阿尖叫蛙的倡议。里头说，这种蛙长着一双大眼睛 v(●_●)v~ 一受惊就会尖叫。V(O_O)V~!\n\n西非加纳的林子里就有这种蛙，已经极危了。倡议里说，有人为种油棕砍掉了它们住的林子。\n\n帮它们活下去啊！v(;_;)V~ 为了野生动物，抵制棕榈油！V(¬_¬)V~"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "看到一则保护克罗科苏阿尖叫蛙的倡议。里头说，这种蛙长着一双大眼睛 v(●_●)v~ 一受惊就会尖叫。V(O_O)V~!\n\n西非加纳的林子里就有这种蛙，已经极危了。倡议里说，有人为种油棕砍掉了它们住的林子。\n\n帮它们活下去啊！v(;_;)V~ 为了野生动物，抵制棕榈油！V(¬_¬)V~"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261214090146-8a7b775f-1e9ffc8b5599",
+    "date": "2026-12-13T23:15:57.568+08:00",
+    "createdAt": 1797174957568,
+    "author": "moss9",
+    "likes": 16,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我都等半天了，这两滴水到底还并不并啊？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261214090146-8a7b775f-1e9ffc8b5599/media/two-drops.webp",
+          "alt": "从苔面向上看，一大一小两滴水紧挨着悬在绿叶边缘。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我都等半天了，这两滴水到底还并不并啊？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261214090146-8a7b775f-1e9ffc8b5599/media/two-drops.webp",
+          "alt": "从苔面向上看，一大一小两滴水紧挨着悬在绿叶边缘。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我都等半天了，这两滴水到底还并不并啊？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261214090146-8a7b775f-1e9ffc8b5599/media/two-drops.webp",
+          "alt": "从苔面向上看，一大一小两滴水紧挨着悬在绿叶边缘。",
+          "width": 1152,
+          "height": 864
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261213090347-b963b0b5-05",
     "date": "2026-12-13T16:58:10.259+08:00",

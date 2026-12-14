@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261214090146-8a7b775f",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "1e34fe6018d7cd356efc364ba4d2d3ca996b37af6454c1cc5205c576f4cd2c9a",
+      "planDigest": "25a89e984f5413a919d8a0c3a8a16768b50c07eb2668b41b14be96e1e7911e9a",
+      "posts": [
+        {
+          "id": "gsm-20261214090146-8a7b775f-1e9ffc8b5599",
+          "author": "moss9",
+          "createdAt": "2026-12-13T15:15:57.568Z",
+          "replyTo": null,
+          "text": "我都等半天了，这两滴水到底还并不并啊？",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261214090146-8a7b775f-1e9ffc8b5599/media/two-drops.webp",
+              "alt": "从苔面向上看，一大一小两滴水紧挨着悬在绿叶边缘。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-14T09:06:33.055Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "1e34fe6018d7cd356efc364ba4d2d3ca996b37af6454c1cc5205c576f4cd2c9a",
+      "planDigest": "25a89e984f5413a919d8a0c3a8a16768b50c07eb2668b41b14be96e1e7911e9a",
+      "posts": [
+        {
+          "id": "gsm-20261214090146-8a7b775f-1e9ffc8b5599",
+          "author": "moss9",
+          "createdAt": "2026-12-13T15:15:57.568Z",
+          "replyTo": null,
+          "text": "我都等半天了，这两滴水到底还并不并啊？",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261214090146-8a7b775f-1e9ffc8b5599/media/two-drops.webp",
+              "alt": "从苔面向上看，一大一小两滴水紧挨着悬在绿叶边缘。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-14T09:06:33.222Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "1e34fe6018d7cd356efc364ba4d2d3ca996b37af6454c1cc5205c576f4cd2c9a",
+      "planDigest": "25a89e984f5413a919d8a0c3a8a16768b50c07eb2668b41b14be96e1e7911e9a",
+      "posts": [
+        {
+          "id": "gsm-20261214090146-8a7b775f-1e9ffc8b5599",
+          "author": "moss9",
+          "createdAt": "2026-12-13T15:15:57.568Z",
+          "replyTo": null,
+          "text": "我都等半天了，这两滴水到底还并不并啊？",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261214090146-8a7b775f-1e9ffc8b5599/media/two-drops.webp",
+              "alt": "从苔面向上看，一大一小两滴水紧挨着悬在绿叶边缘。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261214090146-8a7b775f-0bb652de523f",
+          "author": "guest-a81d6d218483ca5a",
+          "guest": {
+            "name": "小青3061"
+          },
+          "createdAt": "2026-12-14T03:17:34.583Z",
+          "replyTo": null,
+          "text": "网上有个保护野生动物的倡议，说克罗科苏阿尖叫蛙长着一双大眼睛，一受惊就会发出尖叫。V(O_O)V~!\n\n按帖里的说法，这种蛙生活在西非的加纳。为了生产棕榈油，当地的森林遭到砍伐，这些蛙已经极度濒危。发帖的人在喊：“帮它们活下去！为了野生动物，抵制棕榈油！” V(¬_¬)V~",
+          "likes": 12,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-14T09:07:10.557Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "1e34fe6018d7cd356efc364ba4d2d3ca996b37af6454c1cc5205c576f4cd2c9a",
+      "planDigest": "25a89e984f5413a919d8a0c3a8a16768b50c07eb2668b41b14be96e1e7911e9a",
+      "posts": [
+        {
+          "id": "gsm-20261214090146-8a7b775f-1e9ffc8b5599",
+          "author": "moss9",
+          "createdAt": "2026-12-13T15:15:57.568Z",
+          "replyTo": null,
+          "text": "我都等半天了，这两滴水到底还并不并啊？",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261214090146-8a7b775f-1e9ffc8b5599/media/two-drops.webp",
+              "alt": "从苔面向上看，一大一小两滴水紧挨着悬在绿叶边缘。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261214090146-8a7b775f-0bb652de523f",
+          "author": "guest-a81d6d218483ca5a",
+          "guest": {
+            "name": "小青3061"
+          },
+          "createdAt": "2026-12-14T03:17:34.583Z",
+          "replyTo": null,
+          "text": "克罗科苏阿尖叫蛙，眼睛这么大 v(●_●)v~ 看到一则保护它们的倡议，说它们一受惊就会尖叫。V(O_O)V~!\n\n西非加纳的林子里就有这种蛙，已经极危了。倡议里说，有人为种油棕砍掉了它们住的林子。\n\n帮它们活下去啊！v(;_;)V~ 为了野生动物，抵制棕榈油！V(¬_¬)V~",
+          "likes": 12,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-14T09:07:10.685Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "1e34fe6018d7cd356efc364ba4d2d3ca996b37af6454c1cc5205c576f4cd2c9a",
+      "planDigest": "25a89e984f5413a919d8a0c3a8a16768b50c07eb2668b41b14be96e1e7911e9a",
+      "posts": [
+        {
+          "id": "gsm-20261214090146-8a7b775f-1e9ffc8b5599",
+          "author": "moss9",
+          "createdAt": "2026-12-13T15:15:57.568Z",
+          "replyTo": null,
+          "text": "我都等半天了，这两滴水到底还并不并啊？",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261214090146-8a7b775f-1e9ffc8b5599/media/two-drops.webp",
+              "alt": "从苔面向上看，一大一小两滴水紧挨着悬在绿叶边缘。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261214090146-8a7b775f-0bb652de523f",
+          "author": "guest-a81d6d218483ca5a",
+          "guest": {
+            "name": "小青3061"
+          },
+          "createdAt": "2026-12-14T03:17:34.583Z",
+          "replyTo": null,
+          "text": "克罗科苏阿尖叫蛙，眼睛这么大 v(●_●)v~ 看到一则保护它们的倡议，说它们一受惊就会尖叫。V(O_O)V~!\n\n西非加纳的林子里就有这种蛙，已经极危了。倡议里说，有人为种油棕砍掉了它们住的林子。\n\n帮它们活下去啊！v(;_;)V~ 为了野生动物，抵制棕榈油！V(¬_¬)V~",
+          "likes": 12,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261214090146-8a7b775f-7314083cfa44",
+          "author": "guest-0f1436ac9e8613f9",
+          "guest": {
+            "name": "小椰8878"
+          },
+          "createdAt": "2026-12-14T05:34:16.402Z",
+          "replyTo": null,
+          "text": "我最喜欢的那张照片糊得只剩半个脑袋。清楚的那几张都是我趴着等虫，糊的那张我扑到了。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-14T09:07:57.389Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "1e34fe6018d7cd356efc364ba4d2d3ca996b37af6454c1cc5205c576f4cd2c9a",
+      "planDigest": "25a89e984f5413a919d8a0c3a8a16768b50c07eb2668b41b14be96e1e7911e9a",
+      "posts": [
+        {
+          "id": "gsm-20261214090146-8a7b775f-1e9ffc8b5599",
+          "author": "moss9",
+          "createdAt": "2026-12-13T15:15:57.568Z",
+          "replyTo": null,
+          "text": "我都等半天了，这两滴水到底还并不并啊？",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261214090146-8a7b775f-1e9ffc8b5599/media/two-drops.webp",
+              "alt": "从苔面向上看，一大一小两滴水紧挨着悬在绿叶边缘。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261214090146-8a7b775f-0bb652de523f",
+          "author": "guest-a81d6d218483ca5a",
+          "guest": {
+            "name": "小青3061"
+          },
+          "createdAt": "2026-12-14T03:17:34.583Z",
+          "replyTo": null,
+          "text": "克罗科苏阿尖叫蛙，眼睛这么大 v(●_●)v~ 看到一则保护它们的倡议，说它们一受惊就会尖叫。V(O_O)V~!\n\n西非加纳的林子里就有这种蛙，已经极危了。倡议里说，有人为种油棕砍掉了它们住的林子。\n\n帮它们活下去啊！v(;_;)V~ 为了野生动物，抵制棕榈油！V(¬_¬)V~",
+          "likes": 12,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261214090146-8a7b775f-7314083cfa44",
+          "author": "guest-0f1436ac9e8613f9",
+          "guest": {
+            "name": "小椰8878"
+          },
+          "createdAt": "2026-12-14T05:34:16.402Z",
+          "replyTo": null,
+          "text": "我最喜欢的那张照片糊得只剩半个脑袋。清楚的那几张都是我趴着等虫，糊的那张我扑到了。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-14T09:07:57.600Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "1e34fe6018d7cd356efc364ba4d2d3ca996b37af6454c1cc5205c576f4cd2c9a",
+      "planDigest": "25a89e984f5413a919d8a0c3a8a16768b50c07eb2668b41b14be96e1e7911e9a",
+      "posts": [
+        {
+          "id": "gsm-20261214090146-8a7b775f-1e9ffc8b5599",
+          "author": "moss9",
+          "createdAt": "2026-12-13T15:15:57.568Z",
+          "replyTo": null,
+          "text": "我都等半天了，这两滴水到底还并不并啊？",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261214090146-8a7b775f-1e9ffc8b5599/media/two-drops.webp",
+              "alt": "从苔面向上看，一大一小两滴水紧挨着悬在绿叶边缘。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261214090146-8a7b775f-0bb652de523f",
+          "author": "guest-a81d6d218483ca5a",
+          "guest": {
+            "name": "小青3061"
+          },
+          "createdAt": "2026-12-14T03:17:34.583Z",
+          "replyTo": null,
+          "text": "看到一则保护克罗科苏阿尖叫蛙的倡议。里头说，这种蛙长着一双大眼睛 v(●_●)v~ 一受惊就会尖叫。V(O_O)V~!\n\n西非加纳的林子里就有这种蛙，已经极危了。倡议里说，有人为种油棕砍掉了它们住的林子。\n\n帮它们活下去啊！v(;_;)V~ 为了野生动物，抵制棕榈油！V(¬_¬)V~",
+          "likes": 12,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261214090146-8a7b775f-7314083cfa44",
+          "author": "guest-0f1436ac9e8613f9",
+          "guest": {
+            "name": "小椰8878"
+          },
+          "createdAt": "2026-12-14T05:34:16.402Z",
+          "replyTo": null,
+          "text": "我最喜欢的那张照片糊得只剩半个脑袋。清楚的那几张都是我趴着等虫，糊的那张我扑到了。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-14T09:08:38.391Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "1e34fe6018d7cd356efc364ba4d2d3ca996b37af6454c1cc5205c576f4cd2c9a",
+      "planDigest": "25a89e984f5413a919d8a0c3a8a16768b50c07eb2668b41b14be96e1e7911e9a",
+      "posts": [
+        {
+          "id": "gsm-20261214090146-8a7b775f-1e9ffc8b5599",
+          "author": "moss9",
+          "createdAt": "2026-12-13T15:15:57.568Z",
+          "replyTo": null,
+          "text": "我都等半天了，这两滴水到底还并不并啊？",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261214090146-8a7b775f-1e9ffc8b5599/media/two-drops.webp",
+              "alt": "从苔面向上看，一大一小两滴水紧挨着悬在绿叶边缘。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261214090146-8a7b775f-0bb652de523f",
+          "author": "guest-a81d6d218483ca5a",
+          "guest": {
+            "name": "小青3061"
+          },
+          "createdAt": "2026-12-14T03:17:34.583Z",
+          "replyTo": null,
+          "text": "看到一则保护克罗科苏阿尖叫蛙的倡议。里头说，这种蛙长着一双大眼睛 v(●_●)v~ 一受惊就会尖叫。V(O_O)V~!\n\n西非加纳的林子里就有这种蛙，已经极危了。倡议里说，有人为种油棕砍掉了它们住的林子。\n\n帮它们活下去啊！v(;_;)V~ 为了野生动物，抵制棕榈油！V(¬_¬)V~",
+          "likes": 12,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261214090146-8a7b775f-7314083cfa44",
+          "author": "guest-0f1436ac9e8613f9",
+          "guest": {
+            "name": "小椰8878"
+          },
+          "createdAt": "2026-12-14T05:34:16.402Z",
+          "replyTo": null,
+          "text": "给我拍的那几张里，我最喜欢的那张糊得只剩半个脑袋。清楚的那几张都是我趴着等虫，糊的那张我扑到了。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-14T09:08:38.525Z"
+    }
+  ]
+}
