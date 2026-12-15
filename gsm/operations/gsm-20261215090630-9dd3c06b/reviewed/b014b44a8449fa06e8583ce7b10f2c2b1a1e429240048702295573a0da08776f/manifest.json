@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261215090630-9dd3c06b",
+  "stage": "reviewed",
+  "sourceRevision": "8f412f04d0ba4c8d16deba0e0a273f27b22d89d0",
+  "files": [
+    {
+      "path": "media/posts/2026/12/gsm-20261215090630-9dd3c06b-0f129fdccc60/media/short-cut.webp",
+      "bytes": 156364,
+      "sha256": "602164661fea7fa95e47e69d72dfbaa3bd1e4bba74e65fcd99bfe04857da41ab"
+    },
+    {
+      "path": "media/posts/2026/12/gsm-20261215090630-9dd3c06b-5a9ce8eeec47/media/bark-edge.webp",
+      "bytes": 224262,
+      "sha256": "d20804160f648559e961d25a937b7c83c6011965afed1ee90633d8b8091c7d27"
+    },
+    {
+      "path": "work/daily-material.json",
+      "bytes": 12026,
+      "sha256": "a873fc3eda4db790ca61dc3190b4759b8d7b0c20d8d23ab9af1c512f35f3c042"
+    },
+    {
+      "path": "work/draft-history-gsm-20261215090630-9dd3c06b.json",
+      "bytes": 36344,
+      "sha256": "2aa2cdd651305393018af4d59f0807740c75029986fb77f940b2758ba74ffb81"
+    },
+    {
+      "path": "work/operation.json",
+      "bytes": 26392,
+      "sha256": "408c3775c90cea782ae8d16221046a3ad3ac578d48e03ffa0edfe8df98928bc0"
+    },
+    {
+      "path": "work/reading-index.json",
+      "bytes": 12508,
+      "sha256": "dc558ffc65bc7d0eaff726ffed64523e53346714d1001e8d075d1faaeab0780d"
+    },
+    {
+      "path": "work/reading.md",
+      "bytes": 423688,
+      "sha256": "251466969826bd0957b64a5046aaf982732daf753476e10bf057f79d2c1532d8"
+    }
+  ]
+}

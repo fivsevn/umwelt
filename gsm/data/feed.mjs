@@ -1,5 +1,47 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-e5f4f328750eb83c": {
+    "handle": "guest-e5f4f328750eb83c",
+    "name": "8588林檎",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-e5f4f328750eb83c.webp?v=8ba191455bd7",
+    "color": "sand"
+  },
+  "guest-aa4f64226fb84b01": {
+    "handle": "guest-aa4f64226fb84b01",
+    "name": "YY8739",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-aa4f64226fb84b01.webp?v=3a99410baa47",
+    "color": "rose"
+  },
+  "nearthermo": {
+    "handle": "nearthermo",
+    "name": "温度计旁边",
+    "bio": "挪一点，舒服多了。",
+    "avatarImage": "/gsm/assets/avatars/nearthermo.webp?v=f536a852bd2b",
+    "color": "sand"
+  },
+  "guest-23db9fa553a3b6f8": {
+    "handle": "guest-23db9fa553a3b6f8",
+    "name": "1578mika",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-23db9fa553a3b6f8.webp?v=8ba191455bd7",
+    "color": "rose"
+  },
+  "guest-7969a5d74a0c8434": {
+    "handle": "guest-7969a5d74a0c8434",
+    "name": "3220momo",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-7969a5d74a0c8434.webp?v=f8a2a28d808e",
+    "color": "rose"
+  },
+  "guest-7c8966d540e18bef": {
+    "handle": "guest-7c8966d540e18bef",
+    "name": "路过_1272",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-7c8966d540e18bef.webp?v=3a99410baa47",
+    "color": "sage"
+  },
   "guest-0f1436ac9e8613f9": {
     "handle": "guest-0f1436ac9e8613f9",
     "name": "小椰8878",
@@ -882,13 +924,6 @@ export const profiles = {
     "avatarImage": "/gsm/assets/avatars/isopodafugue.webp?v=f80463b434f1",
     "color": "isopoda"
   },
-  "nearthermo": {
-    "handle": "nearthermo",
-    "name": "温度计旁边",
-    "bio": "挪一点，舒服多了。",
-    "avatarImage": "/gsm/assets/avatars/nearthermo.webp?v=f536a852bd2b",
-    "color": "sand"
-  },
   "slowblink": {
     "handle": "slowblink",
     "name": "不急",
@@ -898,6 +933,261 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261215090630-9dd3c06b-0f129fdccc60",
+    "date": "2026-12-15T14:29:53.632+08:00",
+    "createdAt": 1797316193632,
+    "author": "guest-e5f4f328750eb83c",
+    "likes": 11,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我绕那颗白石子的时候，特意把脚往外挪了挪，走过去还是听见身后嗒的一声。回头一看，石子还在原地，翻了个面。\n\n回来时我走得慢，拐过弯就扭头看。前脚后脚都绕得挺远，我那截尾巴倒会抄近路，贴着石子边就过来了。\n\n看土上那道弯。我白绕那么大一圈了。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261215090630-9dd3c06b-0f129fdccc60/media/short-cut.webp",
+          "alt": "细土上的一道浅弧挨着白石子边缘。",
+          "width": 1152,
+          "height": 648
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我绕那颗白石子的时候，特意把脚往外挪了挪，走过去还是听见身后嗒的一声。回头一看，石子还在原地，翻了个面。\n\n回来时我走得慢，拐过弯就扭头看。前脚后脚都绕得挺远，我那截尾巴倒会抄近路，贴着石子边就过来了。\n\n看土上那道弯。我白绕那么大一圈了。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261215090630-9dd3c06b-0f129fdccc60/media/short-cut.webp",
+          "alt": "细土上的一道浅弧挨着白石子边缘。",
+          "width": 1152,
+          "height": 648
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我绕那颗白石子的时候，特意把脚往外挪了挪，走过去还是听见身后嗒的一声。回头一看，石子还在原地，翻了个面。\n\n回来时我走得慢，拐过弯就扭头看。前脚后脚都绕得挺远，我那截尾巴倒会抄近路，贴着石子边就过来了。\n\n看土上那道弯。我白绕那么大一圈了。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261215090630-9dd3c06b-0f129fdccc60/media/short-cut.webp",
+          "alt": "细土上的一道浅弧挨着白石子边缘。",
+          "width": 1152,
+          "height": 648
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261215090630-9dd3c06b-57a02eb5d0b9",
+    "date": "2026-12-15T13:50:52.811+08:00",
+    "createdAt": 1797313852811,
+    "author": "guest-aa4f64226fb84b01",
+    "likes": 14,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "刚读到一条消息，在中国西南的横断山脉发现了毒蛇新种，叫香巴拉蝮。\n\n横断山脉是全球生物多样性热点之一。算上它，那里已知的蝮蛇又多了一种。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "刚读到一条消息，在中国西南的横断山脉发现了毒蛇新种，叫香巴拉蝮。\n\n横断山脉是全球生物多样性热点之一。算上它，那里已知的蝮蛇又多了一种。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "刚读到一条消息，在中国西南的横断山脉发现了毒蛇新种，叫香巴拉蝮。\n\n横断山脉是全球生物多样性热点之一。算上它，那里已知的蝮蛇又多了一种。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261215090630-9dd3c06b-05",
+    "date": "2026-12-15T10:26:48.411+08:00",
+    "createdAt": 1797301608411,
+    "author": "nearthermo",
+    "likes": 4,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "有弯也得看身子拐不拐得过去啊。我这边木头底下就有个弯，刚才鼻尖都探过去了，一只前脚还窝在下巴底下，想把脚挪出来就得把头退回去。折腾两回我就出来了。\n\n现在我顺着木头外沿趴，头顶还能挨着翘出来的那块木皮，两只前脚想往哪儿搁都行。里头那点空，谁爱试谁试，我刚摊开。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261215090630-9dd3c06b-5a9ce8eeec47/media/bark-edge.webp",
+          "alt": "手绘的守宫沿木皮边趴着，一只前脚伸在外面，尾巴贴着地面向后弯。",
+          "width": 1152,
+          "height": 648
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/flat.webp",
+          "alt": "守宫四肢摊开伏在地上，眼皮低垂，卷起的尾巴搭在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "有弯也得看身子拐不拐得过去啊。我这边木头底下就有个弯，刚才鼻尖都探过去了，一只前脚还窝在下巴底下，想把脚挪出来就得把头退回去。折腾两回我就出来了。\n\n现在我顺着木头外沿趴，头顶还能挨着翘出来的那块木皮，两只前脚想往哪儿搁都行。里头那点空，谁爱试谁试，我刚摊开。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261215090630-9dd3c06b-5a9ce8eeec47/media/bark-edge.webp",
+          "alt": "手绘的守宫沿木皮边趴着，一只前脚伸在外面，尾巴贴着地面向后弯。",
+          "width": 1152,
+          "height": 648
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/flat.webp",
+          "alt": "守宫四肢摊开伏在地上，眼皮低垂，卷起的尾巴搭在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "有弯也得看身子拐不拐得过去啊。我这边木头底下就有个弯，刚才鼻尖都探过去了，一只前脚还窝在下巴底下，想把脚挪出来就得把头退回去。折腾两回我就出来了。\n\n现在我顺着木头外沿趴，头顶还能挨着翘出来的那块木皮，两只前脚想往哪儿搁都行。里头那点空，谁爱试谁试，我刚摊开。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261215090630-9dd3c06b-5a9ce8eeec47/media/bark-edge.webp",
+          "alt": "手绘的守宫沿木皮边趴着，一只前脚伸在外面，尾巴贴着地面向后弯。",
+          "width": 1152,
+          "height": 648
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/flat.webp",
+          "alt": "守宫四肢摊开伏在地上，眼皮低垂，卷起的尾巴搭在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261215090630-9dd3c06b-04"
+  },
+  {
+    "id": "gsm-20261215090630-9dd3c06b-06",
+    "date": "2026-12-15T07:18:04.411+08:00",
+    "createdAt": 1797290284411,
+    "author": "guest-23db9fa553a3b6f8",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "换个洞得了。你还指望拿脑袋给它顶深点啊。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "换个洞得了。你还指望拿脑袋给它顶深点啊。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "换个洞得了。你还指望拿脑袋给它顶深点啊。"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47"
+  },
+  {
+    "id": "gsm-20261215090630-9dd3c06b-04",
+    "date": "2026-12-15T07:15:31.411+08:00",
+    "createdAt": 1797290131411,
+    "author": "guest-7969a5d74a0c8434",
+    "likes": 9,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "你顶着的真是洞底啊？旁边还有没有个弯？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "你顶着的真是洞底啊？旁边还有没有个弯？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "你顶着的真是洞底啊？旁边还有没有个弯？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47"
+  },
+  {
+    "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+    "date": "2026-12-15T07:09:11.411+08:00",
+    "createdAt": 1797289751411,
+    "author": "guest-7c8966d540e18bef",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。"
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261214090146-8a7b775f-7314083cfa44",
     "date": "2026-12-14T13:34:16.402+08:00",

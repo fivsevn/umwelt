@@ -1,0 +1,870 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261215090630-9dd3c06b",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "2769e3370d28439c9bb36980886aa310dee38575732aa531ab5a2402788f7bc7",
+      "planDigest": "da7c82e0cc273b4a0ca7b2310463c31336d7e7c3299d692ce291576ba86dfae5",
+      "posts": [
+        {
+          "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "author": "guest-7c8966d540e18bef",
+          "guest": {
+            "name": "路过_1272"
+          },
+          "createdAt": "2026-12-14T23:09:11.411Z",
+          "replyTo": null,
+          "text": "就这破洞，我头都顶到底了，屁股还在外头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-15T09:11:31.995Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2769e3370d28439c9bb36980886aa310dee38575732aa531ab5a2402788f7bc7",
+      "planDigest": "da7c82e0cc273b4a0ca7b2310463c31336d7e7c3299d692ce291576ba86dfae5",
+      "posts": [
+        {
+          "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "author": "guest-7c8966d540e18bef",
+          "guest": {
+            "name": "路过_1272"
+          },
+          "createdAt": "2026-12-14T23:09:11.411Z",
+          "replyTo": null,
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-15T09:11:32.133Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2769e3370d28439c9bb36980886aa310dee38575732aa531ab5a2402788f7bc7",
+      "planDigest": "da7c82e0cc273b4a0ca7b2310463c31336d7e7c3299d692ce291576ba86dfae5",
+      "posts": [
+        {
+          "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "author": "guest-7c8966d540e18bef",
+          "guest": {
+            "name": "路过_1272"
+          },
+          "createdAt": "2026-12-14T23:09:11.411Z",
+          "replyTo": null,
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-57a02eb5d0b9",
+          "author": "guest-aa4f64226fb84b01",
+          "guest": {
+            "name": "YY8739"
+          },
+          "createdAt": "2026-12-15T05:50:52.811Z",
+          "replyTo": null,
+          "text": "刚读到一条消息，中国西南的横断山脉发现了一种新记录的毒蛇，叫香巴拉蝮。横断山脉是全球生物多样性热点之一，那里的已知蝮蛇又多了一种。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-15T09:11:58.040Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2769e3370d28439c9bb36980886aa310dee38575732aa531ab5a2402788f7bc7",
+      "planDigest": "da7c82e0cc273b4a0ca7b2310463c31336d7e7c3299d692ce291576ba86dfae5",
+      "posts": [
+        {
+          "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "author": "guest-7c8966d540e18bef",
+          "guest": {
+            "name": "路过_1272"
+          },
+          "createdAt": "2026-12-14T23:09:11.411Z",
+          "replyTo": null,
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-57a02eb5d0b9",
+          "author": "guest-aa4f64226fb84b01",
+          "guest": {
+            "name": "YY8739"
+          },
+          "createdAt": "2026-12-15T05:50:52.811Z",
+          "replyTo": null,
+          "text": "刚读到一条消息，在中国西南的横断山脉发现了毒蛇新种，叫香巴拉蝮。\n\n横断山脉是全球生物多样性热点之一。算上它，那里已知的蝮蛇又多了一种。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-15T09:11:58.218Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2769e3370d28439c9bb36980886aa310dee38575732aa531ab5a2402788f7bc7",
+      "planDigest": "da7c82e0cc273b4a0ca7b2310463c31336d7e7c3299d692ce291576ba86dfae5",
+      "posts": [
+        {
+          "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "author": "guest-7c8966d540e18bef",
+          "guest": {
+            "name": "路过_1272"
+          },
+          "createdAt": "2026-12-14T23:09:11.411Z",
+          "replyTo": null,
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-57a02eb5d0b9",
+          "author": "guest-aa4f64226fb84b01",
+          "guest": {
+            "name": "YY8739"
+          },
+          "createdAt": "2026-12-15T05:50:52.811Z",
+          "replyTo": null,
+          "text": "刚读到一条消息，在中国西南的横断山脉发现了毒蛇新种，叫香巴拉蝮。\n\n横断山脉是全球生物多样性热点之一。算上它，那里已知的蝮蛇又多了一种。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-0f129fdccc60",
+          "author": "guest-e5f4f328750eb83c",
+          "guest": {
+            "name": "8588林檎"
+          },
+          "createdAt": "2026-12-15T06:29:53.632Z",
+          "replyTo": null,
+          "text": "我绕那颗白石子的时候，特意把脚往外挪了挪，走过去还是听见身后嗒的一声。我还回头看了，石子倒是好好待在那儿，就翻了个面。\n\n回来时我走得慢，拐过弯就扭头看。前脚后脚都绕得挺远，我那截尾巴倒会挑近路，贴着石子边就过来了。你看土上那道弯，比我的脚印省了好几步路。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-0f129fdccc60/media/short-cut.webp",
+              "alt": "细土上的一道浅弧挨着白石子边缘。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-15T09:12:50.838Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2769e3370d28439c9bb36980886aa310dee38575732aa531ab5a2402788f7bc7",
+      "planDigest": "da7c82e0cc273b4a0ca7b2310463c31336d7e7c3299d692ce291576ba86dfae5",
+      "posts": [
+        {
+          "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "author": "guest-7c8966d540e18bef",
+          "guest": {
+            "name": "路过_1272"
+          },
+          "createdAt": "2026-12-14T23:09:11.411Z",
+          "replyTo": null,
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-57a02eb5d0b9",
+          "author": "guest-aa4f64226fb84b01",
+          "guest": {
+            "name": "YY8739"
+          },
+          "createdAt": "2026-12-15T05:50:52.811Z",
+          "replyTo": null,
+          "text": "刚读到一条消息，在中国西南的横断山脉发现了毒蛇新种，叫香巴拉蝮。\n\n横断山脉是全球生物多样性热点之一。算上它，那里已知的蝮蛇又多了一种。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-0f129fdccc60",
+          "author": "guest-e5f4f328750eb83c",
+          "guest": {
+            "name": "8588林檎"
+          },
+          "createdAt": "2026-12-15T06:29:53.632Z",
+          "replyTo": null,
+          "text": "我绕那颗白石子的时候，特意把脚往外挪了挪，走过去还是听见身后嗒的一声。回头一看，石子还在原地，翻了个面。\n\n回来时我走得慢，拐过弯就扭头看。前脚后脚都绕得挺远，我那截尾巴倒会抄近路，贴着石子边就过来了。\n\n看土上那道弯。我白绕那么大一圈了。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-0f129fdccc60/media/short-cut.webp",
+              "alt": "细土上的一道浅弧挨着白石子边缘。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-15T09:12:51.003Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2769e3370d28439c9bb36980886aa310dee38575732aa531ab5a2402788f7bc7",
+      "planDigest": "da7c82e0cc273b4a0ca7b2310463c31336d7e7c3299d692ce291576ba86dfae5",
+      "posts": [
+        {
+          "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "author": "guest-7c8966d540e18bef",
+          "guest": {
+            "name": "路过_1272"
+          },
+          "createdAt": "2026-12-14T23:09:11.411Z",
+          "replyTo": null,
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-57a02eb5d0b9",
+          "author": "guest-aa4f64226fb84b01",
+          "guest": {
+            "name": "YY8739"
+          },
+          "createdAt": "2026-12-15T05:50:52.811Z",
+          "replyTo": null,
+          "text": "刚读到一条消息，在中国西南的横断山脉发现了毒蛇新种，叫香巴拉蝮。\n\n横断山脉是全球生物多样性热点之一。算上它，那里已知的蝮蛇又多了一种。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-0f129fdccc60",
+          "author": "guest-e5f4f328750eb83c",
+          "guest": {
+            "name": "8588林檎"
+          },
+          "createdAt": "2026-12-15T06:29:53.632Z",
+          "replyTo": null,
+          "text": "我绕那颗白石子的时候，特意把脚往外挪了挪，走过去还是听见身后嗒的一声。回头一看，石子还在原地，翻了个面。\n\n回来时我走得慢，拐过弯就扭头看。前脚后脚都绕得挺远，我那截尾巴倒会抄近路，贴着石子边就过来了。\n\n看土上那道弯。我白绕那么大一圈了。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-0f129fdccc60/media/short-cut.webp",
+              "alt": "细土上的一道浅弧挨着白石子边缘。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-04",
+          "author": "guest-7969a5d74a0c8434",
+          "guest": {
+            "name": "3220momo"
+          },
+          "createdAt": "2026-12-14T23:15:31.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "text": "你顶着的真是洞底啊，旁边还有没有个弯？",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-15T09:13:25.810Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2769e3370d28439c9bb36980886aa310dee38575732aa531ab5a2402788f7bc7",
+      "planDigest": "da7c82e0cc273b4a0ca7b2310463c31336d7e7c3299d692ce291576ba86dfae5",
+      "posts": [
+        {
+          "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "author": "guest-7c8966d540e18bef",
+          "guest": {
+            "name": "路过_1272"
+          },
+          "createdAt": "2026-12-14T23:09:11.411Z",
+          "replyTo": null,
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-57a02eb5d0b9",
+          "author": "guest-aa4f64226fb84b01",
+          "guest": {
+            "name": "YY8739"
+          },
+          "createdAt": "2026-12-15T05:50:52.811Z",
+          "replyTo": null,
+          "text": "刚读到一条消息，在中国西南的横断山脉发现了毒蛇新种，叫香巴拉蝮。\n\n横断山脉是全球生物多样性热点之一。算上它，那里已知的蝮蛇又多了一种。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-0f129fdccc60",
+          "author": "guest-e5f4f328750eb83c",
+          "guest": {
+            "name": "8588林檎"
+          },
+          "createdAt": "2026-12-15T06:29:53.632Z",
+          "replyTo": null,
+          "text": "我绕那颗白石子的时候，特意把脚往外挪了挪，走过去还是听见身后嗒的一声。回头一看，石子还在原地，翻了个面。\n\n回来时我走得慢，拐过弯就扭头看。前脚后脚都绕得挺远，我那截尾巴倒会抄近路，贴着石子边就过来了。\n\n看土上那道弯。我白绕那么大一圈了。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-0f129fdccc60/media/short-cut.webp",
+              "alt": "细土上的一道浅弧挨着白石子边缘。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-04",
+          "author": "guest-7969a5d74a0c8434",
+          "guest": {
+            "name": "3220momo"
+          },
+          "createdAt": "2026-12-14T23:15:31.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "text": "你顶着的真是洞底啊？旁边还有没有个弯？",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-15T09:13:25.959Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2769e3370d28439c9bb36980886aa310dee38575732aa531ab5a2402788f7bc7",
+      "planDigest": "da7c82e0cc273b4a0ca7b2310463c31336d7e7c3299d692ce291576ba86dfae5",
+      "posts": [
+        {
+          "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "author": "guest-7c8966d540e18bef",
+          "guest": {
+            "name": "路过_1272"
+          },
+          "createdAt": "2026-12-14T23:09:11.411Z",
+          "replyTo": null,
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-57a02eb5d0b9",
+          "author": "guest-aa4f64226fb84b01",
+          "guest": {
+            "name": "YY8739"
+          },
+          "createdAt": "2026-12-15T05:50:52.811Z",
+          "replyTo": null,
+          "text": "刚读到一条消息，在中国西南的横断山脉发现了毒蛇新种，叫香巴拉蝮。\n\n横断山脉是全球生物多样性热点之一。算上它，那里已知的蝮蛇又多了一种。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-0f129fdccc60",
+          "author": "guest-e5f4f328750eb83c",
+          "guest": {
+            "name": "8588林檎"
+          },
+          "createdAt": "2026-12-15T06:29:53.632Z",
+          "replyTo": null,
+          "text": "我绕那颗白石子的时候，特意把脚往外挪了挪，走过去还是听见身后嗒的一声。回头一看，石子还在原地，翻了个面。\n\n回来时我走得慢，拐过弯就扭头看。前脚后脚都绕得挺远，我那截尾巴倒会抄近路，贴着石子边就过来了。\n\n看土上那道弯。我白绕那么大一圈了。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-0f129fdccc60/media/short-cut.webp",
+              "alt": "细土上的一道浅弧挨着白石子边缘。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-04",
+          "author": "guest-7969a5d74a0c8434",
+          "guest": {
+            "name": "3220momo"
+          },
+          "createdAt": "2026-12-14T23:15:31.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "text": "你顶着的真是洞底啊？旁边还有没有个弯？",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-05",
+          "author": "nearthermo",
+          "createdAt": "2026-12-15T02:26:48.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-04",
+          "text": "有弯也得看身子拐不拐得过去啊。我这边木头底下就有个弯，刚才鼻尖都探过去了，一只前脚还收在下巴底下，想挪出来就得把头退回去。折腾两回我就出来了。\n\n现在我顺着木头外沿趴，头顶还能挨着翘出来的那块木皮，两只前脚想往哪儿搁都行。里头那点空，谁爱试谁试，我刚摊开。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-5a9ce8eeec47/media/bark-edge.webp",
+              "alt": "手绘的守宫沿木皮外侧趴着，前脚摊开。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/flat.webp",
+              "alt": "守宫四肢摊开伏在地上，眼皮低垂，卷起的尾巴搭在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-15T09:14:05.729Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2769e3370d28439c9bb36980886aa310dee38575732aa531ab5a2402788f7bc7",
+      "planDigest": "da7c82e0cc273b4a0ca7b2310463c31336d7e7c3299d692ce291576ba86dfae5",
+      "posts": [
+        {
+          "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "author": "guest-7c8966d540e18bef",
+          "guest": {
+            "name": "路过_1272"
+          },
+          "createdAt": "2026-12-14T23:09:11.411Z",
+          "replyTo": null,
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-57a02eb5d0b9",
+          "author": "guest-aa4f64226fb84b01",
+          "guest": {
+            "name": "YY8739"
+          },
+          "createdAt": "2026-12-15T05:50:52.811Z",
+          "replyTo": null,
+          "text": "刚读到一条消息，在中国西南的横断山脉发现了毒蛇新种，叫香巴拉蝮。\n\n横断山脉是全球生物多样性热点之一。算上它，那里已知的蝮蛇又多了一种。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-0f129fdccc60",
+          "author": "guest-e5f4f328750eb83c",
+          "guest": {
+            "name": "8588林檎"
+          },
+          "createdAt": "2026-12-15T06:29:53.632Z",
+          "replyTo": null,
+          "text": "我绕那颗白石子的时候，特意把脚往外挪了挪，走过去还是听见身后嗒的一声。回头一看，石子还在原地，翻了个面。\n\n回来时我走得慢，拐过弯就扭头看。前脚后脚都绕得挺远，我那截尾巴倒会抄近路，贴着石子边就过来了。\n\n看土上那道弯。我白绕那么大一圈了。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-0f129fdccc60/media/short-cut.webp",
+              "alt": "细土上的一道浅弧挨着白石子边缘。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-04",
+          "author": "guest-7969a5d74a0c8434",
+          "guest": {
+            "name": "3220momo"
+          },
+          "createdAt": "2026-12-14T23:15:31.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "text": "你顶着的真是洞底啊？旁边还有没有个弯？",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-05",
+          "author": "nearthermo",
+          "createdAt": "2026-12-15T02:26:48.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-04",
+          "text": "有弯也得看身子拐不拐得过去啊。我这边木头底下就有个弯，刚才鼻尖都探过去了，一只前脚还窝在下巴底下，想把脚挪出来就得把头退回去。折腾两回我就出来了。\n\n现在我顺着木头外沿趴，头顶还能挨着翘出来的那块木皮，两只前脚想往哪儿搁都行。里头那点空，谁爱试谁试，我刚摊开。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-5a9ce8eeec47/media/bark-edge.webp",
+              "alt": "手绘的守宫沿木皮外侧趴着，前脚摊开。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/flat.webp",
+              "alt": "守宫四肢摊开伏在地上，眼皮低垂，卷起的尾巴搭在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-15T09:14:05.880Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2769e3370d28439c9bb36980886aa310dee38575732aa531ab5a2402788f7bc7",
+      "planDigest": "da7c82e0cc273b4a0ca7b2310463c31336d7e7c3299d692ce291576ba86dfae5",
+      "posts": [
+        {
+          "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "author": "guest-7c8966d540e18bef",
+          "guest": {
+            "name": "路过_1272"
+          },
+          "createdAt": "2026-12-14T23:09:11.411Z",
+          "replyTo": null,
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-57a02eb5d0b9",
+          "author": "guest-aa4f64226fb84b01",
+          "guest": {
+            "name": "YY8739"
+          },
+          "createdAt": "2026-12-15T05:50:52.811Z",
+          "replyTo": null,
+          "text": "刚读到一条消息，在中国西南的横断山脉发现了毒蛇新种，叫香巴拉蝮。\n\n横断山脉是全球生物多样性热点之一。算上它，那里已知的蝮蛇又多了一种。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-0f129fdccc60",
+          "author": "guest-e5f4f328750eb83c",
+          "guest": {
+            "name": "8588林檎"
+          },
+          "createdAt": "2026-12-15T06:29:53.632Z",
+          "replyTo": null,
+          "text": "我绕那颗白石子的时候，特意把脚往外挪了挪，走过去还是听见身后嗒的一声。回头一看，石子还在原地，翻了个面。\n\n回来时我走得慢，拐过弯就扭头看。前脚后脚都绕得挺远，我那截尾巴倒会抄近路，贴着石子边就过来了。\n\n看土上那道弯。我白绕那么大一圈了。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-0f129fdccc60/media/short-cut.webp",
+              "alt": "细土上的一道浅弧挨着白石子边缘。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-04",
+          "author": "guest-7969a5d74a0c8434",
+          "guest": {
+            "name": "3220momo"
+          },
+          "createdAt": "2026-12-14T23:15:31.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "text": "你顶着的真是洞底啊？旁边还有没有个弯？",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-05",
+          "author": "nearthermo",
+          "createdAt": "2026-12-15T02:26:48.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-04",
+          "text": "有弯也得看身子拐不拐得过去啊。我这边木头底下就有个弯，刚才鼻尖都探过去了，一只前脚还窝在下巴底下，想把脚挪出来就得把头退回去。折腾两回我就出来了。\n\n现在我顺着木头外沿趴，头顶还能挨着翘出来的那块木皮，两只前脚想往哪儿搁都行。里头那点空，谁爱试谁试，我刚摊开。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-5a9ce8eeec47/media/bark-edge.webp",
+              "alt": "手绘的守宫沿木皮外侧趴着，前脚摊开。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/flat.webp",
+              "alt": "守宫四肢摊开伏在地上，眼皮低垂，卷起的尾巴搭在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-06",
+          "author": "guest-23db9fa553a3b6f8",
+          "guest": {
+            "name": "1578mika"
+          },
+          "createdAt": "2026-12-14T23:18:04.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "text": "换个洞得了，你还指望拿脑袋给它顶深点啊。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-15T09:14:36.060Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2769e3370d28439c9bb36980886aa310dee38575732aa531ab5a2402788f7bc7",
+      "planDigest": "da7c82e0cc273b4a0ca7b2310463c31336d7e7c3299d692ce291576ba86dfae5",
+      "posts": [
+        {
+          "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "author": "guest-7c8966d540e18bef",
+          "guest": {
+            "name": "路过_1272"
+          },
+          "createdAt": "2026-12-14T23:09:11.411Z",
+          "replyTo": null,
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-57a02eb5d0b9",
+          "author": "guest-aa4f64226fb84b01",
+          "guest": {
+            "name": "YY8739"
+          },
+          "createdAt": "2026-12-15T05:50:52.811Z",
+          "replyTo": null,
+          "text": "刚读到一条消息，在中国西南的横断山脉发现了毒蛇新种，叫香巴拉蝮。\n\n横断山脉是全球生物多样性热点之一。算上它，那里已知的蝮蛇又多了一种。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-0f129fdccc60",
+          "author": "guest-e5f4f328750eb83c",
+          "guest": {
+            "name": "8588林檎"
+          },
+          "createdAt": "2026-12-15T06:29:53.632Z",
+          "replyTo": null,
+          "text": "我绕那颗白石子的时候，特意把脚往外挪了挪，走过去还是听见身后嗒的一声。回头一看，石子还在原地，翻了个面。\n\n回来时我走得慢，拐过弯就扭头看。前脚后脚都绕得挺远，我那截尾巴倒会抄近路，贴着石子边就过来了。\n\n看土上那道弯。我白绕那么大一圈了。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-0f129fdccc60/media/short-cut.webp",
+              "alt": "细土上的一道浅弧挨着白石子边缘。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-04",
+          "author": "guest-7969a5d74a0c8434",
+          "guest": {
+            "name": "3220momo"
+          },
+          "createdAt": "2026-12-14T23:15:31.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "text": "你顶着的真是洞底啊？旁边还有没有个弯？",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-05",
+          "author": "nearthermo",
+          "createdAt": "2026-12-15T02:26:48.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-04",
+          "text": "有弯也得看身子拐不拐得过去啊。我这边木头底下就有个弯，刚才鼻尖都探过去了，一只前脚还窝在下巴底下，想把脚挪出来就得把头退回去。折腾两回我就出来了。\n\n现在我顺着木头外沿趴，头顶还能挨着翘出来的那块木皮，两只前脚想往哪儿搁都行。里头那点空，谁爱试谁试，我刚摊开。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-5a9ce8eeec47/media/bark-edge.webp",
+              "alt": "手绘的守宫沿木皮外侧趴着，前脚摊开。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/flat.webp",
+              "alt": "守宫四肢摊开伏在地上，眼皮低垂，卷起的尾巴搭在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-06",
+          "author": "guest-23db9fa553a3b6f8",
+          "guest": {
+            "name": "1578mika"
+          },
+          "createdAt": "2026-12-14T23:18:04.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "text": "换个洞得了。你还指望拿脑袋给它顶深点啊。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-15T09:14:36.218Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2769e3370d28439c9bb36980886aa310dee38575732aa531ab5a2402788f7bc7",
+      "planDigest": "da7c82e0cc273b4a0ca7b2310463c31336d7e7c3299d692ce291576ba86dfae5",
+      "posts": [
+        {
+          "id": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "author": "guest-7c8966d540e18bef",
+          "guest": {
+            "name": "路过_1272"
+          },
+          "createdAt": "2026-12-14T23:09:11.411Z",
+          "replyTo": null,
+          "text": "什么破洞，脑袋都顶到底了，屁股还在外头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-57a02eb5d0b9",
+          "author": "guest-aa4f64226fb84b01",
+          "guest": {
+            "name": "YY8739"
+          },
+          "createdAt": "2026-12-15T05:50:52.811Z",
+          "replyTo": null,
+          "text": "刚读到一条消息，在中国西南的横断山脉发现了毒蛇新种，叫香巴拉蝮。\n\n横断山脉是全球生物多样性热点之一。算上它，那里已知的蝮蛇又多了一种。",
+          "likes": 14,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-0f129fdccc60",
+          "author": "guest-e5f4f328750eb83c",
+          "guest": {
+            "name": "8588林檎"
+          },
+          "createdAt": "2026-12-15T06:29:53.632Z",
+          "replyTo": null,
+          "text": "我绕那颗白石子的时候，特意把脚往外挪了挪，走过去还是听见身后嗒的一声。回头一看，石子还在原地，翻了个面。\n\n回来时我走得慢，拐过弯就扭头看。前脚后脚都绕得挺远，我那截尾巴倒会抄近路，贴着石子边就过来了。\n\n看土上那道弯。我白绕那么大一圈了。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-0f129fdccc60/media/short-cut.webp",
+              "alt": "细土上的一道浅弧挨着白石子边缘。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-04",
+          "author": "guest-7969a5d74a0c8434",
+          "guest": {
+            "name": "3220momo"
+          },
+          "createdAt": "2026-12-14T23:15:31.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "text": "你顶着的真是洞底啊？旁边还有没有个弯？",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-05",
+          "author": "nearthermo",
+          "createdAt": "2026-12-15T02:26:48.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-04",
+          "text": "有弯也得看身子拐不拐得过去啊。我这边木头底下就有个弯，刚才鼻尖都探过去了，一只前脚还窝在下巴底下，想把脚挪出来就得把头退回去。折腾两回我就出来了。\n\n现在我顺着木头外沿趴，头顶还能挨着翘出来的那块木皮，两只前脚想往哪儿搁都行。里头那点空，谁爱试谁试，我刚摊开。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261215090630-9dd3c06b-5a9ce8eeec47/media/bark-edge.webp",
+              "alt": "手绘的守宫沿木皮边趴着，一只前脚伸在外面，尾巴贴着地面向后弯。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/flat.webp",
+              "alt": "守宫四肢摊开伏在地上，眼皮低垂，卷起的尾巴搭在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261215090630-9dd3c06b-06",
+          "author": "guest-23db9fa553a3b6f8",
+          "guest": {
+            "name": "1578mika"
+          },
+          "createdAt": "2026-12-14T23:18:04.411Z",
+          "replyTo": "gsm-20261215090630-9dd3c06b-5a9ce8eeec47",
+          "text": "换个洞得了。你还指望拿脑袋给它顶深点啊。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-15T09:15:29.316Z"
+    }
+  ]
+}
