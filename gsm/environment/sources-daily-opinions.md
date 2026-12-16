@@ -57,25 +57,20 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-16 01:02:58（北京时间）
+采集时间：2026-12-16 18:18:20（北京时间）
 
 ### 讨论 1
 
-1. **发言者 1**：FotoVorschlag 📷  
-   'Quadratisch''  
-   Irgendeine Schuppe wird schon zum Thema passen.  
+1. **发言者 1**：Turtellini: Seafarer, Scoundrel, Snack Enthusiast. 16 Aug 2026. Tidewater, Mid-Atlantic.  
+     
+   Meet Turtellini, a local yard resident. She enjoys watermelon, as evidenced by the crime scene on her snoot. She also hates photoshoots, no matter how many times you tell her she's beautiful. She has a cute butt and knows it.  
+     
+   Turtellini is a highly trained maritime navigator, though she lost her certification after repeatedly confusing the Atlantic Ocean with the neighbor's birdbath.  
+     
+   She's also wanted in four states for identity theft, tax evasion, and operating an unlicensed watermelon distribution network. Authorities describe her as extremely slow but highly elusive.  
+     
+   Footnote: It's possible Turtellini might actually be a boy. Don't worry though, she's not hung up on gender.  
    \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：Interesting scale detail that fits the square theme well.
-
-3. **发言者 3**（回复第 1 条）：发言者 1 😂
-
-4. **发言者 4**（回复第 1 条）：发言者 1 😃🤗
-
-5. **发言者 5**（回复第 1 条）：发言者 1   
-   Jaaaaa🤣 🐊
-
-6. **发言者 6**（回复第 1 条）：发言者 1 cool\!\!\!\! Auch Dein Kommentar ist witzig\!
 
 ### 讨论 2
 
@@ -87,10 +82,7 @@ RSS 摘要。
 
 ### 讨论 3
 
-1. **发言者 1**：Watching from the water.  
-   An American Alligator rests among the aquatic vegetation at Cullinan Park. Its dark, textured scales provide excellent camouflage, while the positioning of its eyes, ears and nostrils allows it to remain largely submerged.  
-   📍 Cullinan Park, Sugar Land, TX  
-   📸 Sony α7R VI \+ FE 600mm GM \+ 1.4× TC  
+1. **发言者 1**：The world’s largest skink 🌍🦎 is the Solomon Islands Skink, a lizard endemic to Melanesia 🇸🇧 They are ‘Near Threatened’ from palmoil and other threats, help them to survive 🌴☠️⛔️ Boycottpalmoil Boycott4Wildlife 发言者 1 \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 4
@@ -100,17 +92,51 @@ RSS 摘要。
 
 ### 讨论 5
 
+1. **发言者 1**：Just caught this little lizard shedding skin. Must feel so good. Like, Hey, now I'm a whole new lizard, anything is possible.  
+   \[图片或视频省略，未读取画面\]
+
+2. **发言者 2**（回复第 1 条）：发言者 1 I feel it itching\!
+
+### 讨论 6
+
+1. **发言者 1**：Student discovers new snake species in a 55-year-old museum collection.  
+   In 1972, a herpetologist called the mysterious garter snake ‘taxonomically puzzling.’  
+   \[链接隐去\] 发言者 1 museums snakes herpetology  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 7
+
 RSS 摘要。
 
 1. **发言者 1**：New Garter Snake Species Discovered In Mexico  
      
    The species, named Thamnophis citlaltepetl, was identified after Nathan Kutok, then a student at the University of Illinois Urbana-Champaign, noticed an unusual specimen while cataloguing snakes in the Illinois Natural History Survey’s Herpetology Collection in early 2022.
 
-### 讨论 6
+### 讨论 8
 
-1. **发言者 1**：Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’ \[链接隐去\]
+1. **发言者 1**：Little fella bit off more than he could chew. Spotted in one of the temples in Chiang Mai Old City.  
+   \[图片或视频省略，未读取画面\]
 
-### 讨论 7
+### 讨论 9
+
+1. **发言者 1**：Watching from the water.  
+   An American Alligator rests among the aquatic vegetation at Cullinan Park. Its dark, textured scales provide excellent camouflage, while the positioning of its eyes, ears and nostrils allows it to remain largely submerged.  
+   📍 Cullinan Park, Sugar Land, TX  
+   📸 Sony α7R VI \+ FE 600mm GM \+ 1.4× TC  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 10
+
+1. **发言者 1**：Is a Turtle a Reptile? The Answer Explained  
+   Learn why turtles are reptiles and what that means for their care.  
+   URL: \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 11
+
+1. **发言者 1**：I keep leopard geckos and want to move one into a larger enclosure. The stackable 110-gallon black terrarium caught my eye, and I was reading through unipaws 110 Gallon Reptile Tank Review: Stackable Black Terrarium to figure out whether the stacked design actually works for a terrestrial species. What I can't get comfortable with is ventilation. With tanks stacked, airflow seems limited, and I worry the bottom unit traps humidity and stale air. I also need room for a proper heat gradient and deep substrate for digging, and I'm not sure the 110-gallon footprint gives enough floor area compared to its height. Has anyone here used stackable terrariums like this for leopard geckos, and did ventilation or humidity end up being an issue?
+
+### 讨论 12
 
 1. **发言者 1**：A juvenile Wagler's Pit Viper \(Tropidolaemus wagleri\) spotted moving about on the walkway railing at Windsor Nature Park, Singapore on 1 Feb 2026. Venomous, so I stayed alert. But this one appeared more curious than threatening over the attention it was getting from passerbys.  
    On iNaturalist \[ \[链接隐去\] \].  
@@ -125,38 +151,5 @@ RSS 摘要。
 5. **发言者 1**（回复第 3 条）：发言者 3 It is an ambush predator, waiting for prey to pass by, so it usually stays still and uses its patterning for camouflaged.
 
 6. **发言者 1**（回复第 4 条）：发言者 4 It is native to the region.
-
-### 讨论 8
-
-1. **发言者 1**：Make a Hibernaculum With Froglife  
-   \[链接隐去\]
-
-### 讨论 9
-
-1. **发言者 1**：I'm setting up a large planted terrarium for hypothetical future inhabitants. Right now there are only plants and small inverts - some intentional \(springtails, isopods, and aquatic snails\), but others very much not so, like fungal gnats.   
-     
-   After some past positive experiences using them to control fungal gnats, I decided to plant two little butterworts in the terrarium a few weeks ago. Clearly, they've been busy\! They may not be as dramatic as pitcher or trap plans, but after trying several other carnivorous plants, I find butterworts hardy and hard-working; they're probably my favourite carnivorous plants now.  
-     
-   I've seen them catch springtails in the past, though I haven't known them to eradicate neighbouring springtails entirely; I imagine isopod manca could be at risk, but the adults are too big to get trapped. I'm in no hurry to house anybody bigger in this terrarium, so I have time to keep an eye on the invertebrate populations and see how they hold up.  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 10
-
-1. **发言者 1**：News: 🦎 Over 1,000 reptile species depend entirely on rocky habitats, yet rock crushing machines in Australia can obliterate boulderfields at one hectare per hour. Rock-dwellers are 51% more likely to be critically endangered. Protect them now\!  ⛔️ \[某参与者\] Boycott4Wildlife Reptiles  
-   \[链接隐去\]
-
-### 讨论 11
-
-1. **发言者 1**：Is a Turtle a Reptile? The Answer Explained  
-   Learn why turtles are reptiles and what that means for their care.  
-   URL: \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 12
-
-1. **发言者 1**：Student discovers new snake species in a 55-year-old museum collection.  
-   In 1972, a herpetologist called the mysterious garter snake ‘taxonomically puzzling.’  
-   \[链接隐去\] 发言者 1 museums snakes herpetology  
-   \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
