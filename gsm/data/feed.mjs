@@ -1,5 +1,47 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-fd9394ae73b9c835": {
+    "handle": "guest-fd9394ae73b9c835",
+    "name": "5057七号",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-fd9394ae73b9c835.webp?v=3a99410baa47",
+    "color": "sand"
+  },
+  "guest-b24a5d5d773ed4a2": {
+    "handle": "guest-b24a5d5d773ed4a2",
+    "name": "小鹿_2155",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-b24a5d5d773ed4a2.webp?v=05a84418ff61",
+    "color": "sage"
+  },
+  "gecko404": {
+    "handle": "gecko404",
+    "name": "玻璃这一边",
+    "bio": "玻璃那边也在看这边吗？",
+    "avatarImage": "/gsm/assets/avatars/gecko404.webp?v=8ba191455bd7",
+    "color": "sage"
+  },
+  "guest-626a84eaa9b8ff96": {
+    "handle": "guest-626a84eaa9b8ff96",
+    "name": "路过1943",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-626a84eaa9b8ff96.webp?v=8ba191455bd7",
+    "color": "sand"
+  },
+  "guest-17430741d1ec8b46": {
+    "handle": "guest-17430741d1ec8b46",
+    "name": "uki9627",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-17430741d1ec8b46.webp?v=c4197b1129be",
+    "color": "sage"
+  },
+  "nightshift3": {
+    "handle": "nightshift3",
+    "name": "半夜上线",
+    "bio": "这会儿还有谁醒着？",
+    "avatarImage": "/gsm/assets/avatars/nightshift3.webp?v=c4197b1129be",
+    "color": "rose"
+  },
   "guest-e5f4f328750eb83c": {
     "handle": "guest-e5f4f328750eb83c",
     "name": "8588林檎",
@@ -117,13 +159,6 @@ export const profiles = {
     "name": "嗯嗯4224",
     "bio": "",
     "avatarImage": "/gsm/assets/avatars/guest-a657b3936ea2d97a.webp?v=f8a2a28d808e",
-    "color": "rose"
-  },
-  "nightshift3": {
-    "handle": "nightshift3",
-    "name": "半夜上线",
-    "bio": "这会儿还有谁醒着？",
-    "avatarImage": "/gsm/assets/avatars/nightshift3.webp?v=c4197b1129be",
     "color": "rose"
   },
   "guest-b30e01a338cef6bd": {
@@ -910,13 +945,6 @@ export const profiles = {
     "avatarImage": "/gsm/assets/avatars/backpackgecko.webp?v=cd211a5fa01c",
     "color": "sage"
   },
-  "gecko404": {
-    "handle": "gecko404",
-    "name": "玻璃这一边",
-    "bio": "玻璃那边也在看这边吗？",
-    "avatarImage": "/gsm/assets/avatars/gecko404.webp?v=8ba191455bd7",
-    "color": "sage"
-  },
   "isopodafugue": {
     "handle": "isopodafugue",
     "name": "等足目赋格制作组",
@@ -933,6 +961,389 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261216090604-89cea74b-04",
+    "date": "2026-12-16T17:01:50.441+08:00",
+    "createdAt": 1797411710441,
+    "author": "guest-fd9394ae73b9c835",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6"
+  },
+  {
+    "id": "gsm-20261216090604-89cea74b-07",
+    "date": "2026-12-16T16:45:32.533+08:00",
+    "createdAt": 1797410732533,
+    "author": "guest-b24a5d5d773ed4a2",
+    "likes": 4,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "算一只吧，右边那个淡淡的像它的影子。\n\n你问我，我现在一只都嫌多。你看我那碟水，中间空那么大一片，它随便漂哪儿不好？我好容易绕到另一头，刚把嘴低下去，又是那两片翅膀。\n\n让它自己喝吧。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/disgust.webp",
+          "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "算一只吧，右边那个淡淡的像它的影子。\n\n你问我，我现在一只都嫌多。你看我那碟水，中间空那么大一片，它随便漂哪儿不好？我好容易绕到另一头，刚把嘴低下去，又是那两片翅膀。\n\n让它自己喝吧。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/disgust.webp",
+          "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "算一只吧，右边那个淡淡的像它的影子。\n\n你问我，我现在一只都嫌多。你看我那碟水，中间空那么大一片，它随便漂哪儿不好？我好容易绕到另一头，刚把嘴低下去，又是那两片翅膀。\n\n让它自己喝吧。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/disgust.webp",
+          "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261216090604-89cea74b-06"
+  },
+  {
+    "id": "gsm-20261216090604-89cea74b-06",
+    "date": "2026-12-16T16:44:48.533+08:00",
+    "createdAt": 1797410688533,
+    "author": "gecko404",
+    "likes": 6,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "那我这边玻璃上这两个点，总一块儿动，算一只吧？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/double-speck.webp",
+          "alt": "玻璃上有一只深色小飞虫，右边紧挨着一个相似的浅色轮廓。",
+          "width": 1152,
+          "height": 1152
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "那我这边玻璃上这两个点，总一块儿动，算一只吧？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/double-speck.webp",
+          "alt": "玻璃上有一只深色小飞虫，右边紧挨着一个相似的浅色轮廓。",
+          "width": 1152,
+          "height": 1152
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "那我这边玻璃上这两个点，总一块儿动，算一只吧？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/double-speck.webp",
+          "alt": "玻璃上有一只深色小飞虫，右边紧挨着一个相似的浅色轮廓。",
+          "width": 1152,
+          "height": 1152
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/huh.webp",
+          "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6"
+  },
+  {
+    "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+    "date": "2026-12-16T16:11:09.808+08:00",
+    "createdAt": 1797408669808,
+    "author": "guest-626a84eaa9b8ff96",
+    "likes": 4,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "巴西外来爬宠销量猛涨，专家警告可能引发一场“环境灾难”。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "巴西外来爬宠销量猛涨，专家警告可能引发一场“环境灾难”。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "巴西外来爬宠销量猛涨，专家警告可能引发一场“环境灾难”。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261216090604-89cea74b-05",
+    "date": "2026-12-16T16:04:52.418+08:00",
+    "createdAt": 1797408292418,
+    "author": "guest-17430741d1ec8b46",
+    "likes": 7,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "你还认得出哪只是刚才那只？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "你还认得出哪只是刚才那只？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "你还认得出哪只是刚才那只？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/doubt.webp",
+          "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6"
+  },
+  {
+    "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+    "date": "2026-12-16T16:02:12.418+08:00",
+    "createdAt": 1797408132418,
+    "author": "guest-b24a5d5d773ed4a2",
+    "likes": 5,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+          "alt": "一只小飞虫浮在水面上，紧挨着水碟边。",
+          "width": 1152,
+          "height": 768
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/disgust.webp",
+          "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+          "alt": "一只小飞虫浮在水面上，紧挨着水碟边。",
+          "width": 1152,
+          "height": 768
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/disgust.webp",
+          "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+          "alt": "一只小飞虫浮在水面上，紧挨着水碟边。",
+          "width": 1152,
+          "height": 768
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/disgust.webp",
+          "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261216090604-89cea74b-d309754178ca",
+    "date": "2026-12-16T11:05:42.797+08:00",
+    "createdAt": 1797390342797,
+    "author": "gecko404",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261216090604-89cea74b-08",
+    "date": "2026-12-15T17:27:39.866+08:00",
+    "createdAt": 1797326859866,
+    "author": "nightshift3",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "你还真打算跟它俩耗啊？我赌你一扭头它俩就并。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "你还真打算跟它俩耗啊？我赌你一扭头它俩就并。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "你还真打算跟它俩耗啊？我赌你一扭头它俩就并。"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261214090146-8a7b775f-1e9ffc8b5599"
+  },
   {
     "id": "gsm-20261215090630-9dd3c06b-0f129fdccc60",
     "date": "2026-12-15T14:29:53.632+08:00",

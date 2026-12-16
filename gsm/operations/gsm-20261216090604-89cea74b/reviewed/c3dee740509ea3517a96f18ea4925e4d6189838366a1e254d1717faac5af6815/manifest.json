@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261216090604-89cea74b",
+  "stage": "reviewed",
+  "sourceRevision": "67bd3e95742980547285e3f1bd84ec024bc71b7e",
+  "files": [
+    {
+      "path": "media/posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/double-speck.webp",
+      "bytes": 34914,
+      "sha256": "b96b5e04465541ab125eb0e20fd7af4de0f2f08482c2c2ad103c39765df25f67"
+    },
+    {
+      "path": "media/posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+      "bytes": 33632,
+      "sha256": "1cb3fd9775eba5608fae56737a115a0f35c15b8d9c7b9a5472f1ce9ad3d177ca"
+    },
+    {
+      "path": "work/daily-material.json",
+      "bytes": 13149,
+      "sha256": "ebfc884d46fbfc9d8eb54a6331ddfe85e444fdd5c36a16901c90c37482dfa417"
+    },
+    {
+      "path": "work/draft-history-gsm-20261216090604-89cea74b.json",
+      "bytes": 65175,
+      "sha256": "6d150dad6b24e89fb24fad50cbe27c1945a867f61df4ea4314cc985e040938a6"
+    },
+    {
+      "path": "work/operation.json",
+      "bytes": 26869,
+      "sha256": "9fc980614f28a57ca5e67b8e08290aa33c226460fe6e6af37dffbd797fdb8f40"
+    },
+    {
+      "path": "work/reading-index.json",
+      "bytes": 7199,
+      "sha256": "3beb785bf0d2e4f80de2ac198bd0f3a1a534280182ad66da3d3d889b7ce2b825"
+    },
+    {
+      "path": "work/reading.md",
+      "bytes": 428499,
+      "sha256": "933887ef0475996793ddf4d23223f136a9cbf7b9c8afdf058b2a8aea92c28592"
+    }
+  ]
+}

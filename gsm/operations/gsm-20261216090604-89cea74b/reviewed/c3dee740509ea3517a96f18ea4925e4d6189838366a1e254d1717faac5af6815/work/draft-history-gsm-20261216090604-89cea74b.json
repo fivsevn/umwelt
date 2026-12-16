@@ -1,0 +1,1719 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261216090604-89cea74b",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "刚看见个标题，叫“一起搭个越冬窝”。我倒想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-16T09:07:03.811Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-16T09:07:04.013Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了。",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-16T09:07:59.198Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-16T09:07:59.343Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "刷到一条巴西的新闻，说当地当宠物卖的外来爬行动物销量猛涨。专家警告，这可能带来一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-16T09:08:33.364Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西那边，外来爬行动物当宠物卖，销量猛涨。专家警告，可能会引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-16T09:08:33.521Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西那边，外来爬行动物当宠物卖，销量猛涨。专家警告，可能会引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-04",
+          "author": "guest-fd9394ae73b9c835",
+          "guest": {
+            "name": "5057七号"
+          },
+          "createdAt": "2026-12-16T09:01:50.441Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-16T09:09:24.814Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西那边，外来爬行动物当宠物卖，销量猛涨。专家警告，可能会引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-04",
+          "author": "guest-fd9394ae73b9c835",
+          "guest": {
+            "name": "5057七号"
+          },
+          "createdAt": "2026-12-16T09:01:50.441Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-16T09:09:24.989Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西那边，外来爬行动物当宠物卖，销量猛涨。专家警告，可能会引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-04",
+          "author": "guest-fd9394ae73b9c835",
+          "guest": {
+            "name": "5057七号"
+          },
+          "createdAt": "2026-12-16T09:01:50.441Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-05",
+          "author": "guest-17430741d1ec8b46",
+          "guest": {
+            "name": "uki9627"
+          },
+          "createdAt": "2026-12-16T08:04:52.418Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "你怎么认出是刚才那只的？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-16T09:10:03.703Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西那边，外来爬行动物当宠物卖，销量猛涨。专家警告，可能会引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-04",
+          "author": "guest-fd9394ae73b9c835",
+          "guest": {
+            "name": "5057七号"
+          },
+          "createdAt": "2026-12-16T09:01:50.441Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-05",
+          "author": "guest-17430741d1ec8b46",
+          "guest": {
+            "name": "uki9627"
+          },
+          "createdAt": "2026-12-16T08:04:52.418Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "你还认得出哪只是刚才那只？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-16T09:10:03.841Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西外来爬宠销量猛涨，专家警告可能引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-04",
+          "author": "guest-fd9394ae73b9c835",
+          "guest": {
+            "name": "5057七号"
+          },
+          "createdAt": "2026-12-16T09:01:50.441Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-05",
+          "author": "guest-17430741d1ec8b46",
+          "guest": {
+            "name": "uki9627"
+          },
+          "createdAt": "2026-12-16T08:04:52.418Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "你还认得出哪只是刚才那只？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-16T09:10:23.881Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西外来爬宠销量猛涨，专家警告可能引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-04",
+          "author": "guest-fd9394ae73b9c835",
+          "guest": {
+            "name": "5057七号"
+          },
+          "createdAt": "2026-12-16T09:01:50.441Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-05",
+          "author": "guest-17430741d1ec8b46",
+          "guest": {
+            "name": "uki9627"
+          },
+          "createdAt": "2026-12-16T08:04:52.418Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "你还认得出哪只是刚才那只？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-06",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T08:44:48.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "我这边玻璃上这两个黑点总一块儿动，该算一只吧？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/double-speck.webp",
+              "alt": "斜看玻璃，两个挨得很近的小黑点一深一浅。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-16T09:10:53.678Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西外来爬宠销量猛涨，专家警告可能引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-04",
+          "author": "guest-fd9394ae73b9c835",
+          "guest": {
+            "name": "5057七号"
+          },
+          "createdAt": "2026-12-16T09:01:50.441Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-05",
+          "author": "guest-17430741d1ec8b46",
+          "guest": {
+            "name": "uki9627"
+          },
+          "createdAt": "2026-12-16T08:04:52.418Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "你还认得出哪只是刚才那只？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-06",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T08:44:48.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "那我这边玻璃上这两个点，总一块儿动，算一只吧？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/double-speck.webp",
+              "alt": "斜看玻璃，两个挨得很近的小黑点一深一浅。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-16T09:10:53.836Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西外来爬宠销量猛涨，专家警告可能引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-04",
+          "author": "guest-fd9394ae73b9c835",
+          "guest": {
+            "name": "5057七号"
+          },
+          "createdAt": "2026-12-16T09:01:50.441Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-05",
+          "author": "guest-17430741d1ec8b46",
+          "guest": {
+            "name": "uki9627"
+          },
+          "createdAt": "2026-12-16T08:04:52.418Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "你还认得出哪只是刚才那只？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-06",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T08:44:48.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "那我这边玻璃上这两个点，总一块儿动，算一只吧？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/double-speck.webp",
+              "alt": "斜看玻璃，两个挨得很近的小黑点一深一浅。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-07",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:45:32.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-06",
+          "text": "我先算一只。左边那只连翅膀都看得清，右边那个淡淡的，我盯了一会儿，越看越像它在玻璃上的影子。\n\n不过你问错守宫了，我现在看见一只就嫌多。你看我那碟水，中间空那么大一片，它随便漂哪儿不好？我好容易绕到另一头，刚把嘴低下去，又是那两片翅膀。让它自己喝吧。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-16T09:11:51.977Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西外来爬宠销量猛涨，专家警告可能引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-04",
+          "author": "guest-fd9394ae73b9c835",
+          "guest": {
+            "name": "5057七号"
+          },
+          "createdAt": "2026-12-16T09:01:50.441Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-05",
+          "author": "guest-17430741d1ec8b46",
+          "guest": {
+            "name": "uki9627"
+          },
+          "createdAt": "2026-12-16T08:04:52.418Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "你还认得出哪只是刚才那只？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-06",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T08:44:48.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "那我这边玻璃上这两个点，总一块儿动，算一只吧？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/double-speck.webp",
+              "alt": "斜看玻璃，两个挨得很近的小黑点一深一浅。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-07",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:45:32.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-06",
+          "text": "算一只吧，右边那个淡淡的像它的影子。\n\n你问我，我现在一只都嫌多。你看我那碟水，中间空那么大一片，它随便漂哪儿不好？我好容易绕到另一头，刚把嘴低下去，又是那两片翅膀。\n\n让它自己喝吧。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-16T09:11:52.140Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西外来爬宠销量猛涨，专家警告可能引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-04",
+          "author": "guest-fd9394ae73b9c835",
+          "guest": {
+            "name": "5057七号"
+          },
+          "createdAt": "2026-12-16T09:01:50.441Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-05",
+          "author": "guest-17430741d1ec8b46",
+          "guest": {
+            "name": "uki9627"
+          },
+          "createdAt": "2026-12-16T08:04:52.418Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "你还认得出哪只是刚才那只？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-06",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T08:44:48.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "那我这边玻璃上这两个点，总一块儿动，算一只吧？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/double-speck.webp",
+              "alt": "玻璃上有一只深色小飞虫，右边紧挨着一个相似的浅色轮廓。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-07",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:45:32.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-06",
+          "text": "算一只吧，右边那个淡淡的像它的影子。\n\n你问我，我现在一只都嫌多。你看我那碟水，中间空那么大一片，它随便漂哪儿不好？我好容易绕到另一头，刚把嘴低下去，又是那两片翅膀。\n\n让它自己喝吧。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-16T09:12:44.900Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西外来爬宠销量猛涨，专家警告可能引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-04",
+          "author": "guest-fd9394ae73b9c835",
+          "guest": {
+            "name": "5057七号"
+          },
+          "createdAt": "2026-12-16T09:01:50.441Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-05",
+          "author": "guest-17430741d1ec8b46",
+          "guest": {
+            "name": "uki9627"
+          },
+          "createdAt": "2026-12-16T08:04:52.418Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "你还认得出哪只是刚才那只？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-06",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T08:44:48.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "那我这边玻璃上这两个点，总一块儿动，算一只吧？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/double-speck.webp",
+              "alt": "玻璃上有一只深色小飞虫，右边紧挨着一个相似的浅色轮廓。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-07",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:45:32.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-06",
+          "text": "算一只吧，右边那个淡淡的像它的影子。\n\n你问我，我现在一只都嫌多。你看我那碟水，中间空那么大一片，它随便漂哪儿不好？我好容易绕到另一头，刚把嘴低下去，又是那两片翅膀。\n\n让它自己喝吧。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-08",
+          "author": "nightshift3",
+          "createdAt": "2026-12-15T09:27:39.866Z",
+          "replyTo": "gsm-20261214090146-8a7b775f-1e9ffc8b5599",
+          "text": "敢挪开眼吗？我赌它俩就等你回头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-16T09:13:10.889Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西外来爬宠销量猛涨，专家警告可能引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-04",
+          "author": "guest-fd9394ae73b9c835",
+          "guest": {
+            "name": "5057七号"
+          },
+          "createdAt": "2026-12-16T09:01:50.441Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-05",
+          "author": "guest-17430741d1ec8b46",
+          "guest": {
+            "name": "uki9627"
+          },
+          "createdAt": "2026-12-16T08:04:52.418Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "你还认得出哪只是刚才那只？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-06",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T08:44:48.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "那我这边玻璃上这两个点，总一块儿动，算一只吧？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/double-speck.webp",
+              "alt": "玻璃上有一只深色小飞虫，右边紧挨着一个相似的浅色轮廓。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-07",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:45:32.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-06",
+          "text": "算一只吧，右边那个淡淡的像它的影子。\n\n你问我，我现在一只都嫌多。你看我那碟水，中间空那么大一片，它随便漂哪儿不好？我好容易绕到另一头，刚把嘴低下去，又是那两片翅膀。\n\n让它自己喝吧。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-08",
+          "author": "nightshift3",
+          "createdAt": "2026-12-15T09:27:39.866Z",
+          "replyTo": "gsm-20261214090146-8a7b775f-1e9ffc8b5599",
+          "text": "盯了半天还舍不得挪开眼啊？我赌你一扭头它俩就并。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-16T09:13:11.052Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5d42281128938a65ff17227e156955945462768b6d671bbf5d60785118f0ab85",
+      "planDigest": "35a37f0e66a8212b18ad4a500c489be75b65735971f254290a88cf8747d55cd6",
+      "posts": [
+        {
+          "id": "gsm-20261216090604-89cea74b-d309754178ca",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T03:05:42.797Z",
+          "replyTo": null,
+          "text": "《跟 Froglife 一起搭个越冬窝》\n\n我就想看看，搭好了从哪儿钻进去？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:02:12.418Z",
+          "replyTo": null,
+          "text": "我都换到水碟另一边了，这只小飞虫怎么又漂到我嘴边来了？",
+          "likes": 5,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/gnat-at-rim.webp",
+              "alt": "一只小飞虫浮在水面上，紧挨着水碟边。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-0b5ad7d24ddf",
+          "author": "guest-626a84eaa9b8ff96",
+          "guest": {
+            "name": "路过1943"
+          },
+          "createdAt": "2026-12-16T08:11:09.808Z",
+          "replyTo": null,
+          "text": "巴西外来爬宠销量猛涨，专家警告可能引发一场“环境灾难”。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-04",
+          "author": "guest-fd9394ae73b9c835",
+          "guest": {
+            "name": "5057七号"
+          },
+          "createdAt": "2026-12-16T09:01:50.441Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "先别怪它呀，它的脚够得着碟沿吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-05",
+          "author": "guest-17430741d1ec8b46",
+          "guest": {
+            "name": "uki9627"
+          },
+          "createdAt": "2026-12-16T08:04:52.418Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "你还认得出哪只是刚才那只？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-06",
+          "author": "gecko404",
+          "createdAt": "2026-12-16T08:44:48.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-ec84cb4ea6f6",
+          "text": "那我这边玻璃上这两个点，总一块儿动，算一只吧？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261216090604-89cea74b-ec84cb4ea6f6/media/double-speck.webp",
+              "alt": "玻璃上有一只深色小飞虫，右边紧挨着一个相似的浅色轮廓。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/huh.webp",
+              "alt": "守宫坐着抬头张嘴，头顶有一个问号，粗尾巴盘在一旁。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-07",
+          "author": "guest-b24a5d5d773ed4a2",
+          "guest": {
+            "name": "小鹿_2155"
+          },
+          "createdAt": "2026-12-16T08:45:32.533Z",
+          "replyTo": "gsm-20261216090604-89cea74b-06",
+          "text": "算一只吧，右边那个淡淡的像它的影子。\n\n你问我，我现在一只都嫌多。你看我那碟水，中间空那么大一片，它随便漂哪儿不好？我好容易绕到另一头，刚把嘴低下去，又是那两片翅膀。\n\n让它自己喝吧。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261216090604-89cea74b-08",
+          "author": "nightshift3",
+          "createdAt": "2026-12-15T09:27:39.866Z",
+          "replyTo": "gsm-20261214090146-8a7b775f-1e9ffc8b5599",
+          "text": "你还真打算跟它俩耗啊？我赌你一扭头它俩就并。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-16T09:13:20.553Z"
+    }
+  ]
+}
