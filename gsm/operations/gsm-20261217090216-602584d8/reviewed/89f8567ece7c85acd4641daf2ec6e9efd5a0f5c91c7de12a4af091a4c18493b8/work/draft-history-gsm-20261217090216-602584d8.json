@@ -1,0 +1,859 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261217090216-602584d8",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "刚才本来要出去，前脚都搭到洞口了。试着把下巴也搁上去，还挺舒服。那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-17T09:03:19.982Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "本来要出去的，前脚都搭到洞口了。顺便把下巴也搁上去，还挺舒服。\n\n那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-17T09:03:20.103Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "本来要出去的，前脚都搭到洞口了。顺便把下巴也搁上去，还挺舒服。\n\n那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-42e96afa5891",
+          "author": "guest-4b22d50ad2e20c90",
+          "guest": {
+            "name": "8648七号"
+          },
+          "createdAt": "2026-12-17T08:29:04.001Z",
+          "replyTo": null,
+          "text": "蛇、蜥蜴、小乌龟，全是毛线钩的小玩偶！v(♥_♥)v~~ 我最想看看小蜥蜴的脚趾能钩得多小。介绍里说，这些玩偶是给小朋友和喜欢动物的人准备的，还附了免费的钩织图解。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-42e96afa5891/media/yarn-reptiles.webp",
+              "alt": "按文字想象的毛线玩偶。蓝布上有盘起的橙白小蛇、黄底带斑的蜥蜴和绿壳小龟。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-17T09:04:38.029Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "本来要出去的，前脚都搭到洞口了。顺便把下巴也搁上去，还挺舒服。\n\n那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-42e96afa5891",
+          "author": "guest-4b22d50ad2e20c90",
+          "guest": {
+            "name": "8648七号"
+          },
+          "createdAt": "2026-12-17T08:29:04.001Z",
+          "replyTo": null,
+          "text": "蛇、蜥蜴、小乌龟，都是毛线钩的！v(^_^)v~ v(♥_♥)v~~\n介绍里说是给小朋友和喜欢动物的人玩的，还附了免费图解！\n\nv(●_●)v~ 我就想看小蜥蜴那几根脚趾能钩得多小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-42e96afa5891/media/yarn-reptiles.webp",
+              "alt": "按文字想象的毛线玩偶。蓝布上有盘起的橙白小蛇、黄底带斑的蜥蜴和绿壳小龟。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-17T09:04:38.224Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "本来要出去的，前脚都搭到洞口了。顺便把下巴也搁上去，还挺舒服。\n\n那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-42e96afa5891",
+          "author": "guest-4b22d50ad2e20c90",
+          "guest": {
+            "name": "8648七号"
+          },
+          "createdAt": "2026-12-17T08:29:04.001Z",
+          "replyTo": null,
+          "text": "蛇、蜥蜴、小乌龟，都是毛线钩的！v(^_^)v~ v(♥_♥)v~~\n介绍里说是给小朋友和喜欢动物的人玩的，还附了免费图解！\n\nv(●_●)v~ 我就想看小蜥蜴那几根脚趾能钩得多小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-42e96afa5891/media/yarn-reptiles.webp",
+              "alt": "按文字想象的毛线玩偶。蓝布上有盘起的橙白小蛇、黄底带斑的蜥蜴和绿壳小龟。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-999e71d15f3d",
+          "author": "guest-bdbd88dd7783061c",
+          "guest": {
+            "name": "6194404"
+          },
+          "createdAt": "2026-12-17T08:53:57.225Z",
+          "replyTo": null,
+          "text": "尾巴刚扫平的那小块土，我一回头又给踩了个脚印。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-17T09:05:30.768Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "本来要出去的，前脚都搭到洞口了。顺便把下巴也搁上去，还挺舒服。\n\n那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-42e96afa5891",
+          "author": "guest-4b22d50ad2e20c90",
+          "guest": {
+            "name": "8648七号"
+          },
+          "createdAt": "2026-12-17T08:29:04.001Z",
+          "replyTo": null,
+          "text": "蛇、蜥蜴、小乌龟，都是毛线钩的！v(^_^)v~ v(♥_♥)v~~\n介绍里说是给小朋友和喜欢动物的人玩的，还附了免费图解！\n\nv(●_●)v~ 我就想看小蜥蜴那几根脚趾能钩得多小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-42e96afa5891/media/yarn-reptiles.webp",
+              "alt": "按文字想象的毛线玩偶。蓝布上有盘起的橙白小蛇、黄底带斑的蜥蜴和绿壳小龟。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-999e71d15f3d",
+          "author": "guest-bdbd88dd7783061c",
+          "guest": {
+            "name": "6194404"
+          },
+          "createdAt": "2026-12-17T08:53:57.225Z",
+          "replyTo": null,
+          "text": "这只蛾子停我窗上半天了，花翅膀朝外，我在里头净数它的毛腿了。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-17T09:05:56.983Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "本来要出去的，前脚都搭到洞口了。顺便把下巴也搁上去，还挺舒服。\n\n那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-42e96afa5891",
+          "author": "guest-4b22d50ad2e20c90",
+          "guest": {
+            "name": "8648七号"
+          },
+          "createdAt": "2026-12-17T08:29:04.001Z",
+          "replyTo": null,
+          "text": "蛇、蜥蜴、小乌龟，都是毛线钩的！v(^_^)v~ v(♥_♥)v~~\n介绍里说是给小朋友和喜欢动物的人玩的，还附了免费图解！\n\nv(●_●)v~ 我就想看小蜥蜴那几根脚趾能钩得多小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-42e96afa5891/media/yarn-reptiles.webp",
+              "alt": "按文字想象的毛线玩偶。蓝布上有盘起的橙白小蛇、黄底带斑的蜥蜴和绿壳小龟。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-999e71d15f3d",
+          "author": "guest-bdbd88dd7783061c",
+          "guest": {
+            "name": "6194404"
+          },
+          "createdAt": "2026-12-17T08:53:57.225Z",
+          "replyTo": null,
+          "text": "我就挪了下前脚，脚底那片干叶子咔嚓一声，显得我多笨重似的。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-999e71d15f3d/media/leaf-crackle.webp",
+              "alt": "一只守宫的前脚搭在树皮上的褐色干叶旁，叶片中间折起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-17T09:06:19.403Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "本来要出去的，前脚都搭到洞口了。顺便把下巴也搁上去，还挺舒服。\n\n那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-42e96afa5891",
+          "author": "guest-4b22d50ad2e20c90",
+          "guest": {
+            "name": "8648七号"
+          },
+          "createdAt": "2026-12-17T08:29:04.001Z",
+          "replyTo": null,
+          "text": "蛇、蜥蜴、小乌龟，都是毛线钩的！v(^_^)v~ v(♥_♥)v~~\n介绍里说是给小朋友和喜欢动物的人玩的，还附了免费图解！\n\nv(●_●)v~ 我就想看小蜥蜴那几根脚趾能钩得多小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-42e96afa5891/media/yarn-reptiles.webp",
+              "alt": "按文字想象的毛线玩偶。蓝布上有盘起的橙白小蛇、黄底带斑的蜥蜴和绿壳小龟。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-999e71d15f3d",
+          "author": "guest-bdbd88dd7783061c",
+          "guest": {
+            "name": "6194404"
+          },
+          "createdAt": "2026-12-17T08:53:57.225Z",
+          "replyTo": null,
+          "text": "我就挪了下前脚，底下那片干叶子咔嚓一声，显得我多笨重似的。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-999e71d15f3d/media/leaf-crackle.webp",
+              "alt": "一只守宫的前脚搭在树皮上的褐色干叶旁，叶片中间折起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-17T09:06:19.517Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "本来要出去的，前脚都搭到洞口了。顺便把下巴也搁上去，还挺舒服。\n\n那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-42e96afa5891",
+          "author": "guest-4b22d50ad2e20c90",
+          "guest": {
+            "name": "8648七号"
+          },
+          "createdAt": "2026-12-17T08:29:04.001Z",
+          "replyTo": null,
+          "text": "蛇、蜥蜴、小乌龟，都是毛线钩的！v(^_^)v~ v(♥_♥)v~~\n介绍里说是给小朋友和喜欢动物的人玩的，还附了免费图解！\n\nv(●_●)v~ 我就想看小蜥蜴那几根脚趾能钩得多小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-42e96afa5891/media/yarn-reptiles.webp",
+              "alt": "按文字想象的毛线玩偶。蓝布上有盘起的橙白小蛇、黄底带斑的蜥蜴和绿壳小龟。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-999e71d15f3d",
+          "author": "guest-bdbd88dd7783061c",
+          "guest": {
+            "name": "6194404"
+          },
+          "createdAt": "2026-12-17T08:53:57.225Z",
+          "replyTo": null,
+          "text": "我就挪了下前脚，底下那片干叶子咔嚓一声，显得我多笨重似的。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-999e71d15f3d/media/leaf-crackle.webp",
+              "alt": "一只守宫的前脚搭在树皮上的褐色干叶旁，叶片中间折起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-04",
+          "author": "guest-a18a287dbde4fcfd",
+          "guest": {
+            "name": "elle_2176"
+          },
+          "createdAt": "2026-12-17T08:17:50.125Z",
+          "replyTo": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "text": "趴着呗，非得出去显得勤快啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-17T09:07:01.236Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "本来要出去的，前脚都搭到洞口了。顺便把下巴也搁上去，还挺舒服。\n\n那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-42e96afa5891",
+          "author": "guest-4b22d50ad2e20c90",
+          "guest": {
+            "name": "8648七号"
+          },
+          "createdAt": "2026-12-17T08:29:04.001Z",
+          "replyTo": null,
+          "text": "蛇、蜥蜴、小乌龟，都是毛线钩的！v(^_^)v~ v(♥_♥)v~~\n介绍里说是给小朋友和喜欢动物的人玩的，还附了免费图解！\n\nv(●_●)v~ 我就想看小蜥蜴那几根脚趾能钩得多小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-42e96afa5891/media/yarn-reptiles.webp",
+              "alt": "按文字想象的毛线玩偶。蓝布上有盘起的橙白小蛇、黄底带斑的蜥蜴和绿壳小龟。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-999e71d15f3d",
+          "author": "guest-bdbd88dd7783061c",
+          "guest": {
+            "name": "6194404"
+          },
+          "createdAt": "2026-12-17T08:53:57.225Z",
+          "replyTo": null,
+          "text": "我就挪了下前脚，底下那片干叶子咔嚓一声，显得我多笨重似的。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-999e71d15f3d/media/leaf-crackle.webp",
+              "alt": "一只守宫的前脚搭在树皮上的褐色干叶旁，叶片中间折起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-04",
+          "author": "guest-a18a287dbde4fcfd",
+          "guest": {
+            "name": "elle_2176"
+          },
+          "createdAt": "2026-12-17T08:17:50.125Z",
+          "replyTo": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "text": "趴着呗，非得出去显得勤快啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-17T09:07:01.379Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "本来要出去的，前脚都搭到洞口了。顺便把下巴也搁上去，还挺舒服。\n\n那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-42e96afa5891",
+          "author": "guest-4b22d50ad2e20c90",
+          "guest": {
+            "name": "8648七号"
+          },
+          "createdAt": "2026-12-17T08:29:04.001Z",
+          "replyTo": null,
+          "text": "蛇、蜥蜴、小乌龟，都是毛线钩的！v(^_^)v~ v(♥_♥)v~~\n介绍里说是给小朋友和喜欢动物的人玩的，还附了免费图解！\n\nv(●_●)v~ 我就想看小蜥蜴那几根脚趾能钩得多小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-42e96afa5891/media/yarn-reptiles.webp",
+              "alt": "按文字想象的毛线玩偶。蓝布上有盘起的橙白小蛇、黄底带斑的蜥蜴和绿壳小龟。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-999e71d15f3d",
+          "author": "guest-bdbd88dd7783061c",
+          "guest": {
+            "name": "6194404"
+          },
+          "createdAt": "2026-12-17T08:53:57.225Z",
+          "replyTo": null,
+          "text": "我就挪了下前脚，底下那片干叶子咔嚓一声，显得我多笨重似的。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-999e71d15f3d/media/leaf-crackle.webp",
+              "alt": "守宫的一只前脚搭在褐色干叶上。叶脉横过脚趾前方，左边裂开了一小段。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-04",
+          "author": "guest-a18a287dbde4fcfd",
+          "guest": {
+            "name": "elle_2176"
+          },
+          "createdAt": "2026-12-17T08:17:50.125Z",
+          "replyTo": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "text": "趴着呗，非得出去显得勤快啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-17T09:07:14.678Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "本来要出去的，前脚都搭到洞口了。顺便把下巴也搁上去，还挺舒服。\n\n那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-42e96afa5891",
+          "author": "guest-4b22d50ad2e20c90",
+          "guest": {
+            "name": "8648七号"
+          },
+          "createdAt": "2026-12-17T08:29:04.001Z",
+          "replyTo": null,
+          "text": "蛇、蜥蜴、小乌龟，都是毛线钩的！v(^_^)v~ v(♥_♥)v~~\n介绍里说是给小朋友和喜欢动物的人玩的，还附了免费图解！\n\nv(●_●)v~ 我就想看小蜥蜴那几根脚趾能钩得多小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-42e96afa5891/media/yarn-reptiles.webp",
+              "alt": "按文字想象的毛线玩偶。蓝布上有盘起的橙白小蛇、黄底带斑的蜥蜴和绿壳小龟。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-999e71d15f3d",
+          "author": "guest-bdbd88dd7783061c",
+          "guest": {
+            "name": "6194404"
+          },
+          "createdAt": "2026-12-17T08:53:57.225Z",
+          "replyTo": null,
+          "text": "我就挪了下前脚，底下那片干叶子咔嚓一声，显得我多笨重似的。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-999e71d15f3d/media/leaf-crackle.webp",
+              "alt": "守宫的一只前脚搭在褐色干叶上。叶脉横过脚趾前方，左边裂开了一小段。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-04",
+          "author": "guest-a18a287dbde4fcfd",
+          "guest": {
+            "name": "elle_2176"
+          },
+          "createdAt": "2026-12-17T08:17:50.125Z",
+          "replyTo": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "text": "趴着呗，非得出去显得勤快啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-05",
+          "author": "guest-7a7e7705fe165938",
+          "guest": {
+            "name": "小椰7775"
+          },
+          "createdAt": "2026-12-17T08:31:12.125Z",
+          "replyTo": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "text": "看你说前脚都搭出去了，我还往下翻呢。就换了个地方搁下巴啊。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-17T09:07:29.258Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "本来要出去的，前脚都搭到洞口了。顺便把下巴也搁上去，还挺舒服。\n\n那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-42e96afa5891",
+          "author": "guest-4b22d50ad2e20c90",
+          "guest": {
+            "name": "8648七号"
+          },
+          "createdAt": "2026-12-17T08:29:04.001Z",
+          "replyTo": null,
+          "text": "蛇、蜥蜴、小乌龟，都是毛线钩的！v(^_^)v~ v(♥_♥)v~~\n介绍里说是给小朋友和喜欢动物的人玩的，还附了免费图解！\n\nv(●_●)v~ 我就想看小蜥蜴那几根脚趾能钩得多小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-42e96afa5891/media/yarn-reptiles.webp",
+              "alt": "按文字想象的毛线玩偶。蓝布上有盘起的橙白小蛇、黄底带斑的蜥蜴和绿壳小龟。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-999e71d15f3d",
+          "author": "guest-bdbd88dd7783061c",
+          "guest": {
+            "name": "6194404"
+          },
+          "createdAt": "2026-12-17T08:53:57.225Z",
+          "replyTo": null,
+          "text": "我就挪了下前脚，底下那片干叶子咔嚓一声，显得我多笨重似的。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-999e71d15f3d/media/leaf-crackle.webp",
+              "alt": "守宫的一只前脚搭在褐色干叶上。叶脉横过脚趾前方，左边裂开了一小段。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-04",
+          "author": "guest-a18a287dbde4fcfd",
+          "guest": {
+            "name": "elle_2176"
+          },
+          "createdAt": "2026-12-17T08:17:50.125Z",
+          "replyTo": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "text": "趴着呗，非得出去显得勤快啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-05",
+          "author": "guest-7a7e7705fe165938",
+          "guest": {
+            "name": "小椰7775"
+          },
+          "createdAt": "2026-12-17T08:31:12.125Z",
+          "replyTo": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "text": "我还当你要去哪儿呢。合着就给下巴换了个地方。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-17T09:07:29.383Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "05b35ad5ff1cfa24a4cad32b62bdf8f48cb7476bda3ebb963331f1031421be71",
+      "planDigest": "b3a3b4ac9e2f00690dfc91592cf84bbec27aa1fbc3191ec9c63231bcbada2490",
+      "posts": [
+        {
+          "id": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "author": "guest-7e808dc6b7f44016",
+          "guest": {
+            "name": "7128一一"
+          },
+          "createdAt": "2026-12-17T08:16:55.125Z",
+          "replyTo": null,
+          "text": "本来要出去的，前脚都搭到洞口了。顺便把下巴也搁上去，还挺舒服。\n\n那我再趴会儿。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-42e96afa5891",
+          "author": "guest-4b22d50ad2e20c90",
+          "guest": {
+            "name": "8648七号"
+          },
+          "createdAt": "2026-12-17T08:29:04.001Z",
+          "replyTo": null,
+          "text": "蛇、蜥蜴、小乌龟，都是毛线钩的！v(^_^)v~ v(♥_♥)v~~\n介绍里说是给小朋友和喜欢动物的人玩的，还附了免费图解！\n下面这张是照着介绍想象的。\n\nv(●_●)v~ 我就想看小蜥蜴那几根脚趾能钩得多小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-42e96afa5891/media/yarn-reptiles.webp",
+              "alt": "按文字想象的毛线玩偶。蓝布上有盘起的橙白小蛇、黄底带斑的蜥蜴和绿壳小龟。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-999e71d15f3d",
+          "author": "guest-bdbd88dd7783061c",
+          "guest": {
+            "name": "6194404"
+          },
+          "createdAt": "2026-12-17T08:53:57.225Z",
+          "replyTo": null,
+          "text": "我就挪了下前脚，底下那片干叶子咔嚓一声，显得我多笨重似的。",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261217090216-602584d8-999e71d15f3d/media/leaf-crackle.webp",
+              "alt": "守宫的一只前脚搭在褐色干叶上。叶脉横过脚趾前方，左边裂开了一小段。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-04",
+          "author": "guest-a18a287dbde4fcfd",
+          "guest": {
+            "name": "elle_2176"
+          },
+          "createdAt": "2026-12-17T08:17:50.125Z",
+          "replyTo": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "text": "趴着呗，非得出去显得勤快啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261217090216-602584d8-05",
+          "author": "guest-7a7e7705fe165938",
+          "guest": {
+            "name": "小椰7775"
+          },
+          "createdAt": "2026-12-17T08:31:12.125Z",
+          "replyTo": "gsm-20261217090216-602584d8-56b3fe3ad018",
+          "text": "我还当你要去哪儿呢。合着就给下巴换了个地方。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-17T09:08:20.281Z"
+    }
+  ]
+}

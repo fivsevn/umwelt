@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261217090216-602584d8",
+  "stage": "reviewed",
+  "sourceRevision": "e0efaa40f88b8a81b45e5d1cc370cb737d5437b7",
+  "files": [
+    {
+      "path": "media/posts/2026/12/gsm-20261217090216-602584d8-42e96afa5891/media/yarn-reptiles.webp",
+      "bytes": 149136,
+      "sha256": "e175588d681f9b77986deb8679887f4e04708af42dc64dace65e2bc228e457d9"
+    },
+    {
+      "path": "media/posts/2026/12/gsm-20261217090216-602584d8-999e71d15f3d/media/leaf-crackle.webp",
+      "bytes": 198364,
+      "sha256": "6bb7a9d7032236bde4e1eab26464e26623f03b106fc04d155de6bf53f034accc"
+    },
+    {
+      "path": "work/daily-material.json",
+      "bytes": 12716,
+      "sha256": "cf62374b23d97dcca653498f38d8ee9b7260f11d32af02ada780c22b3c495e0e"
+    },
+    {
+      "path": "work/draft-history-gsm-20261217090216-602584d8.json",
+      "bytes": 34042,
+      "sha256": "b032d5b77ec299e03e48a7544e0877dd7a114f7b4d4650ea8f391fcca7fa355d"
+    },
+    {
+      "path": "work/operation.json",
+      "bytes": 23860,
+      "sha256": "ab2a0d2f930c881d87fc9b7414b3f272788eb394486d7bd31bfc06fe26538044"
+    },
+    {
+      "path": "work/reading-index.json",
+      "bytes": 6593,
+      "sha256": "9bc938eed5da1dc4915b1d1ac354cc7bc6511fdabf4de73cd2cdf02308fd1a1f"
+    },
+    {
+      "path": "work/reading.md",
+      "bytes": 425631,
+      "sha256": "f931fd14780f917bc10a6884b7435ad3945170a92f989dc8b2489852722a44d9"
+    }
+  ]
+}
