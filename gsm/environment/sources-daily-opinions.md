@@ -57,18 +57,22 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-18 10:43:51（北京时间）
+采集时间：2026-12-19 10:39:53（北京时间）
 
 ### 讨论 1
 
-1. **发言者 1**：Just caught this little lizard shedding skin. Must feel so good. Like, Hey, now I'm a whole new lizard, anything is possible.  
+1. **发言者 1**：Aunque las hembras del escinco cocodrilo \(Tribolonotus gracilis\) tienen dos ovarios funcionales, solo el oviducto derecho, el equivalente a las trompas de Falopio, lo es. Así que los óvulos del ovario izquierdo deben desplazarse sin un conducto exclusivo. 📷Carl h reptiles  
    \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 I feel it itching\!
 
 ### 讨论 2
 
-1. **发言者 1**：Hello 某社区\! We're 发言者 1 — sharing practical care tips for ball python keepers. New to ball pythons? Start with our complete care guide: \[链接隐去\] BallPython Reptiles
+1. **发言者 1**：Hier ist eine Ringelnatter, die ich im April hab sich abkühlen sehen, da gab es hier schon heiße Tage, aber im Sumpf ging's.  
+   \[图片或视频省略，未读取画面\]
+
+2. **发言者 1**（回复第 1 条）：Falls ihr nicht wisst, wie klein die sind: Auf diesem Foto hab ich sie erst daheim gesehen, sie mich aber offenbar die ganze Zeit lang.  
+   \[图片或视频省略，未读取画面\]
+
+3. **发言者 1**（引用未收录发言）：\[某参与者\] Es war so ein "Da hat sich was bewegt" ... "Probably just the wind" moment
 
 ### 讨论 3
 
@@ -79,14 +83,12 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 2. **发言者 2**（回复第 1 条）：发言者 1 😂
 
-3. **发言者 3**（回复第 1 条）：发言者 1 😃🤗
-
-4. **发言者 4**（回复第 1 条）：发言者 1   
+3. **发言者 3**（回复第 1 条）：发言者 1   
    Jaaaaa🤣 🐊
 
-5. **发言者 5**（回复第 1 条）：发言者 1 cool\!\!\!\! Auch Dein Kommentar ist witzig\!
+4. **发言者 4**（回复第 1 条）：发言者 1 cool\!\!\!\! Auch Dein Kommentar ist witzig\!
 
-6. **发言者 6**（回复第 1 条）：发言者 1   
+5. **发言者 5**（回复第 1 条）：发言者 1   
    Huch. 🤢🤢🤢
 
 ### 讨论 4
@@ -104,55 +106,10 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 ### 讨论 5
 
-RSS 摘要。
-
-1. **发言者 1**：New Garter Snake Species Discovered In Mexico  
-     
-   The species, named Thamnophis citlaltepetl, was identified after Nathan Kutok, then a student at the University of Illinois Urbana-Champaign, noticed an unusual specimen while cataloguing snakes in the Illinois Natural History Survey’s Herpetology Collection in early 2022.
+1. **发言者 1**：Ameiva ameiva es un lagarto veloz que persigue a sus presas, caza persiguiendo a sus presas, que incluyen a anfibios, insectos, arañas, caracoles y otros reptiles, como lagartos y anfisbenas. 📷Franck Gueff reptiles  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 6
-
-1. **发言者 1**：Calotes versicolor \(I think\).  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 this is a beautiful lizard and a great photograph
-
-3. **发言者 1**（回复第 2 条）：发言者 2 Thank you\! I think it hadn't warmed up properly, because other than side-eyeing me when I was looking at it, it didn't bother to move away.
-
-4. **发言者 1**（回复第 2 条）：发言者 2 I heard somewhere that if you post a plant, a bird, a mammal, an insect, an arthropod, a fungus, and a reptile to fedi, you get to see some special traffic signs on your next drive. ;-\)
-
-5. **发言者 2**（回复第 4 条）：发言者 1   
-   Yes ,   
-   Please post those traffic signs too.   
-   Along side you also get lots of ⭐🌟's
-
-### 讨论 7
-
-1. **发言者 1**：Aruba rattlesnake  
-   Zoo Miami  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 8
-
-1. **发言者 1**：A gecko \(or something else, as if I would know\) at Malta National Aquarium, St. Paul's Bay, Malta, Jul 2026  
-     
-   Fujifilm X-S20 \| Sigma 18-50mm F/2.8 \| Darktable  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：I'm not a lizard expert, but geckos have smooth, frogile skin afaik. This seems like a bearded dragon or something in that vicinity\!
-
-3. **发言者 1**（回复第 2 条）：Google Lens says frilled lizard \(also known as frilled dragon\), so there, in case anyone else was wondering.
-
-### 讨论 9
-
-1. **发言者 1**：I'm setting up a large planted terrarium for hypothetical future inhabitants. Right now there are only plants and small inverts - some intentional \(springtails, isopods, and aquatic snails\), but others very much not so, like fungal gnats.   
-     
-   After some past positive experiences using them to control fungal gnats, I decided to plant two little butterworts in the terrarium a few weeks ago. Clearly, they've been busy\! They may not be as dramatic as pitcher or trap plans, but after trying several other carnivorous plants, I find butterworts hardy and hard-working; they're probably my favourite carnivorous plants now.  
-     
-   I've seen them catch springtails in the past, though I haven't known them to eradicate neighbouring springtails entirely; I imagine isopod manca could be at risk, but the adults are too big to get trapped. I'm in no hurry to house anybody bigger in this terrarium, so I have time to keep an eye on the invertebrate populations and see how they hold up.  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 10
 
 RSS 摘要。
 
@@ -160,15 +117,56 @@ RSS 摘要。
      
    Florida Fish and Wildlife Conservation Commission investigators charged David Eric Lewis, 55, with six felony counts of selling a venomous reptile, five felony counts of unlawful use of a two-way communication device, and 46 misdemeanors.
 
-### 讨论 11
+### 讨论 7
 
-1. **发言者 1**：News: 🦎 Over 1,000 reptile species depend entirely on rocky habitats, yet rock crushing machines in Australia can obliterate boulderfields at one hectare per hour. Rock-dwellers are 51% more likely to be critically endangered. Protect them now\!  ⛔️ \[某参与者\] Boycott4Wildlife Reptiles  
-   \[链接隐去\]
+1. **发言者 1**：Mauereidechse   
+     
+   Wachposten auf warmem Fels  
+     
+   .  
+     
+   .  
+     
+   .  
+   \[图片或视频省略，未读取画面\]
 
-### 讨论 12
+2. **发言者 2**（回复第 1 条）：发言者 1   
+   So misunderstood, but yet so beautiful 🦎
+
+3. **发言者 1**（回复第 2 条）：Each animal has its own beauty that makes it so special. Thank you very much for your lovely comment\!
+
+4. **发言者 2**（回复第 3 条）：发言者 1   
+   You’re absolutely right 😊
+
+### 讨论 8
 
 1. **发言者 1**：🐍 NEW: Dwarf reedsnakes evade predators by performing rapid cartwheels across the ground. Unlike human gymnastics learned through practice, this complex rolling behavior is hardwired directly into the animals’ DNA. Researchers continue to study the mechanics behind this unusual movement to understand how selective pressures shape locomotive adaptations in legless species.  
    👉 \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 9
+
+1. **发言者 1**：Watching from the water.  
+   An American Alligator rests among the aquatic vegetation at Cullinan Park. Its dark, textured scales provide excellent camouflage, while the positioning of its eyes, ears and nostrils allows it to remain largely submerged.  
+   📍 Cullinan Park, Sugar Land, TX  
+   📸 Sony α7R VI \+ FE 600mm GM \+ 1.4× TC  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 10
+
+1. **发言者 1**：Hello 某社区\! We're 发言者 1 — sharing practical care tips for ball python keepers. New to ball pythons? Start with our complete care guide: \[链接隐去\] BallPython Reptiles
+
+### 讨论 11
+
+RSS 摘要。
+
+1. **发言者 1**：New Garter Snake Species Discovered In Mexico  
+     
+   The species, named Thamnophis citlaltepetl, was identified after Nathan Kutok, then a student at the University of Illinois Urbana-Champaign, noticed an unusual specimen while cataloguing snakes in the Illinois Natural History Survey’s Herpetology Collection in early 2022.
+
+### 讨论 12
+
+1. **发言者 1**：The world’s largest skink 🌍🦎 is the Solomon Islands Skink, a lizard endemic to Melanesia 🇸🇧 They are ‘Near Threatened’ from palmoil and other threats, help them to survive 🌴☠️⛔️ Boycottpalmoil Boycott4Wildlife 发言者 1 \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
