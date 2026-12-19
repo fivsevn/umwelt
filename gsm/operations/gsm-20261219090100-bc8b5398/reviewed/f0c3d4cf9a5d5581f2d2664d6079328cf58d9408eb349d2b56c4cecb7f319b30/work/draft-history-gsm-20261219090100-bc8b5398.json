@@ -1,0 +1,1212 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261219090100-bc8b5398",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我刚在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，人家立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-19T09:02:14.090Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-19T09:02:14.255Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-18T15:45:08.184Z",
+          "replyTo": null,
+          "text": "有人说，四月里有几天已经挺热了，沼泽里倒还好。那人就在那儿看见一条水游蛇，说它正待着凉快呢。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:03:10.112Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-18T15:45:08.184Z",
+          "replyTo": null,
+          "text": "我先看见水纹，顺着往左才看见蛇头。\n\n拍照的人说，四月那会儿已经热了好几天，沼泽里倒还好，这条水游蛇就在那儿乘凉。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:03:10.223Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-18T15:45:08.184Z",
+          "replyTo": null,
+          "text": "我先看见水纹，顺着往左才看见蛇头。\n\n拍照的人说，四月那会儿已经热了好几天，沼泽里倒还好，这条水游蛇就在那儿乘凉。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "author": "guest-ec07b7ce95953ee7",
+          "guest": {
+            "name": "K21623"
+          },
+          "createdAt": "2026-12-18T20:47:00.809Z",
+          "replyTo": null,
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。我趴进去，下巴刚好搁在矮的地方。今天从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又把“凹”字翻出来看了一眼。行吧，字是方方正正的，我那块是歪的。名字我还想留着，今晚照旧去凹里趴会儿。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+              "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:05:30.190Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-18T15:45:08.184Z",
+          "replyTo": null,
+          "text": "我先看见水纹，顺着往左才看见蛇头。\n\n拍照的人说，四月那会儿已经热了好几天，沼泽里倒还好，这条水游蛇就在那儿乘凉。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "author": "guest-ec07b7ce95953ee7",
+          "guest": {
+            "name": "K21623"
+          },
+          "createdAt": "2026-12-18T20:47:00.809Z",
+          "replyTo": null,
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又找了两种字来看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+              "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:05:30.320Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-18T15:45:08.184Z",
+          "replyTo": null,
+          "text": "我先看见水纹，顺着往左才看见蛇头。\n\n拍照的人说，四月那会儿已经热了好几天，沼泽里倒还好，这条水游蛇就在那儿乘凉。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "author": "guest-ec07b7ce95953ee7",
+          "guest": {
+            "name": "K21623"
+          },
+          "createdAt": "2026-12-18T20:47:00.809Z",
+          "replyTo": null,
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又找了两种字来看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+              "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-04",
+          "author": "guest-4357293a3498a7dc",
+          "guest": {
+            "name": "1810树"
+          },
+          "createdAt": "2026-12-18T15:46:24.184Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "text": "拍照那人后来又说了一句，这蛇有多小呢？另一张照片里也有它，那人回家看照片才发现。照那人的说法，蛇倒像是从头到尾都看见他了。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/hidden.webp",
+              "alt": "按文字绘制的找蛇示意图。左边是浮萍，右边草叶交错，叶缝里露出一颗小蛇头。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:06:05.373Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-18T15:45:08.184Z",
+          "replyTo": null,
+          "text": "我先看见水纹，顺着往左才看见蛇头。\n\n拍照的人说，四月那会儿已经热了好几天，沼泽里倒还好，这条水游蛇就在那儿乘凉。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "author": "guest-ec07b7ce95953ee7",
+          "guest": {
+            "name": "K21623"
+          },
+          "createdAt": "2026-12-18T20:47:00.809Z",
+          "replyTo": null,
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又找了两种字来看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+              "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-04",
+          "author": "guest-4357293a3498a7dc",
+          "guest": {
+            "name": "1810树"
+          },
+          "createdAt": "2026-12-18T15:46:24.184Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "text": "你们猜这蛇有多小？拍照那人还发了另一张，说是回家看照片才发现里头有条蛇。蛇倒好，像是从头到尾都在看那人。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/hidden.webp",
+              "alt": "按文字绘制的找蛇示意图。左边是浮萍，右边草叶交错，叶缝里露出一颗小蛇头。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:06:05.502Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-18T15:45:08.184Z",
+          "replyTo": null,
+          "text": "我先看见水纹，顺着往左才看见蛇头。\n\n拍照的人说，四月里已经有几天挺热了，沼泽里倒还好，这条水游蛇就在那儿乘凉。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "author": "guest-ec07b7ce95953ee7",
+          "guest": {
+            "name": "K21623"
+          },
+          "createdAt": "2026-12-18T20:47:00.809Z",
+          "replyTo": null,
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又找了两种字来看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+              "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-04",
+          "author": "guest-4357293a3498a7dc",
+          "guest": {
+            "name": "1810树"
+          },
+          "createdAt": "2026-12-18T15:46:24.184Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "text": "你们猜这蛇有多小？拍照那人还发了另一张，说是回家看照片才发现里头有条蛇。蛇倒好，像是从头到尾都在看那人。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/hidden.webp",
+              "alt": "按文字绘制的找蛇示意图。左边是浮萍，右边草叶交错，叶缝里露出一颗小蛇头。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:06:18.635Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-18T15:45:08.184Z",
+          "replyTo": null,
+          "text": "我先看见水纹，顺着往左才看见蛇头。\n\n拍照的人说，四月里已经有几天挺热了，沼泽里倒还好，这条水游蛇就在那儿乘凉。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "author": "guest-ec07b7ce95953ee7",
+          "guest": {
+            "name": "K21623"
+          },
+          "createdAt": "2026-12-18T20:47:00.809Z",
+          "replyTo": null,
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又找了两种字来看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+              "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-04",
+          "author": "guest-4357293a3498a7dc",
+          "guest": {
+            "name": "1810树"
+          },
+          "createdAt": "2026-12-18T15:46:24.184Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "text": "你们猜这蛇有多小？拍照那人还发了另一张，说是回家看照片才发现里头有条蛇。蛇倒好，像是从头到尾都在看那人。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/hidden.webp",
+              "alt": "按文字绘制的找蛇示意图。左边是浮萍，右边草叶交错，叶缝里露出一颗小蛇头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-05",
+          "author": "guest-29dc681d08e69375",
+          "guest": {
+            "name": "Ryo_1769"
+          },
+          "createdAt": "2026-12-18T16:18:47.812Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "text": "我这儿这只一合翅就跟块旧树皮似的，也值得凑那么近看？",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-7650173f9aa6/media/bark.webp",
+              "alt": "一只灰褐色蛾子合着翅停在树皮上，翅上的暗纹和树皮裂纹颜色相近。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:07:06.875Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-18T15:45:08.184Z",
+          "replyTo": null,
+          "text": "我先看见水纹，顺着往左才看见蛇头。\n\n拍照的人说，四月里已经有几天挺热了，沼泽里倒还好，这条水游蛇就在那儿乘凉。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "author": "guest-ec07b7ce95953ee7",
+          "guest": {
+            "name": "K21623"
+          },
+          "createdAt": "2026-12-18T20:47:00.809Z",
+          "replyTo": null,
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又找了两种字来看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+              "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-04",
+          "author": "guest-4357293a3498a7dc",
+          "guest": {
+            "name": "1810树"
+          },
+          "createdAt": "2026-12-18T15:46:24.184Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "text": "你们猜这蛇有多小？拍照那人还发了另一张，说是回家看照片才发现里头有条蛇。蛇倒好，像是从头到尾都在看那人。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/hidden.webp",
+              "alt": "按文字绘制的找蛇示意图。左边是浮萍，右边草叶交错，叶缝里露出一颗小蛇头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-05",
+          "author": "guest-29dc681d08e69375",
+          "guest": {
+            "name": "Ryo_1769"
+          },
+          "createdAt": "2026-12-18T16:18:47.812Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "text": "我这边的一合翅就跟块旧树皮似的，有什么好看的。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-7650173f9aa6/media/bark.webp",
+              "alt": "一只灰褐色蛾子合着翅停在树皮上，翅上的暗纹和树皮裂纹颜色相近。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:07:07.040Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-18T15:45:08.184Z",
+          "replyTo": null,
+          "text": "我先看见水纹，顺着往左才看见蛇头。\n\n拍照的人说，四月里已经有几天挺热了，沼泽里倒还好，这条水游蛇就在那儿乘凉。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "author": "guest-ec07b7ce95953ee7",
+          "guest": {
+            "name": "K21623"
+          },
+          "createdAt": "2026-12-18T20:47:00.809Z",
+          "replyTo": null,
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又找了两种字来看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+              "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-04",
+          "author": "guest-4357293a3498a7dc",
+          "guest": {
+            "name": "1810树"
+          },
+          "createdAt": "2026-12-18T15:46:24.184Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "text": "你们猜这蛇有多小？拍照那人还发了另一张，说是回家看照片才发现里头有条蛇。蛇倒好，像是从头到尾都在看那人。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/hidden.webp",
+              "alt": "按文字绘制的找蛇示意图。左边是浮萍，右边草叶交错，叶缝里露出一颗小蛇头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-05",
+          "author": "guest-29dc681d08e69375",
+          "guest": {
+            "name": "Ryo_1769"
+          },
+          "createdAt": "2026-12-18T16:18:47.812Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "text": "我这边的一合翅就跟块旧树皮似的，有什么好看的。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-7650173f9aa6/media/bark.webp",
+              "alt": "一只灰褐色蛾子合着翅停在树皮上，翅上的暗纹和树皮裂纹颜色相近。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-06",
+          "author": "guest-d6e97732cfc8bbcc",
+          "guest": {
+            "name": "7936小鹿"
+          },
+          "createdAt": "2026-12-18T13:20:36.812Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "text": "都凑这么近了，也没顺眼瞧你一下？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:07:28.430Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-18T15:45:08.184Z",
+          "replyTo": null,
+          "text": "我先看见水纹，顺着往左才看见蛇头。\n\n拍照的人说，四月里已经有几天挺热了，沼泽里倒还好，这条水游蛇就在那儿乘凉。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "author": "guest-ec07b7ce95953ee7",
+          "guest": {
+            "name": "K21623"
+          },
+          "createdAt": "2026-12-18T20:47:00.809Z",
+          "replyTo": null,
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又找了两种字来看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+              "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-04",
+          "author": "guest-4357293a3498a7dc",
+          "guest": {
+            "name": "1810树"
+          },
+          "createdAt": "2026-12-18T15:46:24.184Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "text": "你们猜这蛇有多小？拍照那人还发了另一张，说是回家看照片才发现里头有条蛇。蛇倒好，像是从头到尾都在看那人。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/hidden.webp",
+              "alt": "按文字绘制的找蛇示意图。左边是浮萍，右边草叶交错，叶缝里露出一颗小蛇头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-05",
+          "author": "guest-29dc681d08e69375",
+          "guest": {
+            "name": "Ryo_1769"
+          },
+          "createdAt": "2026-12-18T16:18:47.812Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "text": "我这边的一合翅就跟块旧树皮似的，有什么好看的。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-7650173f9aa6/media/bark.webp",
+              "alt": "一只灰褐色蛾子合着翅停在树皮上，翅上的暗纹和树皮裂纹颜色相近。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-06",
+          "author": "guest-d6e97732cfc8bbcc",
+          "guest": {
+            "name": "7936小鹿"
+          },
+          "createdAt": "2026-12-18T13:20:36.812Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "text": "都凑这么近了，也没顺带瞧你一下？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:07:28.582Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-19T03:45:08.184Z",
+          "replyTo": null,
+          "text": "拍照的人说，四月里已经有几天挺热了，沼泽里倒还好，这条水游蛇就在那儿乘凉。\n\n看这张照着描述画的图，我先看见水纹，顺着往左才看见蛇头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "author": "guest-ec07b7ce95953ee7",
+          "guest": {
+            "name": "K21623"
+          },
+          "createdAt": "2026-12-19T07:47:00.809Z",
+          "replyTo": null,
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又找了两种字来看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+              "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-04",
+          "author": "guest-4357293a3498a7dc",
+          "guest": {
+            "name": "1810树"
+          },
+          "createdAt": "2026-12-19T03:46:24.184Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "text": "你们猜这蛇有多小？拍照那人还发了另一张，说是回家看照片才发现里头有条蛇。蛇倒好，像是从头到尾都在看那人。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/hidden.webp",
+              "alt": "按文字绘制的找蛇示意图。左边是浮萍，右边草叶交错，叶缝里露出一颗小蛇头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-05",
+          "author": "guest-29dc681d08e69375",
+          "guest": {
+            "name": "Ryo_1769"
+          },
+          "createdAt": "2026-12-18T16:18:47.812Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "text": "我这边的一合翅就跟块旧树皮似的，有什么好看的。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-7650173f9aa6/media/bark.webp",
+              "alt": "一只灰褐色蛾子合着翅停在树皮上，翅上的暗纹和树皮裂纹颜色相近。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-06",
+          "author": "guest-d6e97732cfc8bbcc",
+          "guest": {
+            "name": "7936小鹿"
+          },
+          "createdAt": "2026-12-18T13:20:36.812Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "text": "都凑这么近了，也没顺带瞧你一下？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:08:38.065Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-19T03:45:08.184Z",
+          "replyTo": null,
+          "text": "拍照的人说，四月里已经有几天挺热了，沼泽里倒还好，这条水游蛇就在那儿乘凉。\n\n看这张照着描述画的图，我先看见水纹，顺着往左才看见蛇头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "author": "guest-ec07b7ce95953ee7",
+          "guest": {
+            "name": "K21623"
+          },
+          "createdAt": "2026-12-19T07:47:00.809Z",
+          "replyTo": null,
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又换了两种字体看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+              "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-04",
+          "author": "guest-4357293a3498a7dc",
+          "guest": {
+            "name": "1810树"
+          },
+          "createdAt": "2026-12-19T03:46:24.184Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "text": "你们猜这蛇有多小？拍照那人还发了另一张，说是回家看照片才发现里头有条蛇。蛇倒好，像是从头到尾都在看那人。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/hidden.webp",
+              "alt": "按文字绘制的找蛇示意图。左边是浮萍，右边草叶交错，叶缝里露出一颗小蛇头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-05",
+          "author": "guest-29dc681d08e69375",
+          "guest": {
+            "name": "Ryo_1769"
+          },
+          "createdAt": "2026-12-18T16:18:47.812Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "text": "我这边的一合翅就跟块旧树皮似的，有什么好看的。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-7650173f9aa6/media/bark.webp",
+              "alt": "一只灰褐色蛾子合着翅停在树皮上，翅上的暗纹和树皮裂纹颜色相近。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-06",
+          "author": "guest-d6e97732cfc8bbcc",
+          "guest": {
+            "name": "7936小鹿"
+          },
+          "createdAt": "2026-12-18T13:20:36.812Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "text": "都凑这么近了，也没顺带瞧你一下？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:08:38.166Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "a223a98702238239ae5497ec44ad9fa6975167cc54add7015008d47283262bf8",
+      "planDigest": "39c39fc10c406e7804d3da498cd8e43ef20805043dcae2ef0e651ca986334afa",
+      "posts": [
+        {
+          "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "author": "guest-57092f3b02b41d99",
+          "guest": {
+            "name": "8836kiwi"
+          },
+          "createdAt": "2026-12-18T13:08:52.812Z",
+          "replyTo": null,
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "author": "twosteps8",
+          "createdAt": "2026-12-19T03:45:08.184Z",
+          "replyTo": null,
+          "text": "拍照的人说，四月里已经有几天挺热了，沼泽里倒还好，这条水游蛇就在那儿乘凉。\n\n看这张照着描述画的图，我先看见水纹，顺着往左才看见蛇头。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+              "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "author": "guest-ec07b7ce95953ee7",
+          "guest": {
+            "name": "K21623"
+          },
+          "createdAt": "2026-12-19T07:47:00.809Z",
+          "replyTo": null,
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又换了两种字体看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+              "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-04",
+          "author": "guest-4357293a3498a7dc",
+          "guest": {
+            "name": "1810树"
+          },
+          "createdAt": "2026-12-19T03:46:24.184Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-3a4845007b48",
+          "text": "你们猜这蛇有多小？拍照那人还发了另一张，说是回家看照片才发现里头有条蛇。蛇倒好，像是从头到尾都在看那人。\n\n照那段话画的这张，你们找找？",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/hidden.webp",
+              "alt": "按文字绘制的找蛇示意图。左边是浮萍，右边草叶交错，叶缝里露出一颗小蛇头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-05",
+          "author": "guest-29dc681d08e69375",
+          "guest": {
+            "name": "Ryo_1769"
+          },
+          "createdAt": "2026-12-18T16:18:47.812Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "text": "我这边的一合翅就跟块旧树皮似的，有什么好看的。",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261219090100-bc8b5398-7650173f9aa6/media/bark.webp",
+              "alt": "一只灰褐色蛾子合着翅停在树皮上，翅上的暗纹和树皮裂纹颜色相近。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261219090100-bc8b5398-06",
+          "author": "guest-d6e97732cfc8bbcc",
+          "guest": {
+            "name": "7936小鹿"
+          },
+          "createdAt": "2026-12-18T13:20:36.812Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+          "text": "都凑这么近了，也没顺带瞧你一下？",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-19T09:08:38.262Z"
+    }
+  ]
+}

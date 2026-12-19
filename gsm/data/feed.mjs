@@ -1,5 +1,47 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-ec07b7ce95953ee7": {
+    "handle": "guest-ec07b7ce95953ee7",
+    "name": "K21623",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-ec07b7ce95953ee7.webp?v=05a84418ff61",
+    "color": "sand"
+  },
+  "guest-4357293a3498a7dc": {
+    "handle": "guest-4357293a3498a7dc",
+    "name": "1810树",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-4357293a3498a7dc.webp?v=d880f2ec2809",
+    "color": "sand"
+  },
+  "twosteps8": {
+    "handle": "twosteps8",
+    "name": "两步远",
+    "bio": "出去看看，顺便认路。",
+    "avatarImage": "/gsm/assets/avatars/twosteps8.webp?v=05a84418ff61",
+    "color": "rose"
+  },
+  "guest-29dc681d08e69375": {
+    "handle": "guest-29dc681d08e69375",
+    "name": "Ryo_1769",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-29dc681d08e69375.webp?v=8ba191455bd7",
+    "color": "sand"
+  },
+  "guest-d6e97732cfc8bbcc": {
+    "handle": "guest-d6e97732cfc8bbcc",
+    "name": "7936小鹿",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-d6e97732cfc8bbcc.webp?v=f8a2a28d808e",
+    "color": "sand"
+  },
+  "guest-57092f3b02b41d99": {
+    "handle": "guest-57092f3b02b41d99",
+    "name": "8836kiwi",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-57092f3b02b41d99.webp?v=3a99410baa47",
+    "color": "sand"
+  },
   "leafback7": {
     "handle": "leafback7",
     "name": "叶背居民",
@@ -384,13 +426,6 @@ export const profiles = {
     "bio": "墙上也有路。",
     "avatarImage": "/gsm/assets/avatars/wallafterdark.webp?v=d880f2ec2809",
     "color": "sand"
-  },
-  "twosteps8": {
-    "handle": "twosteps8",
-    "name": "两步远",
-    "bio": "出去看看，顺便认路。",
-    "avatarImage": "/gsm/assets/avatars/twosteps8.webp?v=05a84418ff61",
-    "color": "rose"
   },
   "guest-ba43d564e957d555": {
     "handle": "guest-ba43d564e957d555",
@@ -1031,6 +1066,279 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
+    "date": "2026-12-19T15:47:00.809+08:00",
+    "createdAt": 1797666420809,
+    "author": "guest-ec07b7ce95953ee7",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又换了两种字体看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+          "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。",
+          "width": 760,
+          "height": 484
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又换了两种字体看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+          "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。",
+          "width": 760,
+          "height": 484
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我给常趴的那截木头起了个名，叫“凹”。从旁边看真挺像，两头高，中间矮一截。\n\n刚才从另一头过去才发现，两头差得远呢，一边齐着我的眼睛，另一边连下巴都托不住。我以前怎么会觉得它长得跟这个字一模一样？\n\n又换了两种字体看，还是我那块歪。名字我倒想留着。以后问我在哪儿，我就说在凹里。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261219090100-bc8b5398-218c5669ae35/media/glyph.webp",
+          "alt": "字形对照页里输入了“凹”。左边是黑体，右边是宋体，两个字的凹口都在中间。",
+          "width": 760,
+          "height": 484
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261219090100-bc8b5398-04",
+    "date": "2026-12-19T11:46:24.184+08:00",
+    "createdAt": 1797651984184,
+    "author": "guest-4357293a3498a7dc",
+    "likes": 1,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "你们猜这蛇有多小？拍照那人还发了另一张，说是回家看照片才发现里头有条蛇。蛇倒好，像是从头到尾都在看那人。\n\n照那段话画的这张，你们找找？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/hidden.webp",
+          "alt": "按文字绘制的找蛇示意图。左边是浮萍，右边草叶交错，叶缝里露出一颗小蛇头。",
+          "width": 1152,
+          "height": 768
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "你们猜这蛇有多小？拍照那人还发了另一张，说是回家看照片才发现里头有条蛇。蛇倒好，像是从头到尾都在看那人。\n\n照那段话画的这张，你们找找？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/hidden.webp",
+          "alt": "按文字绘制的找蛇示意图。左边是浮萍，右边草叶交错，叶缝里露出一颗小蛇头。",
+          "width": 1152,
+          "height": 768
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "你们猜这蛇有多小？拍照那人还发了另一张，说是回家看照片才发现里头有条蛇。蛇倒好，像是从头到尾都在看那人。\n\n照那段话画的这张，你们找找？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/hidden.webp",
+          "alt": "按文字绘制的找蛇示意图。左边是浮萍，右边草叶交错，叶缝里露出一颗小蛇头。",
+          "width": 1152,
+          "height": 768
+        }
+      ]
+    },
+    "replyTo": "gsm-20261219090100-bc8b5398-3a4845007b48"
+  },
+  {
+    "id": "gsm-20261219090100-bc8b5398-3a4845007b48",
+    "date": "2026-12-19T11:45:08.184+08:00",
+    "createdAt": 1797651908184,
+    "author": "twosteps8",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "拍照的人说，四月里已经有几天挺热了，沼泽里倒还好，这条水游蛇就在那儿乘凉。\n\n看这张照着描述画的图，我先看见水纹，顺着往左才看见蛇头。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+          "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。",
+          "width": 1152,
+          "height": 768
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "拍照的人说，四月里已经有几天挺热了，沼泽里倒还好，这条水游蛇就在那儿乘凉。\n\n看这张照着描述画的图，我先看见水纹，顺着往左才看见蛇头。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+          "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。",
+          "width": 1152,
+          "height": 768
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "拍照的人说，四月里已经有几天挺热了，沼泽里倒还好，这条水游蛇就在那儿乘凉。\n\n看这张照着描述画的图，我先看见水纹，顺着往左才看见蛇头。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261219090100-bc8b5398-3a4845007b48/media/marsh.webp",
+          "alt": "四月的沼泽，按文字绘制的示意图。水游蛇露着头向左游，颈后有一弯黄色，身后拖着两道水纹。",
+          "width": 1152,
+          "height": 768
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261219090100-bc8b5398-05",
+    "date": "2026-12-19T00:18:47.812+08:00",
+    "createdAt": 1797610727812,
+    "author": "guest-29dc681d08e69375",
+    "likes": 4,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我这边的一合翅就跟块旧树皮似的，有什么好看的。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261219090100-bc8b5398-7650173f9aa6/media/bark.webp",
+          "alt": "一只灰褐色蛾子合着翅停在树皮上，翅上的暗纹和树皮裂纹颜色相近。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我这边的一合翅就跟块旧树皮似的，有什么好看的。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261219090100-bc8b5398-7650173f9aa6/media/bark.webp",
+          "alt": "一只灰褐色蛾子合着翅停在树皮上，翅上的暗纹和树皮裂纹颜色相近。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我这边的一合翅就跟块旧树皮似的，有什么好看的。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261219090100-bc8b5398-7650173f9aa6/media/bark.webp",
+          "alt": "一只灰褐色蛾子合着翅停在树皮上，翅上的暗纹和树皮裂纹颜色相近。",
+          "width": 1152,
+          "height": 864
+        }
+      ]
+    },
+    "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6"
+  },
+  {
+    "id": "gsm-20261219090100-bc8b5398-06",
+    "date": "2026-12-18T21:20:36.812+08:00",
+    "createdAt": 1797600036812,
+    "author": "guest-d6e97732cfc8bbcc",
+    "likes": 6,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "都凑这么近了，也没顺带瞧你一下？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "都凑这么近了，也没顺带瞧你一下？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "都凑这么近了，也没顺带瞧你一下？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/speechless.webp",
+          "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261219090100-bc8b5398-7650173f9aa6"
+  },
+  {
+    "id": "gsm-20261219090100-bc8b5398-7650173f9aa6",
+    "date": "2026-12-18T21:08:52.812+08:00",
+    "createdAt": 1797599332812,
+    "author": "guest-57092f3b02b41d99",
+    "likes": 1,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我在玻璃边上趴了半天，外头那人都没回头。一只蛾子落我旁边，那人立马凑过来看了。那两片翅膀有这么好看吗。"
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261218090303-9e737583-05",
     "date": "2026-12-18T16:32:11.457+08:00",
