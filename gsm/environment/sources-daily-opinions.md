@@ -57,41 +57,9 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-19 10:39:53（北京时间）
+采集时间：2026-12-20 10:22:11（北京时间）
 
 ### 讨论 1
-
-1. **发言者 1**：Aunque las hembras del escinco cocodrilo \(Tribolonotus gracilis\) tienen dos ovarios funcionales, solo el oviducto derecho, el equivalente a las trompas de Falopio, lo es. Así que los óvulos del ovario izquierdo deben desplazarse sin un conducto exclusivo. 📷Carl h reptiles  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 2
-
-1. **发言者 1**：Hier ist eine Ringelnatter, die ich im April hab sich abkühlen sehen, da gab es hier schon heiße Tage, aber im Sumpf ging's.  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 1**（回复第 1 条）：Falls ihr nicht wisst, wie klein die sind: Auf diesem Foto hab ich sie erst daheim gesehen, sie mich aber offenbar die ganze Zeit lang.  
-   \[图片或视频省略，未读取画面\]
-
-3. **发言者 1**（引用未收录发言）：\[某参与者\] Es war so ein "Da hat sich was bewegt" ... "Probably just the wind" moment
-
-### 讨论 3
-
-1. **发言者 1**：FotoVorschlag 📷  
-   'Quadratisch''  
-   Irgendeine Schuppe wird schon zum Thema passen.  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 😂
-
-3. **发言者 3**（回复第 1 条）：发言者 1   
-   Jaaaaa🤣 🐊
-
-4. **发言者 4**（回复第 1 条）：发言者 1 cool\!\!\!\! Auch Dein Kommentar ist witzig\!
-
-5. **发言者 5**（回复第 1 条）：发言者 1   
-   Huch. 🤢🤢🤢
-
-### 讨论 4
 
 1. **发言者 1**：Mossy Leaf-tailed Gecko \(Uroplatus sikorae\)  
      
@@ -104,59 +72,15 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 2. **发言者 2**（回复第 1 条）：Wow...unbelievable\!
 
-### 讨论 5
+### 讨论 2
 
-1. **发言者 1**：Ameiva ameiva es un lagarto veloz que persigue a sus presas, caza persiguiendo a sus presas, que incluyen a anfibios, insectos, arañas, caracoles y otros reptiles, como lagartos y anfisbenas. 📷Franck Gueff reptiles  
+1. **发言者 1**：Common Collared Lizard  
+   Buck Farm Point, Kaibab National Forest, AZ  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 6
+2. **发言者 2**（回复第 1 条）：发言者 1 Beautiful shot. I love these guys, and I see them so seldom\!
 
-RSS 摘要。
-
-1. **发言者 1**：Florida Man Faces 57 Charges For Illegal Possession of Protected and Venomous Reptiles  
-     
-   Florida Fish and Wildlife Conservation Commission investigators charged David Eric Lewis, 55, with six felony counts of selling a venomous reptile, five felony counts of unlawful use of a two-way communication device, and 46 misdemeanors.
-
-### 讨论 7
-
-1. **发言者 1**：Mauereidechse   
-     
-   Wachposten auf warmem Fels  
-     
-   .  
-     
-   .  
-     
-   .  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1   
-   So misunderstood, but yet so beautiful 🦎
-
-3. **发言者 1**（回复第 2 条）：Each animal has its own beauty that makes it so special. Thank you very much for your lovely comment\!
-
-4. **发言者 2**（回复第 3 条）：发言者 1   
-   You’re absolutely right 😊
-
-### 讨论 8
-
-1. **发言者 1**：🐍 NEW: Dwarf reedsnakes evade predators by performing rapid cartwheels across the ground. Unlike human gymnastics learned through practice, this complex rolling behavior is hardwired directly into the animals’ DNA. Researchers continue to study the mechanics behind this unusual movement to understand how selective pressures shape locomotive adaptations in legless species.  
-   👉 \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 9
-
-1. **发言者 1**：Watching from the water.  
-   An American Alligator rests among the aquatic vegetation at Cullinan Park. Its dark, textured scales provide excellent camouflage, while the positioning of its eyes, ears and nostrils allows it to remain largely submerged.  
-   📍 Cullinan Park, Sugar Land, TX  
-   📸 Sony α7R VI \+ FE 600mm GM \+ 1.4× TC  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 10
-
-1. **发言者 1**：Hello 某社区\! We're 发言者 1 — sharing practical care tips for ball python keepers. New to ball pythons? Start with our complete care guide: \[链接隐去\] BallPython Reptiles
-
-### 讨论 11
+### 讨论 3
 
 RSS 摘要。
 
@@ -164,9 +88,46 @@ RSS 摘要。
      
    The species, named Thamnophis citlaltepetl, was identified after Nathan Kutok, then a student at the University of Illinois Urbana-Champaign, noticed an unusual specimen while cataloguing snakes in the Illinois Natural History Survey’s Herpetology Collection in early 2022.
 
-### 讨论 12
+### 讨论 4
+
+1. **发言者 1**：Aruba rattlesnake  
+   Zoo Miami  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 5
 
 1. **发言者 1**：The world’s largest skink 🌍🦎 is the Solomon Islands Skink, a lizard endemic to Melanesia 🇸🇧 They are ‘Near Threatened’ from palmoil and other threats, help them to survive 🌴☠️⛔️ Boycottpalmoil Boycott4Wildlife 发言者 1 \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 6
+
+1. **发言者 1**：Aunque las hembras del escinco cocodrilo \(Tribolonotus gracilis\) tienen dos ovarios funcionales, solo el oviducto derecho, el equivalente a las trompas de Falopio, lo es. Así que los óvulos del ovario izquierdo deben desplazarse sin un conducto exclusivo. 📷Carl h reptiles  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 7
+
+1. **发言者 1**：Calotes versicolor \(I think\).  
+   \[图片或视频省略，未读取画面\]
+
+2. **发言者 2**（回复第 1 条）：发言者 1 this is a beautiful lizard and a great photograph
+
+3. **发言者 1**（回复第 2 条）：发言者 2 Thank you\! I think it hadn't warmed up properly, because other than side-eyeing me when I was looking at it, it didn't bother to move away.
+
+4. **发言者 1**（回复第 2 条）：发言者 2 I heard somewhere that if you post a plant, a bird, a mammal, an insect, an arthropod, a fungus, and a reptile to fedi, you get to see some special traffic signs on your next drive. ;-\)
+
+5. **发言者 2**（回复第 4 条）：发言者 1   
+   Yes ,   
+   Please post those traffic signs too.   
+   Along side you also get lots of ⭐🌟's
+
+### 讨论 8
+
+1. **发言者 1**：Hello 某社区\! We're 发言者 1 — sharing practical care tips for ball python keepers. New to ball pythons? Start with our complete care guide: \[链接隐去\] BallPython Reptiles
+
+### 讨论 9
+
+1. **发言者 1**：🐍 NEW: Dwarf reedsnakes evade predators by performing rapid cartwheels across the ground. Unlike human gymnastics learned through practice, this complex rolling behavior is hardwired directly into the animals’ DNA. Researchers continue to study the mechanics behind this unusual movement to understand how selective pressures shape locomotive adaptations in legless species.  
+   👉 \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
