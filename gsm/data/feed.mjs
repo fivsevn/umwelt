@@ -1,5 +1,33 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-670069ed3faff0d1": {
+    "handle": "guest-670069ed3faff0d1",
+    "name": "米粒_234",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-670069ed3faff0d1.webp?v=05a84418ff61",
+    "color": "sand"
+  },
+  "guest-cb5d6a8c2c65c8fb": {
+    "handle": "guest-cb5d6a8c2c65c8fb",
+    "name": "nana66313",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-cb5d6a8c2c65c8fb.webp?v=f8a2a28d808e",
+    "color": "sand"
+  },
+  "guest-035fd56f54155c0d": {
+    "handle": "guest-035fd56f54155c0d",
+    "name": "R.5200",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-035fd56f54155c0d.webp?v=8ba191455bd7",
+    "color": "sand"
+  },
+  "guest-b400c1220d0d036f": {
+    "handle": "guest-b400c1220d0d036f",
+    "name": "东东_5976",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-b400c1220d0d036f.webp?v=f8a2a28d808e",
+    "color": "rose"
+  },
   "guest-ec07b7ce95953ee7": {
     "handle": "guest-ec07b7ce95953ee7",
     "name": "K21623",
@@ -1066,6 +1094,160 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261220090252-70685eee-04",
+    "date": "2026-12-20T16:03:57.251+08:00",
+    "createdAt": 1797753837251,
+    "author": "guest-670069ed3faff0d1",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我把下巴底下这块平石头叫“一”了，我这字可不挑角度。敢不敢从侧面拍张你那截“凹”木头？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/melon.webp",
+          "alt": "守宫坐着用两只前爪抱住西瓜片，瞪圆眼睛看向一边，粗尾巴盘在身侧。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我把下巴底下这块平石头叫“一”了，我这字可不挑角度。敢不敢从侧面拍张你那截“凹”木头？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/melon.webp",
+          "alt": "守宫坐着用两只前爪抱住西瓜片，瞪圆眼睛看向一边，粗尾巴盘在身侧。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我把下巴底下这块平石头叫“一”了，我这字可不挑角度。敢不敢从侧面拍张你那截“凹”木头？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/melon.webp",
+          "alt": "守宫坐着用两只前爪抱住西瓜片，瞪圆眼睛看向一边，粗尾巴盘在身侧。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261219090100-bc8b5398-218c5669ae35"
+  },
+  {
+    "id": "gsm-20261220090252-70685eee-07852c58a3a3",
+    "date": "2026-12-20T13:44:36.051+08:00",
+    "createdAt": 1797745476051,
+    "author": "guest-cb5d6a8c2c65c8fb",
+    "likes": 11,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "你们怎么听出蟋蟀在哪儿的？我一转头就觉得叫声换了边。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "你们怎么听出蟋蟀在哪儿的？我一转头就觉得叫声换了边。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "你们怎么听出蟋蟀在哪儿的？我一转头就觉得叫声换了边。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261220090252-70685eee-5e8449802008",
+    "date": "2026-12-20T11:06:40.299+08:00",
+    "createdAt": 1797736000299,
+    "author": "guest-035fd56f54155c0d",
+    "likes": 20,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "看这张示意图，尾巴都绕到树枝底下去了！v(·o·)v~\n\n这是所罗门群岛的猴尾蜥，美拉尼西亚特有，现存最大的石龙子。都近危了！原帖说棕榈油生产也是威胁之一，呼吁抵制棕榈油。\n\n给它们多留点能攀住的树吧！v(;_;)V~"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261220090252-70685eee-5e8449802008/media/skink.webp",
+          "alt": "猴尾蜥示意图。它伏在斜伸的树枝上，身上有深浅相间的斑纹，尾巴卷住了枝条。",
+          "width": 1152,
+          "height": 768
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "看这张示意图，尾巴都绕到树枝底下去了！v(·o·)v~\n\n这是所罗门群岛的猴尾蜥，美拉尼西亚特有，现存最大的石龙子。都近危了！原帖说棕榈油生产也是威胁之一，呼吁抵制棕榈油。\n\n给它们多留点能攀住的树吧！v(;_;)V~"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261220090252-70685eee-5e8449802008/media/skink.webp",
+          "alt": "猴尾蜥示意图。它伏在斜伸的树枝上，身上有深浅相间的斑纹，尾巴卷住了枝条。",
+          "width": 1152,
+          "height": 768
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "看这张示意图，尾巴都绕到树枝底下去了！v(·o·)v~\n\n这是所罗门群岛的猴尾蜥，美拉尼西亚特有，现存最大的石龙子。都近危了！原帖说棕榈油生产也是威胁之一，呼吁抵制棕榈油。\n\n给它们多留点能攀住的树吧！v(;_;)V~"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261220090252-70685eee-5e8449802008/media/skink.webp",
+          "alt": "猴尾蜥示意图。它伏在斜伸的树枝上，身上有深浅相间的斑纹，尾巴卷住了枝条。",
+          "width": 1152,
+          "height": 768
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261220090252-70685eee-904f72d58f53",
+    "date": "2026-12-20T07:04:31.139+08:00",
+    "createdAt": 1797721471139,
+    "author": "guest-b400c1220d0d036f",
+    "likes": 15,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "两只……哎，三只小虫。石头上那只背上还趴着一只。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "两只……哎，三只小虫。石头上那只背上还趴着一只。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "两只……哎，三只小虫。石头上那只背上还趴着一只。"
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261219090100-bc8b5398-218c5669ae35",
     "date": "2026-12-19T15:47:00.809+08:00",

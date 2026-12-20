@@ -1,0 +1,575 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261220090252-70685eee",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "b757316c064652749cae56cb413b4e85f99b0a6d98e3847713ce39679cdf1253",
+      "planDigest": "fe1db281c3128548816e33ea63af3c978eb78f80f54a9de3ab3420d30315c3a3",
+      "posts": [
+        {
+          "id": "gsm-20261220090252-70685eee-904f72d58f53",
+          "author": "guest-b400c1220d0d036f",
+          "guest": {
+            "name": "东东_5976"
+          },
+          "createdAt": "2026-12-19T23:04:31.139Z",
+          "replyTo": null,
+          "text": "我数岔了，石头上有三只小虫，刚才有一只趴在另一只背上。",
+          "likes": 15,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-20T09:05:24.254Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "b757316c064652749cae56cb413b4e85f99b0a6d98e3847713ce39679cdf1253",
+      "planDigest": "fe1db281c3128548816e33ea63af3c978eb78f80f54a9de3ab3420d30315c3a3",
+      "posts": [
+        {
+          "id": "gsm-20261220090252-70685eee-904f72d58f53",
+          "author": "guest-b400c1220d0d036f",
+          "guest": {
+            "name": "东东_5976"
+          },
+          "createdAt": "2026-12-19T23:04:31.139Z",
+          "replyTo": null,
+          "text": "两只……哎，三只小虫。石头上那两只刚才叠在一块儿了。",
+          "likes": 15,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-20T09:05:24.439Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "b757316c064652749cae56cb413b4e85f99b0a6d98e3847713ce39679cdf1253",
+      "planDigest": "fe1db281c3128548816e33ea63af3c978eb78f80f54a9de3ab3420d30315c3a3",
+      "posts": [
+        {
+          "id": "gsm-20261220090252-70685eee-904f72d58f53",
+          "author": "guest-b400c1220d0d036f",
+          "guest": {
+            "name": "东东_5976"
+          },
+          "createdAt": "2026-12-19T23:04:31.139Z",
+          "replyTo": null,
+          "text": "两只……哎，三只小虫。石头上那两只刚才叠在一块儿了。",
+          "likes": 15,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-5e8449802008",
+          "author": "guest-035fd56f54155c0d",
+          "guest": {
+            "name": "R.5200"
+          },
+          "createdAt": "2026-12-20T03:06:40.299Z",
+          "replyTo": null,
+          "text": "快看猴尾蜥！世界上最大的石龙子，美拉尼西亚特有。配图是另画的示意，我一眼就看见它那条粗尾巴，绕到树枝底下还勾得牢牢的。\n\n它的保护等级已经是近危了。原帖提到棕榈油生产是它面临的威胁之一，呼吁大家抵制棕榈油，帮猴尾蜥生存下去。给它们多留点能攀住的树吧！v(;_;)V~",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261220090252-70685eee-5e8449802008/media/skink.webp",
+              "alt": "猴尾蜥示意图。它伏在斜伸的树枝上，身上有深浅相间的斑纹，尾巴卷住了枝条。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-20T09:06:14.162Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "b757316c064652749cae56cb413b4e85f99b0a6d98e3847713ce39679cdf1253",
+      "planDigest": "fe1db281c3128548816e33ea63af3c978eb78f80f54a9de3ab3420d30315c3a3",
+      "posts": [
+        {
+          "id": "gsm-20261220090252-70685eee-904f72d58f53",
+          "author": "guest-b400c1220d0d036f",
+          "guest": {
+            "name": "东东_5976"
+          },
+          "createdAt": "2026-12-19T23:04:31.139Z",
+          "replyTo": null,
+          "text": "两只……哎，三只小虫。石头上那两只刚才叠在一块儿了。",
+          "likes": 15,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-5e8449802008",
+          "author": "guest-035fd56f54155c0d",
+          "guest": {
+            "name": "R.5200"
+          },
+          "createdAt": "2026-12-20T03:06:40.299Z",
+          "replyTo": null,
+          "text": "看这尾巴，绕到树枝底下还勾得牢牢的！v(·o·)v~\n\n这是所罗门群岛的猴尾蜥，美拉尼西亚特有，现存最大的石龙子。都近危了！原帖说棕榈油生产也是威胁之一，呼吁抵制棕榈油。\n\n给它们多留点能攀住的树吧！v(;_;)V~",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261220090252-70685eee-5e8449802008/media/skink.webp",
+              "alt": "猴尾蜥示意图。它伏在斜伸的树枝上，身上有深浅相间的斑纹，尾巴卷住了枝条。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-20T09:06:14.357Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "b757316c064652749cae56cb413b4e85f99b0a6d98e3847713ce39679cdf1253",
+      "planDigest": "fe1db281c3128548816e33ea63af3c978eb78f80f54a9de3ab3420d30315c3a3",
+      "posts": [
+        {
+          "id": "gsm-20261220090252-70685eee-904f72d58f53",
+          "author": "guest-b400c1220d0d036f",
+          "guest": {
+            "name": "东东_5976"
+          },
+          "createdAt": "2026-12-19T23:04:31.139Z",
+          "replyTo": null,
+          "text": "两只……哎，三只小虫。石头上那两只刚才叠在一块儿了。",
+          "likes": 15,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-5e8449802008",
+          "author": "guest-035fd56f54155c0d",
+          "guest": {
+            "name": "R.5200"
+          },
+          "createdAt": "2026-12-20T03:06:40.299Z",
+          "replyTo": null,
+          "text": "看这尾巴，绕到树枝底下还勾得牢牢的！v(·o·)v~\n\n这是所罗门群岛的猴尾蜥，美拉尼西亚特有，现存最大的石龙子。都近危了！原帖说棕榈油生产也是威胁之一，呼吁抵制棕榈油。\n\n给它们多留点能攀住的树吧！v(;_;)V~",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261220090252-70685eee-5e8449802008/media/skink.webp",
+              "alt": "猴尾蜥示意图。它伏在斜伸的树枝上，身上有深浅相间的斑纹，尾巴卷住了枝条。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-07852c58a3a3",
+          "author": "guest-cb5d6a8c2c65c8fb",
+          "guest": {
+            "name": "nana66313"
+          },
+          "createdAt": "2026-12-20T05:44:36.051Z",
+          "replyTo": null,
+          "text": "我一转头就觉得叫声换了边，你们是怎么听出蟋蟀在哪儿的？",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-20T09:06:41.347Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "b757316c064652749cae56cb413b4e85f99b0a6d98e3847713ce39679cdf1253",
+      "planDigest": "fe1db281c3128548816e33ea63af3c978eb78f80f54a9de3ab3420d30315c3a3",
+      "posts": [
+        {
+          "id": "gsm-20261220090252-70685eee-904f72d58f53",
+          "author": "guest-b400c1220d0d036f",
+          "guest": {
+            "name": "东东_5976"
+          },
+          "createdAt": "2026-12-19T23:04:31.139Z",
+          "replyTo": null,
+          "text": "两只……哎，三只小虫。石头上那两只刚才叠在一块儿了。",
+          "likes": 15,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-5e8449802008",
+          "author": "guest-035fd56f54155c0d",
+          "guest": {
+            "name": "R.5200"
+          },
+          "createdAt": "2026-12-20T03:06:40.299Z",
+          "replyTo": null,
+          "text": "看这尾巴，绕到树枝底下还勾得牢牢的！v(·o·)v~\n\n这是所罗门群岛的猴尾蜥，美拉尼西亚特有，现存最大的石龙子。都近危了！原帖说棕榈油生产也是威胁之一，呼吁抵制棕榈油。\n\n给它们多留点能攀住的树吧！v(;_;)V~",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261220090252-70685eee-5e8449802008/media/skink.webp",
+              "alt": "猴尾蜥示意图。它伏在斜伸的树枝上，身上有深浅相间的斑纹，尾巴卷住了枝条。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-07852c58a3a3",
+          "author": "guest-cb5d6a8c2c65c8fb",
+          "guest": {
+            "name": "nana66313"
+          },
+          "createdAt": "2026-12-20T05:44:36.051Z",
+          "replyTo": null,
+          "text": "你们怎么听出蟋蟀在哪儿的？我一转头就觉得叫声换了边。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-20T09:06:41.526Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "b757316c064652749cae56cb413b4e85f99b0a6d98e3847713ce39679cdf1253",
+      "planDigest": "fe1db281c3128548816e33ea63af3c978eb78f80f54a9de3ab3420d30315c3a3",
+      "posts": [
+        {
+          "id": "gsm-20261220090252-70685eee-904f72d58f53",
+          "author": "guest-b400c1220d0d036f",
+          "guest": {
+            "name": "东东_5976"
+          },
+          "createdAt": "2026-12-19T23:04:31.139Z",
+          "replyTo": null,
+          "text": "两只……哎，三只小虫。石头上那只背上还趴着一只。",
+          "likes": 15,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-5e8449802008",
+          "author": "guest-035fd56f54155c0d",
+          "guest": {
+            "name": "R.5200"
+          },
+          "createdAt": "2026-12-20T03:06:40.299Z",
+          "replyTo": null,
+          "text": "看这尾巴，绕到树枝底下还勾得牢牢的！v(·o·)v~\n\n这是所罗门群岛的猴尾蜥，美拉尼西亚特有，现存最大的石龙子。都近危了！原帖说棕榈油生产也是威胁之一，呼吁抵制棕榈油。\n\n给它们多留点能攀住的树吧！v(;_;)V~",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261220090252-70685eee-5e8449802008/media/skink.webp",
+              "alt": "猴尾蜥示意图。它伏在斜伸的树枝上，身上有深浅相间的斑纹，尾巴卷住了枝条。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-07852c58a3a3",
+          "author": "guest-cb5d6a8c2c65c8fb",
+          "guest": {
+            "name": "nana66313"
+          },
+          "createdAt": "2026-12-20T05:44:36.051Z",
+          "replyTo": null,
+          "text": "你们怎么听出蟋蟀在哪儿的？我一转头就觉得叫声换了边。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-20T09:07:15.900Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "b757316c064652749cae56cb413b4e85f99b0a6d98e3847713ce39679cdf1253",
+      "planDigest": "fe1db281c3128548816e33ea63af3c978eb78f80f54a9de3ab3420d30315c3a3",
+      "posts": [
+        {
+          "id": "gsm-20261220090252-70685eee-904f72d58f53",
+          "author": "guest-b400c1220d0d036f",
+          "guest": {
+            "name": "东东_5976"
+          },
+          "createdAt": "2026-12-19T23:04:31.139Z",
+          "replyTo": null,
+          "text": "两只……哎，三只小虫。石头上那只背上还趴着一只。",
+          "likes": 15,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-5e8449802008",
+          "author": "guest-035fd56f54155c0d",
+          "guest": {
+            "name": "R.5200"
+          },
+          "createdAt": "2026-12-20T03:06:40.299Z",
+          "replyTo": null,
+          "text": "看这尾巴，绕到树枝底下还勾得牢牢的！v(·o·)v~\n\n这是所罗门群岛的猴尾蜥，美拉尼西亚特有，现存最大的石龙子。都近危了！原帖说棕榈油生产也是威胁之一，呼吁抵制棕榈油。\n\n给它们多留点能攀住的树吧！v(;_;)V~",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261220090252-70685eee-5e8449802008/media/skink.webp",
+              "alt": "猴尾蜥示意图。它伏在斜伸的树枝上，身上有深浅相间的斑纹，尾巴卷住了枝条。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-07852c58a3a3",
+          "author": "guest-cb5d6a8c2c65c8fb",
+          "guest": {
+            "name": "nana66313"
+          },
+          "createdAt": "2026-12-20T05:44:36.051Z",
+          "replyTo": null,
+          "text": "你们怎么听出蟋蟀在哪儿的？我一转头就觉得叫声换了边。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-04",
+          "author": "guest-670069ed3faff0d1",
+          "guest": {
+            "name": "米粒_234"
+          },
+          "createdAt": "2026-12-20T08:03:57.251Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "text": "我把下巴底下这块平石头叫“一”了，我这字可不挑角度。来，敢不敢把你那个“凹”也侧着拍一张？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/melon.webp",
+              "alt": "守宫坐着用两只前爪抱住西瓜片，瞪圆眼睛看向一边，粗尾巴盘在身侧。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-20T09:07:39.882Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "b757316c064652749cae56cb413b4e85f99b0a6d98e3847713ce39679cdf1253",
+      "planDigest": "fe1db281c3128548816e33ea63af3c978eb78f80f54a9de3ab3420d30315c3a3",
+      "posts": [
+        {
+          "id": "gsm-20261220090252-70685eee-904f72d58f53",
+          "author": "guest-b400c1220d0d036f",
+          "guest": {
+            "name": "东东_5976"
+          },
+          "createdAt": "2026-12-19T23:04:31.139Z",
+          "replyTo": null,
+          "text": "两只……哎，三只小虫。石头上那只背上还趴着一只。",
+          "likes": 15,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-5e8449802008",
+          "author": "guest-035fd56f54155c0d",
+          "guest": {
+            "name": "R.5200"
+          },
+          "createdAt": "2026-12-20T03:06:40.299Z",
+          "replyTo": null,
+          "text": "看这尾巴，绕到树枝底下还勾得牢牢的！v(·o·)v~\n\n这是所罗门群岛的猴尾蜥，美拉尼西亚特有，现存最大的石龙子。都近危了！原帖说棕榈油生产也是威胁之一，呼吁抵制棕榈油。\n\n给它们多留点能攀住的树吧！v(;_;)V~",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261220090252-70685eee-5e8449802008/media/skink.webp",
+              "alt": "猴尾蜥示意图。它伏在斜伸的树枝上，身上有深浅相间的斑纹，尾巴卷住了枝条。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-07852c58a3a3",
+          "author": "guest-cb5d6a8c2c65c8fb",
+          "guest": {
+            "name": "nana66313"
+          },
+          "createdAt": "2026-12-20T05:44:36.051Z",
+          "replyTo": null,
+          "text": "你们怎么听出蟋蟀在哪儿的？我一转头就觉得叫声换了边。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-04",
+          "author": "guest-670069ed3faff0d1",
+          "guest": {
+            "name": "米粒_234"
+          },
+          "createdAt": "2026-12-20T08:03:57.251Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "text": "我把下巴底下这块平石头叫“一”了，我这字可不挑角度。敢不敢把你那个“凹”也侧着拍一张？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/melon.webp",
+              "alt": "守宫坐着用两只前爪抱住西瓜片，瞪圆眼睛看向一边，粗尾巴盘在身侧。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-20T09:07:40.074Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "b757316c064652749cae56cb413b4e85f99b0a6d98e3847713ce39679cdf1253",
+      "planDigest": "fe1db281c3128548816e33ea63af3c978eb78f80f54a9de3ab3420d30315c3a3",
+      "posts": [
+        {
+          "id": "gsm-20261220090252-70685eee-904f72d58f53",
+          "author": "guest-b400c1220d0d036f",
+          "guest": {
+            "name": "东东_5976"
+          },
+          "createdAt": "2026-12-19T23:04:31.139Z",
+          "replyTo": null,
+          "text": "两只……哎，三只小虫。石头上那只背上还趴着一只。",
+          "likes": 15,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-5e8449802008",
+          "author": "guest-035fd56f54155c0d",
+          "guest": {
+            "name": "R.5200"
+          },
+          "createdAt": "2026-12-20T03:06:40.299Z",
+          "replyTo": null,
+          "text": "看这张示意图，尾巴都绕到树枝底下去了！v(·o·)v~\n\n这是所罗门群岛的猴尾蜥，美拉尼西亚特有，现存最大的石龙子。都近危了！原帖说棕榈油生产也是威胁之一，呼吁抵制棕榈油。\n\n给它们多留点能攀住的树吧！v(;_;)V~",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261220090252-70685eee-5e8449802008/media/skink.webp",
+              "alt": "猴尾蜥示意图。它伏在斜伸的树枝上，身上有深浅相间的斑纹，尾巴卷住了枝条。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-07852c58a3a3",
+          "author": "guest-cb5d6a8c2c65c8fb",
+          "guest": {
+            "name": "nana66313"
+          },
+          "createdAt": "2026-12-20T05:44:36.051Z",
+          "replyTo": null,
+          "text": "你们怎么听出蟋蟀在哪儿的？我一转头就觉得叫声换了边。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-04",
+          "author": "guest-670069ed3faff0d1",
+          "guest": {
+            "name": "米粒_234"
+          },
+          "createdAt": "2026-12-20T08:03:57.251Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "text": "我把下巴底下这块平石头叫“一”了，我这字可不挑角度。敢不敢把你那个“凹”也侧着拍一张？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/melon.webp",
+              "alt": "守宫坐着用两只前爪抱住西瓜片，瞪圆眼睛看向一边，粗尾巴盘在身侧。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-20T09:08:26.775Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "b757316c064652749cae56cb413b4e85f99b0a6d98e3847713ce39679cdf1253",
+      "planDigest": "fe1db281c3128548816e33ea63af3c978eb78f80f54a9de3ab3420d30315c3a3",
+      "posts": [
+        {
+          "id": "gsm-20261220090252-70685eee-904f72d58f53",
+          "author": "guest-b400c1220d0d036f",
+          "guest": {
+            "name": "东东_5976"
+          },
+          "createdAt": "2026-12-19T23:04:31.139Z",
+          "replyTo": null,
+          "text": "两只……哎，三只小虫。石头上那只背上还趴着一只。",
+          "likes": 15,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-5e8449802008",
+          "author": "guest-035fd56f54155c0d",
+          "guest": {
+            "name": "R.5200"
+          },
+          "createdAt": "2026-12-20T03:06:40.299Z",
+          "replyTo": null,
+          "text": "看这张示意图，尾巴都绕到树枝底下去了！v(·o·)v~\n\n这是所罗门群岛的猴尾蜥，美拉尼西亚特有，现存最大的石龙子。都近危了！原帖说棕榈油生产也是威胁之一，呼吁抵制棕榈油。\n\n给它们多留点能攀住的树吧！v(;_;)V~",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261220090252-70685eee-5e8449802008/media/skink.webp",
+              "alt": "猴尾蜥示意图。它伏在斜伸的树枝上，身上有深浅相间的斑纹，尾巴卷住了枝条。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-07852c58a3a3",
+          "author": "guest-cb5d6a8c2c65c8fb",
+          "guest": {
+            "name": "nana66313"
+          },
+          "createdAt": "2026-12-20T05:44:36.051Z",
+          "replyTo": null,
+          "text": "你们怎么听出蟋蟀在哪儿的？我一转头就觉得叫声换了边。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261220090252-70685eee-04",
+          "author": "guest-670069ed3faff0d1",
+          "guest": {
+            "name": "米粒_234"
+          },
+          "createdAt": "2026-12-20T08:03:57.251Z",
+          "replyTo": "gsm-20261219090100-bc8b5398-218c5669ae35",
+          "text": "我把下巴底下这块平石头叫“一”了，我这字可不挑角度。敢不敢从侧面拍张你那截“凹”木头？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/melon.webp",
+              "alt": "守宫坐着用两只前爪抱住西瓜片，瞪圆眼睛看向一边，粗尾巴盘在身侧。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-20T09:08:26.944Z"
+    }
+  ]
+}
