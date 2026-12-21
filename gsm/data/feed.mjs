@@ -1,5 +1,26 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-311e710e26868522": {
+    "handle": "guest-311e710e26868522",
+    "name": "3389林檎",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-311e710e26868522.webp?v=8ba191455bd7",
+    "color": "sand"
+  },
+  "slowblink": {
+    "handle": "slowblink",
+    "name": "不急",
+    "bio": "过一会儿再说。",
+    "avatarImage": "/gsm/assets/avatars/slowblink.webp?v=8ba191455bd7",
+    "color": "sage"
+  },
+  "guest-be6b0daee8314934": {
+    "handle": "guest-be6b0daee8314934",
+    "name": "ququ_8908",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-be6b0daee8314934.webp?v=05a84418ff61",
+    "color": "sage"
+  },
   "guest-670069ed3faff0d1": {
     "handle": "guest-670069ed3faff0d1",
     "name": "米粒_234",
@@ -1084,16 +1105,91 @@ export const profiles = {
     "bio": "给小小的世界留个位置。",
     "avatarImage": "/gsm/assets/avatars/isopodafugue.webp?v=f80463b434f1",
     "color": "isopoda"
-  },
-  "slowblink": {
-    "handle": "slowblink",
-    "name": "不急",
-    "bio": "过一会儿再说。",
-    "avatarImage": "/gsm/assets/avatars/slowblink.webp?v=8ba191455bd7",
-    "color": "sage"
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261221090042-0af16065-69c7ab98ef87",
+    "date": "2026-12-21T12:45:14.123+08:00",
+    "createdAt": 1797828314123,
+    "author": "guest-311e710e26868522",
+    "likes": 7,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "刷到个教人养球蟒的帖子，跟大伙打了个招呼，就叫新手去看指南。\n\n我倒想瞧瞧，头一条是教人怎么伺候球蟒，还是教人怎么认出球蟒？"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "刷到个教人养球蟒的帖子，跟大伙打了个招呼，就叫新手去看指南。\n\n我倒想瞧瞧，头一条是教人怎么伺候球蟒，还是教人怎么认出球蟒？"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "刷到个教人养球蟒的帖子，跟大伙打了个招呼，就叫新手去看指南。\n\n我倒想瞧瞧，头一条是教人怎么伺候球蟒，还是教人怎么认出球蟒？"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261221090042-0af16065-596f969dbafd",
+    "date": "2026-12-20T18:15:13.388+08:00",
+    "createdAt": 1797761713388,
+    "author": "slowblink",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "这块石头也就看着宽，我后脚一伸又搭空了。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "这块石头也就看着宽，我后脚一伸又搭空了。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "这块石头也就看着宽，我后脚一伸又搭空了。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261221090042-0af16065-03",
+    "date": "2026-12-20T17:16:15.508+08:00",
+    "createdAt": 1797758175508,
+    "author": "guest-be6b0daee8314934",
+    "likes": 5,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我这边那只更烦，我刚想听仔细点，它就停了。我把下巴搁回去，它又叫。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我这边那只更烦，我刚想听仔细点，它就停了。我把下巴搁回去，它又叫。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我这边那只更烦，我刚想听仔细点，它就停了。我把下巴搁回去，它又叫。"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261220090252-70685eee-07852c58a3a3"
+  },
   {
     "id": "gsm-20261220090252-70685eee-04",
     "date": "2026-12-20T16:03:57.251+08:00",

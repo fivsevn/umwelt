@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261221090042-0af16065",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "e3046e0fb4674b3424ca5452666af3900a96a1e6000c6398d48542e329973514",
+      "planDigest": "b1eb35282d1250be996fa461a0b887a5a2b51016620285f694a9ade95e5d1e9a",
+      "posts": [
+        {
+          "id": "gsm-20261221090042-0af16065-596f969dbafd",
+          "author": "slowblink",
+          "createdAt": "2026-12-20T10:15:13.388Z",
+          "replyTo": null,
+          "text": "这块石头也就看着宽，我后脚一伸又搭空了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-21T09:03:58.312Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "e3046e0fb4674b3424ca5452666af3900a96a1e6000c6398d48542e329973514",
+      "planDigest": "b1eb35282d1250be996fa461a0b887a5a2b51016620285f694a9ade95e5d1e9a",
+      "posts": [
+        {
+          "id": "gsm-20261221090042-0af16065-596f969dbafd",
+          "author": "slowblink",
+          "createdAt": "2026-12-20T10:15:13.388Z",
+          "replyTo": null,
+          "text": "这块石头也就看着宽。我后脚一伸，又搭空了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-21T09:03:58.467Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "e3046e0fb4674b3424ca5452666af3900a96a1e6000c6398d48542e329973514",
+      "planDigest": "b1eb35282d1250be996fa461a0b887a5a2b51016620285f694a9ade95e5d1e9a",
+      "posts": [
+        {
+          "id": "gsm-20261221090042-0af16065-596f969dbafd",
+          "author": "slowblink",
+          "createdAt": "2026-12-20T10:15:13.388Z",
+          "replyTo": null,
+          "text": "这块石头也就看着宽。我后脚一伸，又搭空了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261221090042-0af16065-69c7ab98ef87",
+          "author": "guest-311e710e26868522",
+          "guest": {
+            "name": "3389林檎"
+          },
+          "createdAt": "2026-12-21T04:45:14.123Z",
+          "replyTo": null,
+          "text": "刚刷到一句“刚开始养球蟒吗？”，才知道是在跟养球蟒的人打招呼。发帖的说以后会分享照料球蟒的实用办法，给新手指了份指南。我还挺想知道他们头一件会讲什么，读到的这段就到这儿了。",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-21T09:04:39.246Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "e3046e0fb4674b3424ca5452666af3900a96a1e6000c6398d48542e329973514",
+      "planDigest": "b1eb35282d1250be996fa461a0b887a5a2b51016620285f694a9ade95e5d1e9a",
+      "posts": [
+        {
+          "id": "gsm-20261221090042-0af16065-596f969dbafd",
+          "author": "slowblink",
+          "createdAt": "2026-12-20T10:15:13.388Z",
+          "replyTo": null,
+          "text": "这块石头也就看着宽。我后脚一伸，又搭空了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261221090042-0af16065-69c7ab98ef87",
+          "author": "guest-311e710e26868522",
+          "guest": {
+            "name": "3389林檎"
+          },
+          "createdAt": "2026-12-21T04:45:14.123Z",
+          "replyTo": null,
+          "text": "刷到个教人养球蟒的帖子，跟大伙打了个招呼，就叫新手去看指南。\n\n我倒想瞧瞧，头一条是教人怎么伺候球蟒，还是教人怎么认出球蟒？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-21T09:04:39.405Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "e3046e0fb4674b3424ca5452666af3900a96a1e6000c6398d48542e329973514",
+      "planDigest": "b1eb35282d1250be996fa461a0b887a5a2b51016620285f694a9ade95e5d1e9a",
+      "posts": [
+        {
+          "id": "gsm-20261221090042-0af16065-596f969dbafd",
+          "author": "slowblink",
+          "createdAt": "2026-12-20T10:15:13.388Z",
+          "replyTo": null,
+          "text": "这块石头也就看着宽。我后脚一伸，又搭空了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261221090042-0af16065-69c7ab98ef87",
+          "author": "guest-311e710e26868522",
+          "guest": {
+            "name": "3389林檎"
+          },
+          "createdAt": "2026-12-21T04:45:14.123Z",
+          "replyTo": null,
+          "text": "刷到个教人养球蟒的帖子，跟大伙打了个招呼，就叫新手去看指南。\n\n我倒想瞧瞧，头一条是教人怎么伺候球蟒，还是教人怎么认出球蟒？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261221090042-0af16065-03",
+          "author": "guest-be6b0daee8314934",
+          "guest": {
+            "name": "ququ_8908"
+          },
+          "createdAt": "2026-12-20T09:16:15.508Z",
+          "replyTo": "gsm-20261220090252-70685eee-07852c58a3a3",
+          "text": "我这边那只更烦，我刚想听仔细点，它就停了。我把下巴搁回去，它又叫。",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-21T09:05:14.322Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "e3046e0fb4674b3424ca5452666af3900a96a1e6000c6398d48542e329973514",
+      "planDigest": "b1eb35282d1250be996fa461a0b887a5a2b51016620285f694a9ade95e5d1e9a",
+      "posts": [
+        {
+          "id": "gsm-20261221090042-0af16065-596f969dbafd",
+          "author": "slowblink",
+          "createdAt": "2026-12-20T10:15:13.388Z",
+          "replyTo": null,
+          "text": "这块石头也就看着宽。我后脚一伸，又搭空了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261221090042-0af16065-69c7ab98ef87",
+          "author": "guest-311e710e26868522",
+          "guest": {
+            "name": "3389林檎"
+          },
+          "createdAt": "2026-12-21T04:45:14.123Z",
+          "replyTo": null,
+          "text": "刷到个教人养球蟒的帖子，跟大伙打了个招呼，就叫新手去看指南。\n\n我倒想瞧瞧，头一条是教人怎么伺候球蟒，还是教人怎么认出球蟒？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261221090042-0af16065-03",
+          "author": "guest-be6b0daee8314934",
+          "guest": {
+            "name": "ququ_8908"
+          },
+          "createdAt": "2026-12-20T09:16:15.508Z",
+          "replyTo": "gsm-20261220090252-70685eee-07852c58a3a3",
+          "text": "我这边那只更烦，我刚想听仔细点，它就停了。我把下巴搁回去，它又叫。",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-21T09:05:14.558Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "e3046e0fb4674b3424ca5452666af3900a96a1e6000c6398d48542e329973514",
+      "planDigest": "b1eb35282d1250be996fa461a0b887a5a2b51016620285f694a9ade95e5d1e9a",
+      "posts": [
+        {
+          "id": "gsm-20261221090042-0af16065-596f969dbafd",
+          "author": "slowblink",
+          "createdAt": "2026-12-20T10:15:13.388Z",
+          "replyTo": null,
+          "text": "这块石头也就看着宽，我后脚一伸又搭空了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261221090042-0af16065-69c7ab98ef87",
+          "author": "guest-311e710e26868522",
+          "guest": {
+            "name": "3389林檎"
+          },
+          "createdAt": "2026-12-21T04:45:14.123Z",
+          "replyTo": null,
+          "text": "刷到个教人养球蟒的帖子，跟大伙打了个招呼，就叫新手去看指南。\n\n我倒想瞧瞧，头一条是教人怎么伺候球蟒，还是教人怎么认出球蟒？",
+          "likes": 7,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261221090042-0af16065-03",
+          "author": "guest-be6b0daee8314934",
+          "guest": {
+            "name": "ququ_8908"
+          },
+          "createdAt": "2026-12-20T09:16:15.508Z",
+          "replyTo": "gsm-20261220090252-70685eee-07852c58a3a3",
+          "text": "我这边那只更烦，我刚想听仔细点，它就停了。我把下巴搁回去，它又叫。",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-21T09:05:20.771Z"
+    }
+  ]
+}
