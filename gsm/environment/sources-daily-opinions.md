@@ -57,97 +57,9 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-21 10:40:22（北京时间）
+采集时间：2026-12-22 12:12:37（北京时间）
 
 ### 讨论 1
-
-1. **发言者 1**：Aunque las hembras del escinco cocodrilo \(Tribolonotus gracilis\) tienen dos ovarios funcionales, solo el oviducto derecho, el equivalente a las trompas de Falopio, lo es. Así que los óvulos del ovario izquierdo deben desplazarse sin un conducto exclusivo. 📷Carl h reptiles  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 2
-
-RSS 摘要。
-
-1. **发言者 1**：New Garter Snake Species Discovered In Mexico  
-     
-   The species, named Thamnophis citlaltepetl, was identified after Nathan Kutok, then a student at the University of Illinois Urbana-Champaign, noticed an unusual specimen while cataloguing snakes in the Illinois Natural History Survey’s Herpetology Collection in early 2022.
-
-### 讨论 3
-
-1. **发言者 1**：Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’  
-   \[链接隐去\]
-
-### 讨论 4
-
-1. **发言者 1**：🐍 NEW: Dwarf reedsnakes evade predators by performing rapid cartwheels across the ground. Unlike human gymnastics learned through practice, this complex rolling behavior is hardwired directly into the animals’ DNA. Researchers continue to study the mechanics behind this unusual movement to understand how selective pressures shape locomotive adaptations in legless species.  
-   👉 \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 5
-
-1. **发言者 1**：new gecko release. faster reconnection, mobile presence status, encrypted backups, UI improvements and more\! \[链接隐去\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 holy shit I need this
-
-3. **发言者 1**（回复第 2 条）：发言者 2 mac and ios builds are both on testflight currently. i should probably release a standalone mac build but i need to add autoupdates first
-
-### 讨论 6
-
-1. **发言者 1**：Blue Tree Monitor \(Varanus macraei\)  
-     
-   Its tail is almost twice as long as its body and fully prehensile, so this endangered lizard can grip branches with it like a fifth limb.  
-     
-   Population: Unknown, no published population count found  
-     
-   Photo: Bjoertvedt \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 7
-
-1. **发言者 1**：Mossy Leaf-tailed Gecko \(Uroplatus sikorae\)  
-     
-   This camouflage master has no eyelids and licks its own eyes clean, yet its night vision is extraordinary: it can see about 350 times better than a human in darkness, and can still see colours at night.  
-     
-   Population: Unknown, no published population count found  
-     
-   Photo: Charles J. Sharp \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：Wow...unbelievable\!
-
-### 讨论 8
-
-1. **发言者 1**：Hello 某社区\! We're 发言者 1 — sharing practical care tips for ball python keepers. New to ball pythons? Start with our complete care guide: \[链接隐去\] BallPython Reptiles
-
-### 讨论 9
-
-1. **发言者 1**：Aruba rattlesnake  
-   Zoo Miami  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 10
-
-1. **发言者 1**：A gecko \(or something else, as if I would know\) at Malta National Aquarium, St. Paul's Bay, Malta, Jul 2026  
-     
-   Fujifilm X-S20 \| Sigma 18-50mm F/2.8 \| Darktable  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：I'm not a lizard expert, but geckos have smooth, frogile skin afaik. This seems like a bearded dragon or something in that vicinity\!
-
-3. **发言者 1**（回复第 2 条）：Google Lens says frilled lizard \(also known as frilled dragon\), so there, in case anyone else was wondering.
-
-### 讨论 11
-
-1. **发言者 1**：Gharial \(Gavialis gangeticus\)  
-     
-   A male gharial woos mates with the bulbous 'ghara' pot on the tip of his snout, which acts as a resonator so he can buzz and blow bubbles to create a strange love song.  
-     
-   Population: About 650 mature individuals in the wild \(range 300-900\)  
-     
-   Photo: Jonathan Zander \(Digon3\), CC BY-SA 3.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 12
 
 1. **发言者 1**：Calotes versicolor \(I think\).  
    \[图片或视频省略，未读取画面\]
@@ -162,5 +74,85 @@ RSS 摘要。
    Yes ,   
    Please post those traffic signs too.   
    Along side you also get lots of ⭐🌟's
+
+### 讨论 2
+
+1. **发言者 1**：Aruba rattlesnake  
+   Zoo Miami  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 3
+
+1. **发言者 1**：Mossy Leaf-tailed Gecko \(Uroplatus sikorae\)  
+     
+   This camouflage master has no eyelids and licks its own eyes clean, yet its night vision is extraordinary: it can see about 350 times better than a human in darkness, and can still see colours at night.  
+     
+   Population: Unknown, no published population count found  
+     
+   Photo: Charles J. Sharp \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+2. **发言者 2**（回复第 1 条）：Wow...unbelievable\!
+
+### 讨论 4
+
+1. **发言者 1**：Aunque las hembras del escinco cocodrilo \(Tribolonotus gracilis\) tienen dos ovarios funcionales, solo el oviducto derecho, el equivalente a las trompas de Falopio, lo es. Así que los óvulos del ovario izquierdo deben desplazarse sin un conducto exclusivo. 📷Carl h reptiles  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 5
+
+1. **发言者 1**：🦎🦎🦎NEW GECKO UPDATE:🦎🦎🦎  
+     
+   - Group chat read receipts.  
+   - Password-protected chat backups, including attachments.  
+   - Automatic and manual message and file cleanup.  
+   - Faster message search and more reliable attachment downloads.  
+   - Mobile presence indicators for contacts.  
+   - Improved photo and video viewer controls.  
+   - Smoother chat scrolling and more reliable history restoration.  
+     
+   \[链接隐去\]
+
+### 讨论 6
+
+1. **发言者 1**：Blue Tree Monitor \(Varanus macraei\)  
+     
+   Its tail is almost twice as long as its body and fully prehensile, so this endangered lizard can grip branches with it like a fifth limb.  
+     
+   Population: Unknown, no published population count found  
+     
+   Photo: Bjoertvedt \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 7
+
+1. **发言者 1**：Green Iguana / Iguana Iguana  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 8
+
+1. **发言者 1**：GeckOmatic is the 6502 system I always dreamed of: a LiteX-based SoC on an FPGA, running my port of GeckOS, the multitasking OS by the amazing \[某参与者\]  
+   It has Gbit Ethernet, Xosera-based DVI graphics, 8 MB of SDRAM and an MMU.  
+   In the video it boots from flash, then runs the Boing demo while I edit a file over telnet. Yes, that's multitasking on a 6502\!  
+   A lot of the hard work was done by Claude Code.  
+   \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 9
+
+1. **发言者 1**：A gecko \(or something else, as if I would know\) at Malta National Aquarium, St. Paul's Bay, Malta, Jul 2026  
+     
+   Fujifilm X-S20 \| Sigma 18-50mm F/2.8 \| Darktable  
+   \[图片或视频省略，未读取画面\]
+
+2. **发言者 2**（回复第 1 条）：I'm not a lizard expert, but geckos have smooth, froglike skin afaik. This seems like a bearded dragon or something in that vicinity\!
+
+3. **发言者 1**（回复第 2 条）：Google Lens says frilled lizard \(also known as frilled dragon\), so there, in case anyone else was wondering.
+
+### 讨论 10
+
+1. **发言者 1**：🐍 NEW: Dwarf reedsnakes evade predators by performing rapid cartwheels across the ground. Unlike human gymnastics learned through practice, this complex rolling behavior is hardwired directly into the animals’ DNA. Researchers continue to study the mechanics behind this unusual movement to understand how selective pressures shape locomotive adaptations in legless species.  
+   👉 \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
