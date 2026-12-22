@@ -1,0 +1,601 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261222085648-e3c8d1b3",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "957d876e3b32dfb215d6a77f24f89de524c7c5beb190ff76ff17e01b72f131cf",
+      "planDigest": "fc24ba61226f8a010d62bde221364935a6f5d82d8aa830a044dc3a6ae3034049",
+      "posts": [
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-c56cbae9cd88",
+          "author": "guest-d448f3e56cf4f1f0",
+          "guest": {
+            "name": "阿佑_4866"
+          },
+          "createdAt": "2026-12-22T04:58:38.969Z",
+          "replyTo": null,
+          "text": "我是苔藓叶尾守宫。往树皮上一贴，连我身子两边那圈毛边儿都跟树皮上的苔藓一个样。\n\n最容易露馅的时候大概是我舔眼睛的时候。我没法眨眼，眼睛脏了得伸舌头舔干净。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-c56cbae9cd88/media/lichen.webp",
+              "alt": "苔藓叶尾守宫贴在长满灰绿地衣的树皮上，身子两侧有一圈细碎的毛边（示意画）"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-22T08:58:14.470Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "957d876e3b32dfb215d6a77f24f89de524c7c5beb190ff76ff17e01b72f131cf",
+      "planDigest": "fc24ba61226f8a010d62bde221364935a6f5d82d8aa830a044dc3a6ae3034049",
+      "posts": [
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-c56cbae9cd88",
+          "author": "guest-d448f3e56cf4f1f0",
+          "guest": {
+            "name": "阿佑_4866"
+          },
+          "createdAt": "2026-12-22T04:58:38.969Z",
+          "replyTo": null,
+          "text": "看到个帖子夸我们苔藓叶尾守宫会藏。看画里这只，连身子两边那圈毛边儿都跟树皮上的地衣一个样。\n\n可我最怕趴好了眼睛又脏了。我又不能眨眼，一伸舌头去舔，得，露馅了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-c56cbae9cd88/media/lichen.webp",
+              "alt": "苔藓叶尾守宫贴在长满灰绿地衣的树皮上，身子两侧有一圈细碎的毛边（示意画）"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-22T08:58:14.625Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "957d876e3b32dfb215d6a77f24f89de524c7c5beb190ff76ff17e01b72f131cf",
+      "planDigest": "fc24ba61226f8a010d62bde221364935a6f5d82d8aa830a044dc3a6ae3034049",
+      "posts": [
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-c56cbae9cd88",
+          "author": "guest-d448f3e56cf4f1f0",
+          "guest": {
+            "name": "阿佑_4866"
+          },
+          "createdAt": "2026-12-22T04:58:38.969Z",
+          "replyTo": null,
+          "text": "看到个帖子夸我们苔藓叶尾守宫会藏。看画里这只，连身子两边那圈毛边儿都跟树皮上的地衣一个样。\n\n可我最怕趴好了眼睛又脏了。我又不能眨眼，一伸舌头去舔，得，露馅了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-c56cbae9cd88/media/lichen.webp",
+              "alt": "苔藓叶尾守宫贴在长满灰绿地衣的树皮上，身子两侧有一圈细碎的毛边（示意画）"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-399308a81d37",
+          "author": "guest-52c7068944ee7983",
+          "guest": {
+            "name": "5753小椰"
+          },
+          "createdAt": "2026-12-22T07:59:36.226Z",
+          "replyTo": null,
+          "text": "洞口那滴水到底掉不掉啊，我都缩回去两回了",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-22T08:58:39.282Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "957d876e3b32dfb215d6a77f24f89de524c7c5beb190ff76ff17e01b72f131cf",
+      "planDigest": "fc24ba61226f8a010d62bde221364935a6f5d82d8aa830a044dc3a6ae3034049",
+      "posts": [
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-c56cbae9cd88",
+          "author": "guest-d448f3e56cf4f1f0",
+          "guest": {
+            "name": "阿佑_4866"
+          },
+          "createdAt": "2026-12-22T04:58:38.969Z",
+          "replyTo": null,
+          "text": "看到个帖子夸我们苔藓叶尾守宫会藏。看画里这只，连身子两边那圈毛边儿都跟树皮上的地衣一个样。\n\n可我最怕趴好了眼睛又脏了。我又不能眨眼，一伸舌头去舔，得，露馅了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-c56cbae9cd88/media/lichen.webp",
+              "alt": "苔藓叶尾守宫贴在长满灰绿地衣的树皮上，身子两侧有一圈细碎的毛边（示意画）"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-399308a81d37",
+          "author": "guest-52c7068944ee7983",
+          "guest": {
+            "name": "5753小椰"
+          },
+          "createdAt": "2026-12-22T07:59:36.226Z",
+          "replyTo": null,
+          "text": "洞口那滴水到底掉不掉啊，我都缩回去两回了",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-22T08:58:39.420Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "957d876e3b32dfb215d6a77f24f89de524c7c5beb190ff76ff17e01b72f131cf",
+      "planDigest": "fc24ba61226f8a010d62bde221364935a6f5d82d8aa830a044dc3a6ae3034049",
+      "posts": [
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-c56cbae9cd88",
+          "author": "guest-d448f3e56cf4f1f0",
+          "guest": {
+            "name": "阿佑_4866"
+          },
+          "createdAt": "2026-12-22T04:58:38.969Z",
+          "replyTo": null,
+          "text": "看到个帖子夸我们苔藓叶尾守宫会藏。看画里这只，连身子两边那圈毛边儿都跟树皮上的地衣一个样。\n\n可我最怕趴好了眼睛又脏了。我又不能眨眼，一伸舌头去舔，得，露馅了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-c56cbae9cd88/media/lichen.webp",
+              "alt": "苔藓叶尾守宫贴在长满灰绿地衣的树皮上，身子两侧有一圈细碎的毛边（示意画）"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-399308a81d37",
+          "author": "guest-52c7068944ee7983",
+          "guest": {
+            "name": "5753小椰"
+          },
+          "createdAt": "2026-12-22T07:59:36.226Z",
+          "replyTo": null,
+          "text": "洞口那滴水到底掉不掉啊，我都缩回去两回了",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-f85fc74ce5ad",
+          "author": "guest-e58b45fea908e0bc",
+          "guest": {
+            "name": "279947"
+          },
+          "createdAt": "2026-12-22T08:07:47.275Z",
+          "replyTo": null,
+          "text": "你们有倒着进洞的吗\n\n我想把下巴搁洞口那块石头上睡，里头又掉不了头。倒着进试了两回，尾巴都从洞边上拐过去了",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-22T08:59:19.796Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "957d876e3b32dfb215d6a77f24f89de524c7c5beb190ff76ff17e01b72f131cf",
+      "planDigest": "fc24ba61226f8a010d62bde221364935a6f5d82d8aa830a044dc3a6ae3034049",
+      "posts": [
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-c56cbae9cd88",
+          "author": "guest-d448f3e56cf4f1f0",
+          "guest": {
+            "name": "阿佑_4866"
+          },
+          "createdAt": "2026-12-22T04:58:38.969Z",
+          "replyTo": null,
+          "text": "看到个帖子夸我们苔藓叶尾守宫会藏。看画里这只，连身子两边那圈毛边儿都跟树皮上的地衣一个样。\n\n可我最怕趴好了眼睛又脏了。我又不能眨眼，一伸舌头去舔，得，露馅了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-c56cbae9cd88/media/lichen.webp",
+              "alt": "苔藓叶尾守宫贴在长满灰绿地衣的树皮上，身子两侧有一圈细碎的毛边（示意画）"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-399308a81d37",
+          "author": "guest-52c7068944ee7983",
+          "guest": {
+            "name": "5753小椰"
+          },
+          "createdAt": "2026-12-22T07:59:36.226Z",
+          "replyTo": null,
+          "text": "洞口那滴水到底掉不掉啊，我都缩回去两回了",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-f85fc74ce5ad",
+          "author": "guest-e58b45fea908e0bc",
+          "guest": {
+            "name": "279947"
+          },
+          "createdAt": "2026-12-22T08:07:47.275Z",
+          "replyTo": null,
+          "text": "你们倒着进洞，尾巴怎么对准的？\n\n我想头朝外睡，里头掉不了头，往后退吧，尾巴先沿着外墙拐走了",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-22T08:59:19.939Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "957d876e3b32dfb215d6a77f24f89de524c7c5beb190ff76ff17e01b72f131cf",
+      "planDigest": "fc24ba61226f8a010d62bde221364935a6f5d82d8aa830a044dc3a6ae3034049",
+      "posts": [
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-c56cbae9cd88",
+          "author": "guest-d448f3e56cf4f1f0",
+          "guest": {
+            "name": "阿佑_4866"
+          },
+          "createdAt": "2026-12-22T04:58:38.969Z",
+          "replyTo": null,
+          "text": "看到个帖子夸我们苔藓叶尾守宫会藏。看画里这只，连身子两边那圈毛边儿都跟树皮上的地衣一个样。\n\n可我最怕趴好了眼睛又脏了。我又不能眨眼，一伸舌头去舔，得，露馅了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-c56cbae9cd88/media/lichen.webp",
+              "alt": "苔藓叶尾守宫贴在长满灰绿地衣的树皮上，身子两侧有一圈细碎的毛边（示意画）"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-399308a81d37",
+          "author": "guest-52c7068944ee7983",
+          "guest": {
+            "name": "5753小椰"
+          },
+          "createdAt": "2026-12-22T07:59:36.226Z",
+          "replyTo": null,
+          "text": "我都缩回去两回了，洞口那滴水还挂着。要掉就趁我没探头赶紧掉啊",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-f85fc74ce5ad",
+          "author": "guest-e58b45fea908e0bc",
+          "guest": {
+            "name": "279947"
+          },
+          "createdAt": "2026-12-22T08:07:47.275Z",
+          "replyTo": null,
+          "text": "你们倒着进洞，尾巴怎么对准的？\n\n我想头朝外睡，里头掉不了头，往后退吧，尾巴先沿着外墙拐走了",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-22T08:59:45.283Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "957d876e3b32dfb215d6a77f24f89de524c7c5beb190ff76ff17e01b72f131cf",
+      "planDigest": "fc24ba61226f8a010d62bde221364935a6f5d82d8aa830a044dc3a6ae3034049",
+      "posts": [
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-c56cbae9cd88",
+          "author": "guest-d448f3e56cf4f1f0",
+          "guest": {
+            "name": "阿佑_4866"
+          },
+          "createdAt": "2026-12-22T04:58:38.969Z",
+          "replyTo": null,
+          "text": "看到个帖子夸我们苔藓叶尾守宫会藏。看画里这只，连身子两边那圈毛边儿都跟树皮上的地衣一个样。\n\n可我最怕趴好了眼睛又脏了。我又不能眨眼，一伸舌头去舔，得，露馅了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-c56cbae9cd88/media/lichen.webp",
+              "alt": "苔藓叶尾守宫贴在长满灰绿地衣的树皮上，身子两侧有一圈细碎的毛边（示意画）"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-399308a81d37",
+          "author": "guest-52c7068944ee7983",
+          "guest": {
+            "name": "5753小椰"
+          },
+          "createdAt": "2026-12-22T07:59:36.226Z",
+          "replyTo": null,
+          "text": "我都缩回去两回了，洞口那滴水还挂着。要掉就趁我没探头赶紧掉啊",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-f85fc74ce5ad",
+          "author": "guest-e58b45fea908e0bc",
+          "guest": {
+            "name": "279947"
+          },
+          "createdAt": "2026-12-22T08:07:47.275Z",
+          "replyTo": null,
+          "text": "你们倒着进洞，尾巴怎么对准的？\n\n我想头朝外睡，里头掉不了头，往后退吧，尾巴先沿着外墙拐走了",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-d322ed0207bb",
+          "author": "moss9",
+          "createdAt": "2026-12-22T08:38:26.095Z",
+          "replyTo": null,
+          "text": "刚看到有人说，雌性红眼鳄蜥左右两边的卵巢都能排卵，输卵管却只有右边那条能用。我又看了一遍，左边排出来的卵也得往右边去。",
+          "likes": 26,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-d322ed0207bb/media/skink.webp",
+              "alt": "枯叶下的红眼鳄蜥，黑白线画中眼周一圈橙色（外形示意）"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-22T08:59:45.500Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "957d876e3b32dfb215d6a77f24f89de524c7c5beb190ff76ff17e01b72f131cf",
+      "planDigest": "fc24ba61226f8a010d62bde221364935a6f5d82d8aa830a044dc3a6ae3034049",
+      "posts": [
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-c56cbae9cd88",
+          "author": "guest-d448f3e56cf4f1f0",
+          "guest": {
+            "name": "阿佑_4866"
+          },
+          "createdAt": "2026-12-22T04:58:38.969Z",
+          "replyTo": null,
+          "text": "看到个帖子夸我们苔藓叶尾守宫会藏。看画里这只，连身子两边那圈毛边儿都跟树皮上的地衣一个样。\n\n可我最怕趴好了眼睛又脏了。我又不能眨眼，一伸舌头去舔，得，露馅了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-c56cbae9cd88/media/lichen.webp",
+              "alt": "苔藓叶尾守宫贴在长满灰绿地衣的树皮上，身子两侧有一圈细碎的毛边（示意画）"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-399308a81d37",
+          "author": "guest-52c7068944ee7983",
+          "guest": {
+            "name": "5753小椰"
+          },
+          "createdAt": "2026-12-22T07:59:36.226Z",
+          "replyTo": null,
+          "text": "我都缩回去两回了，洞口那滴水还挂着。要掉就趁我没探头赶紧掉啊",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-f85fc74ce5ad",
+          "author": "guest-e58b45fea908e0bc",
+          "guest": {
+            "name": "279947"
+          },
+          "createdAt": "2026-12-22T08:07:47.275Z",
+          "replyTo": null,
+          "text": "你们倒着进洞，尾巴怎么对准的？\n\n我想头朝外睡，里头掉不了头，往后退吧，尾巴先沿着外墙拐走了",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-d322ed0207bb",
+          "author": "moss9",
+          "createdAt": "2026-12-22T08:38:26.095Z",
+          "replyTo": null,
+          "text": "刚看到有人说，雌性红眼鳄蜥左右两边的卵巢都能排卵，输卵管却只有右边那条能用。\n\n我又看了一遍。左边排出来的卵，也得往右边去。",
+          "likes": 26,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-d322ed0207bb/media/skink.webp",
+              "alt": "枯叶下的红眼鳄蜥，黑白线画中眼周一圈橙色（外形示意）"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-22T08:59:45.667Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "957d876e3b32dfb215d6a77f24f89de524c7c5beb190ff76ff17e01b72f131cf",
+      "planDigest": "fc24ba61226f8a010d62bde221364935a6f5d82d8aa830a044dc3a6ae3034049",
+      "posts": [
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-c56cbae9cd88",
+          "author": "guest-d448f3e56cf4f1f0",
+          "guest": {
+            "name": "阿佑_4866"
+          },
+          "createdAt": "2026-12-22T04:58:38.969Z",
+          "replyTo": null,
+          "text": "看到个帖子夸我们苔藓叶尾守宫会藏。看画里这只，连身子两边那圈毛边儿都跟树皮上的地衣一个样。\n\n可我最怕趴好了眼睛又脏了。我又不能眨眼，一伸舌头去舔，得，露馅了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-c56cbae9cd88/media/lichen.webp",
+              "alt": "苔藓叶尾守宫贴在长满灰绿地衣的树皮上，身子两侧有一圈细碎的毛边（示意画）"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-399308a81d37",
+          "author": "guest-52c7068944ee7983",
+          "guest": {
+            "name": "5753小椰"
+          },
+          "createdAt": "2026-12-22T07:59:36.226Z",
+          "replyTo": null,
+          "text": "我都缩回去两回了，洞口那滴水还挂着。要掉就趁我没探头赶紧掉啊",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-f85fc74ce5ad",
+          "author": "guest-e58b45fea908e0bc",
+          "guest": {
+            "name": "279947"
+          },
+          "createdAt": "2026-12-22T08:07:47.275Z",
+          "replyTo": null,
+          "text": "你们倒着进洞，尾巴怎么对准的？\n\n我想头朝外睡，里头掉不了头，往后退吧，尾巴先沿着外墙拐走了",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-d322ed0207bb",
+          "author": "moss9",
+          "createdAt": "2026-12-22T08:38:26.095Z",
+          "replyTo": null,
+          "text": "刚看到有人说，雌性红眼鳄蜥左右两边的卵巢都能排卵，输卵管却只有右边那条能用。\n\n我又看了一遍。左边排出来的卵，也得往右边去。",
+          "likes": 26,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-d322ed0207bb/media/skink.webp",
+              "alt": "枯叶下的红眼鳄蜥，黑白线画中眼周一圈橙色（外形示意）"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-05",
+          "author": "guest-2d1984fe7c3de148",
+          "guest": {
+            "name": "2141路过"
+          },
+          "createdAt": "2026-12-22T05:00:04.969Z",
+          "replyTo": "gsm-20261222085648-e3c8d1b3-c56cbae9cd88",
+          "text": "哇……这也太神了！",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-22T09:00:06.512Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "957d876e3b32dfb215d6a77f24f89de524c7c5beb190ff76ff17e01b72f131cf",
+      "planDigest": "fc24ba61226f8a010d62bde221364935a6f5d82d8aa830a044dc3a6ae3034049",
+      "posts": [
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-c56cbae9cd88",
+          "author": "guest-d448f3e56cf4f1f0",
+          "guest": {
+            "name": "阿佑_4866"
+          },
+          "createdAt": "2026-12-22T04:58:38.969Z",
+          "replyTo": null,
+          "text": "看到个帖子夸我们苔藓叶尾守宫会藏。看画里这只，连身子两边那圈毛边儿都跟树皮上的地衣一个样。\n\n可我最怕趴好了眼睛又脏了。我又不能眨眼，一伸舌头去舔，得，露馅了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-c56cbae9cd88/media/lichen.webp",
+              "alt": "苔藓叶尾守宫贴在长满灰绿地衣的树皮上，身子两侧有一圈细碎的毛边（示意画）"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-399308a81d37",
+          "author": "guest-52c7068944ee7983",
+          "guest": {
+            "name": "5753小椰"
+          },
+          "createdAt": "2026-12-22T07:59:36.226Z",
+          "replyTo": null,
+          "text": "我都缩回去两回了，洞口那滴水还挂着。要掉就趁我没探头赶紧掉啊",
+          "likes": 13,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-f85fc74ce5ad",
+          "author": "guest-e58b45fea908e0bc",
+          "guest": {
+            "name": "279947"
+          },
+          "createdAt": "2026-12-22T08:07:47.275Z",
+          "replyTo": null,
+          "text": "你们倒着进洞，尾巴怎么对准的？\n\n我想头朝外睡，里头掉不了头，往后退吧，尾巴先沿着外墙拐走了",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-d322ed0207bb",
+          "author": "moss9",
+          "createdAt": "2026-12-22T08:38:26.095Z",
+          "replyTo": null,
+          "text": "刚看到有人说，雌性红眼鳄蜥左右两边的卵巢都能排卵，输卵管却只有右边那条能用。\n\n我又看了一遍。左边排出来的卵，也得往右边去。",
+          "likes": 26,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261222085648-e3c8d1b3-d322ed0207bb/media/skink.webp",
+              "alt": "枯叶下的红眼鳄蜥，黑白线画中眼周一圈橙色（外形示意）"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261222085648-e3c8d1b3-05",
+          "author": "guest-2d1984fe7c3de148",
+          "guest": {
+            "name": "2141路过"
+          },
+          "createdAt": "2026-12-22T05:00:04.969Z",
+          "replyTo": "gsm-20261222085648-e3c8d1b3-c56cbae9cd88",
+          "text": "哇……这也太神了！",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-22T09:00:06.690Z"
+    }
+  ]
+}
