@@ -57,9 +57,57 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-22 12:12:37（北京时间）
+采集时间：2026-12-23 11:39:08（北京时间）
 
 ### 讨论 1
+
+1. **发言者 1**：🐍 NEW: Dwarf reedsnakes evade predators by performing rapid cartwheels across the ground. Unlike human gymnastics learned through practice, this complex rolling behavior is hardwired directly into the animals’ DNA. Researchers continue to study the mechanics behind this unusual movement to understand how selective pressures shape locomotive adaptations in legless species.  
+   👉 \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 2
+
+1. **发言者 1**：Février 2022, poste-frontière de San Ysidro \(Tijuana vers San Diego\). La douane américaine découvre sur un conducteur 52 sachets contenant 43 lézards à cornes et 9 serpents vivants, cachés dans sa veste et son pantalon. Le dossier judiciaire évoque au moins 1 700 animaux en six ans, avec des complices. Peine : 65 mois de prison. Détail : plusieurs espèces de lézards à cornes projettent du sang par le coin des yeux pour se défendre. Douane Reptiles FaitsDivers  
+   \[图片或视频省略，未读取画面\]
+
+2. **发言者 1**（回复第 1 条）：Sources : communiqué de la douane américaine \(CBP\) et ministère de la Justice des États-Unis.
+
+### 讨论 3
+
+1. **发言者 1**：Aruba rattlesnake  
+   Zoo Miami  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 4
+
+1. **发言者 1**：Mary River Turtle \(Elusor macrurus\)  
+     
+   This "punk turtle" can breathe through its bum, absorbing oxygen through its cloaca to stay underwater for up to three days, and algae growing on its head gives it a bright green mohawk.  
+     
+   Population: Fewer than 1,000 individuals left  
+     
+   Photo: Marilyn Connell, CC BY 4.0, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 5
+
+1. **发言者 1**：Green Iguana / Iguana Iguana  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 6
+
+1. **发言者 1**：Little fella bit off more than he could chew. Spotted in one of the temples in Chiang Mai Old City.  
+   \[图片或视频省略，未读取画面\]
+
+2. **发言者 2**（回复第 1 条）：发言者 1 definitely a mouthful 🤣
+
+3. **发言者 1**（回复第 2 条）：Aroi mai? 😆
+
+4. **发言者 2**（回复第 3 条）：发言者 1 kidwa mai aroi krup 😁
+
+5. **发言者 1**（回复第 4 条）：😂
+
+### 讨论 7
 
 1. **发言者 1**：Calotes versicolor \(I think\).  
    \[图片或视频省略，未读取画面\]
@@ -75,45 +123,40 @@ node gsm/tools/engine/collect-gecko-opinions.js
    Please post those traffic signs too.   
    Along side you also get lots of ⭐🌟's
 
-### 讨论 2
+### 讨论 8
 
-1. **发言者 1**：Aruba rattlesnake  
-   Zoo Miami  
+1. **发言者 1**：Flat-tailed Tortoise \(Pyxis planicauda\)  
+     
+   This little Madagascar tortoise is so flat, shell and tail included, that it can vanish under leaf litter, and it does exactly that for most of the year. It is only really active in the warm rainy season, and a female lays clutches of just one large egg at a time.  
+     
+   Population: Nearly 28,000 individuals estimated in the main central Menabe forest block \(2008 survey\)  
+     
+   Photo: Derek Ramsey, CC BY-SA 2.5, \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 3
+### 讨论 9
 
-1. **发言者 1**：Mossy Leaf-tailed Gecko \(Uroplatus sikorae\)  
-     
-   This camouflage master has no eyelids and licks its own eyes clean, yet its night vision is extraordinary: it can see about 350 times better than a human in darkness, and can still see colours at night.  
-     
-   Population: Unknown, no published population count found  
-     
-   Photo: Charles J. Sharp \[链接隐去\]  
+1. **发言者 1**：Four-lined Whiptail / Holcosus quadrilineatus  
    \[图片或视频省略，未读取画面\]
 
-2. **发言者 2**（回复第 1 条）：Wow...unbelievable\!
+### 讨论 10
 
-### 讨论 4
+1. **发言者 1**：A pocket of humidity, precisely where it is needed. 💧  
+   The 发言者 1 BIOTIC Humid Hide creates a localised humid microclimate when prepared with damp moss or another suitable moisture-retaining medium, offering reptiles a secure retreat and supporting their natural shedding process.  
+   🏡 A secure hiding space.  
+   💧 Localised humidity.  
+   ✨ Easy access for maintenance and cleaning.  
+   MORE: \[链接隐去\]
 
-1. **发言者 1**：Aunque las hembras del escinco cocodrilo \(Tribolonotus gracilis\) tienen dos ovarios funcionales, solo el oviducto derecho, el equivalente a las trompas de Falopio, lo es. Así que los óvulos del ovario izquierdo deben desplazarse sin un conducto exclusivo. 📷Carl h reptiles  
-   \[图片或视频省略，未读取画面\]
+### 讨论 11
 
-### 讨论 5
+1. **发言者 1**：new gecko release. faster reconnection, mobile presence status, encrypted backups, UI improvements and more\! \[链接隐去\]
 
-1. **发言者 1**：🦎🦎🦎NEW GECKO UPDATE:🦎🦎🦎  
-     
-   - Group chat read receipts.  
-   - Password-protected chat backups, including attachments.  
-   - Automatic and manual message and file cleanup.  
-   - Faster message search and more reliable attachment downloads.  
-   - Mobile presence indicators for contacts.  
-   - Improved photo and video viewer controls.  
-   - Smoother chat scrolling and more reliable history restoration.  
-     
-   \[链接隐去\]
+2. **发言者 2**（回复第 1 条）：发言者 1 holy shit I need this
 
-### 讨论 6
+3. **发言者 1**（回复第 2 条）：发言者 2 mac and ios builds are both on testflight currently. i should probably release a standalone mac build but i need to add autoupdates first
+
+### 讨论 12
 
 1. **发言者 1**：Blue Tree Monitor \(Varanus macraei\)  
      
@@ -122,37 +165,6 @@ node gsm/tools/engine/collect-gecko-opinions.js
    Population: Unknown, no published population count found  
      
    Photo: Bjoertvedt \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 7
-
-1. **发言者 1**：Green Iguana / Iguana Iguana  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 8
-
-1. **发言者 1**：GeckOmatic is the 6502 system I always dreamed of: a LiteX-based SoC on an FPGA, running my port of GeckOS, the multitasking OS by the amazing \[某参与者\]  
-   It has Gbit Ethernet, Xosera-based DVI graphics, 8 MB of SDRAM and an MMU.  
-   In the video it boots from flash, then runs the Boing demo while I edit a file over telnet. Yes, that's multitasking on a 6502\!  
-   A lot of the hard work was done by Claude Code.  
-   \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 9
-
-1. **发言者 1**：A gecko \(or something else, as if I would know\) at Malta National Aquarium, St. Paul's Bay, Malta, Jul 2026  
-     
-   Fujifilm X-S20 \| Sigma 18-50mm F/2.8 \| Darktable  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：I'm not a lizard expert, but geckos have smooth, froglike skin afaik. This seems like a bearded dragon or something in that vicinity\!
-
-3. **发言者 1**（回复第 2 条）：Google Lens says frilled lizard \(also known as frilled dragon\), so there, in case anyone else was wondering.
-
-### 讨论 10
-
-1. **发言者 1**：🐍 NEW: Dwarf reedsnakes evade predators by performing rapid cartwheels across the ground. Unlike human gymnastics learned through practice, this complex rolling behavior is hardwired directly into the animals’ DNA. Researchers continue to study the mechanics behind this unusual movement to understand how selective pressures shape locomotive adaptations in legless species.  
-   👉 \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
