@@ -21,6 +21,7 @@
   "gsm/assets/avatars/guest-23e7cc7e1e9b2200.webp",
   "gsm/assets/avatars/guest-23fb3e72ce0fa544.webp",
   "gsm/assets/avatars/guest-269aef4ac20fa210.webp",
+  "gsm/assets/avatars/guest-26fcd31cdca0bd57.webp",
   "gsm/assets/avatars/guest-282f8c5b67247771.webp",
   "gsm/assets/avatars/guest-28ca53613c9233ab.webp",
   "gsm/assets/avatars/guest-28eca89a073f0221.webp",
@@ -29,6 +30,7 @@
   "gsm/assets/avatars/guest-29dc681d08e69375.webp",
   "gsm/assets/avatars/guest-2a1140b07f2b942e.webp",
   "gsm/assets/avatars/guest-2d1984fe7c3de148.webp",
+  "gsm/assets/avatars/guest-2e4406023fb92be3.webp",
   "gsm/assets/avatars/guest-2e870a869430e4e1.webp",
   "gsm/assets/avatars/guest-30300aa32ba15353.webp",
   "gsm/assets/avatars/guest-311e710e26868522.webp",
@@ -140,7 +142,9 @@
   "gsm/assets/avatars/guest-d2d582b7aaa888b5.webp",
   "gsm/assets/avatars/guest-d314756023891ccf.webp",
   "gsm/assets/avatars/guest-d448f3e56cf4f1f0.webp",
+  "gsm/assets/avatars/guest-d662ad53f2e32767.webp",
   "gsm/assets/avatars/guest-d6e97732cfc8bbcc.webp",
+  "gsm/assets/avatars/guest-d98ac4e30d28a6dd.webp",
   "gsm/assets/avatars/guest-dcd2b196d781d2a3.webp",
   "gsm/assets/avatars/guest-e58b45fea908e0bc.webp",
   "gsm/assets/avatars/guest-e5f4f328750eb83c.webp",
@@ -254,5 +258,8 @@
   "gsm/posts/2026/12/gsm-20261222085648-e3c8d1b3-c56cbae9cd88/media/lichen.webp",
   "gsm/posts/2026/12/gsm-20261222085648-e3c8d1b3-d322ed0207bb/media/skink.webp",
   "gsm/posts/2026/12/gsm-20261223090132-56aeedd8-a46da107c647/media/blue.webp",
-  "gsm/posts/2026/12/gsm-20261223090132-56aeedd8-d984ac6ad87c/media/whiptail.webp"
+  "gsm/posts/2026/12/gsm-20261223090132-56aeedd8-d984ac6ad87c/media/whiptail.webp",
+  "gsm/posts/2026/12/gsm-20261224085821-d5f63802-6ed5ea49258d/media/lace.webp",
+  "gsm/posts/2026/12/gsm-20261224085821-d5f63802-81470ff90373/media/horn.webp",
+  "gsm/posts/2026/12/gsm-20261224085821-d5f63802-bf2a6ff7e2b4/media/dish.webp"
 ]
