@@ -57,114 +57,92 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-23 11:39:08（北京时间）
+采集时间：2026-12-24 11:42:06（北京时间）
 
 ### 讨论 1
 
-1. **发言者 1**：🐍 NEW: Dwarf reedsnakes evade predators by performing rapid cartwheels across the ground. Unlike human gymnastics learned through practice, this complex rolling behavior is hardwired directly into the animals’ DNA. Researchers continue to study the mechanics behind this unusual movement to understand how selective pressures shape locomotive adaptations in legless species.  
-   👉 \[链接隐去\]  
+1. **发言者 1**：Chinese Alligator \(Alligator sinensis\)  
+     
+   The Chinese alligator spends close to half of every year underground, brumating in burrows it digs itself from about late October to mid-April to survive the cold Yangtze winters.  
+     
+   Population: About 300 in the wild \(as of 2017\)  
+     
+   Photo: ProjectManhattan, CC0, via Wikimedia Commons: \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 2
+
+1. **发言者 1**：Turquoise Dwarf Gecko \(Lygodactylus williamsi\)  
+     
+   Only dominant males wear the electric turquoise-blue colour, while females and subordinate males stay greenish-bronze, and the whole species lives almost entirely on screwpine trees in a few tiny Tanzanian forests.  
+     
+   Population: About 150,000 adult individuals in Kimboza Forest Reserve \(2009 estimate\)  
+     
+   Photo: Esther Böck; AnimalBase.info, CC BY-SA 3.0, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 3
+
+1. **发言者 1**：🦎🦎🦎NEW GECKO UPDATE:🦎🦎🦎  
+     
+   - Group chat read receipts.  
+   - Password-protected chat backups, including attachments.  
+   - Automatic and manual message and file cleanup.  
+   - Faster message search and more reliable attachment downloads.  
+   - Mobile presence indicators for contacts.  
+   - Improved photo and video viewer controls.  
+   - Smoother chat scrolling and more reliable history restoration.  
+     
+   \[链接隐去\]
+
+### 讨论 4
+
+1. **发言者 1**：Lace Monitor - Varanus varius  
+     
+   The lace monitor grows to between 1.5m-2m in length, it is a dark steel grey above with pale yellow or cream bands or rows of spots. The underside is cream. The jaws and snout are usually strongly barred with yellow and dark grey. A second colour form known as Bell’s phase occurs in some areas of Queensland which has strong dark grey and yellow bands all along the body. The toes are equipped with long, strong claws, which are used for climbing. The tongue is long and forked like a snake. Monitors are the only lizards that have a forked tongue.  
+     
+   The lace monitor lives in eastern Australian forests and coastal tablelands. Much of its time is spent up fairly large trees, although they usually come down to the ground to forage for food. When disturbed it sprints to the nearest tree and climbs to safety with great speed and agility. \(Text Source: Australian Reptile Park\)  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 5
 
 1. **发言者 1**：Février 2022, poste-frontière de San Ysidro \(Tijuana vers San Diego\). La douane américaine découvre sur un conducteur 52 sachets contenant 43 lézards à cornes et 9 serpents vivants, cachés dans sa veste et son pantalon. Le dossier judiciaire évoque au moins 1 700 animaux en six ans, avec des complices. Peine : 65 mois de prison. Détail : plusieurs espèces de lézards à cornes projettent du sang par le coin des yeux pour se défendre. Douane Reptiles FaitsDivers  
    \[图片或视频省略，未读取画面\]
 
 2. **发言者 1**（回复第 1 条）：Sources : communiqué de la douane américaine \(CBP\) et ministère de la Justice des États-Unis.
 
-### 讨论 3
-
-1. **发言者 1**：Aruba rattlesnake  
-   Zoo Miami  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 4
-
-1. **发言者 1**：Mary River Turtle \(Elusor macrurus\)  
-     
-   This "punk turtle" can breathe through its bum, absorbing oxygen through its cloaca to stay underwater for up to three days, and algae growing on its head gives it a bright green mohawk.  
-     
-   Population: Fewer than 1,000 individuals left  
-     
-   Photo: Marilyn Connell, CC BY 4.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 5
-
-1. **发言者 1**：Green Iguana / Iguana Iguana  
-   \[图片或视频省略，未读取画面\]
-
 ### 讨论 6
 
-1. **发言者 1**：Little fella bit off more than he could chew. Spotted in one of the temples in Chiang Mai Old City.  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**：Researchers documented synthetic microplastics inside freshly laid olive ridley sea turtle \(Lepidochelys olivacea\) eggs collected directly from nesting females on the Pacific coast of Panama, providing the first direct evidence of pre-oviposition plastic transfer into sea turtle eggs.  
+   \[链接隐去\]
 
-2. **发言者 2**（回复第 1 条）：发言者 1 definitely a mouthful 🤣
-
-3. **发言者 1**（回复第 2 条）：Aroi mai? 😆
-
-4. **发言者 2**（回复第 3 条）：发言者 1 kidwa mai aroi krup 😁
-
-5. **发言者 1**（回复第 4 条）：😂
+2. **发言者 2**（回复第 1 条）：Luttons massivement contre la pollution plastique de nos mers et océans \!  
+   发言者 1
 
 ### 讨论 7
 
-1. **发言者 1**：Calotes versicolor \(I think\).  
+1. **发言者 1**：🐍 NEW: Dwarf reedsnakes evade predators by performing rapid cartwheels across the ground. Unlike human gymnastics learned through practice, this complex rolling behavior is hardwired directly into the animals’ DNA. Researchers continue to study the mechanics behind this unusual movement to understand how selective pressures shape locomotive adaptations in legless species.  
+   👉 \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 this is a beautiful lizard and a great photograph
-
-3. **发言者 1**（回复第 2 条）：发言者 2 Thank you\! I think it hadn't warmed up properly, because other than side-eyeing me when I was looking at it, it didn't bother to move away.
-
-4. **发言者 1**（回复第 2 条）：发言者 2 I heard somewhere that if you post a plant, a bird, a mammal, an insect, an arthropod, a fungus, and a reptile to fedi, you get to see some special traffic signs on your next drive. ;-\)
-
-5. **发言者 2**（回复第 4 条）：发言者 1   
-   Yes ,   
-   Please post those traffic signs too.   
-   Along side you also get lots of ⭐🌟's
 
 ### 讨论 8
 
-1. **发言者 1**：Flat-tailed Tortoise \(Pyxis planicauda\)  
-     
-   This little Madagascar tortoise is so flat, shell and tail included, that it can vanish under leaf litter, and it does exactly that for most of the year. It is only really active in the warm rainy season, and a female lays clutches of just one large egg at a time.  
-     
-   Population: Nearly 28,000 individuals estimated in the main central Menabe forest block \(2008 survey\)  
-     
-   Photo: Derek Ramsey, CC BY-SA 2.5, \[链接隐去\]  
+1. **发言者 1**：GeckOmatic is the 6502 system I always dreamed of: a LiteX-based SoC on an FPGA, running my port of GeckOS, the multitasking OS by the amazing \[某参与者\]  
+   It has Gbit Ethernet, Xosera-based DVI graphics, 8 MB of SDRAM and an MMU.  
+   In the video it boots from flash, then runs the Boing demo while I edit a file over telnet. Yes, that's multitasking on a 6502\!  
+   A lot of the hard work was done by Claude Code.  
+   \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 9
 
-1. **发言者 1**：Four-lined Whiptail / Holcosus quadrilineatus  
+1. **发言者 1**：Green Iguana / Iguana Iguana  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 10
 
-1. **发言者 1**：A pocket of humidity, precisely where it is needed. 💧  
-   The 发言者 1 BIOTIC Humid Hide creates a localised humid microclimate when prepared with damp moss or another suitable moisture-retaining medium, offering reptiles a secure retreat and supporting their natural shedding process.  
-   🏡 A secure hiding space.  
-   💧 Localised humidity.  
-   ✨ Easy access for maintenance and cleaning.  
-   MORE: \[链接隐去\]
-
-### 讨论 11
-
-1. **发言者 1**：new gecko release. faster reconnection, mobile presence status, encrypted backups, UI improvements and more\! \[链接隐去\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 holy shit I need this
-
-3. **发言者 1**（回复第 2 条）：发言者 2 mac and ios builds are both on testflight currently. i should probably release a standalone mac build but i need to add autoupdates first
-
-### 讨论 12
-
-1. **发言者 1**：Blue Tree Monitor \(Varanus macraei\)  
-     
-   Its tail is almost twice as long as its body and fully prehensile, so this endangered lizard can grip branches with it like a fifth limb.  
-     
-   Population: Unknown, no published population count found  
-     
-   Photo: Bjoertvedt \[链接隐去\]  
+1. **发言者 1**：Obtained from: \[链接隐去\]  
+   sound on\!\!\!  
    \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
