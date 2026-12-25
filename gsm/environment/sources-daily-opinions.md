@@ -57,9 +57,55 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-24 11:42:06（北京时间）
+采集时间：2026-12-25 11:22:36（北京时间）
 
 ### 讨论 1
+
+1. **发言者 1**：Researchers documented synthetic microplastics inside freshly laid olive ridley sea turtle \(Lepidochelys olivacea\) eggs collected directly from nesting females on the Pacific coast of Panama, providing the first direct evidence of pre-oviposition plastic transfer into sea turtle eggs.  
+   \[链接隐去\]
+
+2. **发言者 2**（回复第 1 条）：Luttons massivement contre la pollution plastique de nos mers et océans \!  
+   发言者 1
+
+### 讨论 2
+
+1. **发言者 1**：News: 🦎🐉 A real-life dragon\! Scientists found a spiky, yellow lizard in Thailand's mountains and named it after Syrax, the dragon from House of the Dragon. Found nowhere else on Earth, they share the forest with tigers. 🧐💚 \[某参与者\] Boycott4Wildlife NewSpecies  
+   \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 3
+
+1. **发言者 1**：Ricord's Rock Iguana \(Cyclura ricordii\)  
+     
+   Hispaniola is the only island on Earth with two rock iguana species, and Ricord's rock iguana shares it with the rhinoceros iguana, the only place two rock iguanas coexist.  
+     
+   Population: About 3,000-4,000 mature individuals \(IUCN\)  
+     
+   Photo: Yolanda M. Leon, CC BY 3.0, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 4
+
+1. **发言者 1**：Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’  
+   \[链接隐去\]
+
+### 讨论 5
+
+1. **发言者 1**：Green Iguana / Iguana Iguana  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 6
+
+1. **发言者 1**：Awesome\!   
+   RT 发言者 2: GeckOmatic is the 6502 system I always dreamed of: a LiteX-based SoC on an FPGA, running my port of GeckOS, the multitasking OS by the amazing 发言者 1.  
+   It has Gbit Ethernet, Xosera-based DVI graphics, 8 MB of SDRAM and an MMU.  
+   In the video it boots from flash, then runs the Boing demo while I edit a file over telnet. Yes, that's multitasking on a 6502\!  
+   A lot of the hard work was done by Claude Code.  
+   \[链接隐去\]
+
+2. **发言者 2**（回复第 1 条）：发言者 1 发言者 2\[某参与者\] thanks for the RT. Since the mentioned video is missing, here a link to the original post: \[链接隐去\]
+
+### 讨论 7
 
 1. **发言者 1**：Chinese Alligator \(Alligator sinensis\)  
      
@@ -70,18 +116,7 @@ node gsm/tools/engine/collect-gecko-opinions.js
    Photo: ProjectManhattan, CC0, via Wikimedia Commons: \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 2
-
-1. **发言者 1**：Turquoise Dwarf Gecko \(Lygodactylus williamsi\)  
-     
-   Only dominant males wear the electric turquoise-blue colour, while females and subordinate males stay greenish-bronze, and the whole species lives almost entirely on screwpine trees in a few tiny Tanzanian forests.  
-     
-   Population: About 150,000 adult individuals in Kimboza Forest Reserve \(2009 estimate\)  
-     
-   Photo: Esther Böck; AnimalBase.info, CC BY-SA 3.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 3
+### 讨论 8
 
 1. **发言者 1**：🦎🦎🦎NEW GECKO UPDATE:🦎🦎🦎  
      
@@ -95,54 +130,26 @@ node gsm/tools/engine/collect-gecko-opinions.js
      
    \[链接隐去\]
 
-### 讨论 4
-
-1. **发言者 1**：Lace Monitor - Varanus varius  
-     
-   The lace monitor grows to between 1.5m-2m in length, it is a dark steel grey above with pale yellow or cream bands or rows of spots. The underside is cream. The jaws and snout are usually strongly barred with yellow and dark grey. A second colour form known as Bell’s phase occurs in some areas of Queensland which has strong dark grey and yellow bands all along the body. The toes are equipped with long, strong claws, which are used for climbing. The tongue is long and forked like a snake. Monitors are the only lizards that have a forked tongue.  
-     
-   The lace monitor lives in eastern Australian forests and coastal tablelands. Much of its time is spent up fairly large trees, although they usually come down to the ground to forage for food. When disturbed it sprints to the nearest tree and climbs to safety with great speed and agility. \(Text Source: Australian Reptile Park\)  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 5
-
-1. **发言者 1**：Février 2022, poste-frontière de San Ysidro \(Tijuana vers San Diego\). La douane américaine découvre sur un conducteur 52 sachets contenant 43 lézards à cornes et 9 serpents vivants, cachés dans sa veste et son pantalon. Le dossier judiciaire évoque au moins 1 700 animaux en six ans, avec des complices. Peine : 65 mois de prison. Détail : plusieurs espèces de lézards à cornes projettent du sang par le coin des yeux pour se défendre. Douane Reptiles FaitsDivers  
-   \[图片或视频省略，未读取画面\]
-
-2. **发言者 1**（回复第 1 条）：Sources : communiqué de la douane américaine \(CBP\) et ministère de la Justice des États-Unis.
-
-### 讨论 6
-
-1. **发言者 1**：Researchers documented synthetic microplastics inside freshly laid olive ridley sea turtle \(Lepidochelys olivacea\) eggs collected directly from nesting females on the Pacific coast of Panama, providing the first direct evidence of pre-oviposition plastic transfer into sea turtle eggs.  
-   \[链接隐去\]
-
-2. **发言者 2**（回复第 1 条）：Luttons massivement contre la pollution plastique de nos mers et océans \!  
-   发言者 1
-
-### 讨论 7
-
-1. **发言者 1**：🐍 NEW: Dwarf reedsnakes evade predators by performing rapid cartwheels across the ground. Unlike human gymnastics learned through practice, this complex rolling behavior is hardwired directly into the animals’ DNA. Researchers continue to study the mechanics behind this unusual movement to understand how selective pressures shape locomotive adaptations in legless species.  
-   👉 \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 8
-
-1. **发言者 1**：GeckOmatic is the 6502 system I always dreamed of: a LiteX-based SoC on an FPGA, running my port of GeckOS, the multitasking OS by the amazing \[某参与者\]  
-   It has Gbit Ethernet, Xosera-based DVI graphics, 8 MB of SDRAM and an MMU.  
-   In the video it boots from flash, then runs the Boing demo while I edit a file over telnet. Yes, that's multitasking on a 6502\!  
-   A lot of the hard work was done by Claude Code.  
-   \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
 ### 讨论 9
 
-1. **发言者 1**：Green Iguana / Iguana Iguana  
+1. **发言者 1**：Pinocchio Anole \(Anolis proboscis\)  
+     
+   The male's long 'nose' is not a nose at all, and he uses it for romance rather than fighting, waving it like a wand and flicking it up while doing pushups for a female. When a rival shows up, he hoists it out of the way before lunging.  
+     
+   Population: Unknown, no published population count found  
+     
+   Photo: Tom Kennedy, CC BY-SA 4.0, via Wikimedia Commons  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 10
 
-1. **发言者 1**：Obtained from: \[链接隐去\]  
-   sound on\!\!\!  
+1. **发言者 1**：Turquoise Dwarf Gecko \(Lygodactylus williamsi\)  
+     
+   Only dominant males wear the electric turquoise-blue colour, while females and subordinate males stay greenish-bronze, and the whole species lives almost entirely on screwpine trees in a few tiny Tanzanian forests.  
+     
+   Population: About 150,000 adult individuals in Kimboza Forest Reserve \(2009 estimate\)  
+     
+   Photo: Esther Böck; AnimalBase.info, CC BY-SA 3.0, via Wikimedia Commons  
    \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
