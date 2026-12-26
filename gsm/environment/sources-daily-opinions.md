@@ -57,23 +57,9 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-25 11:22:36（北京时间）
+采集时间：2026-12-26 11:21:58（北京时间）
 
 ### 讨论 1
-
-1. **发言者 1**：Researchers documented synthetic microplastics inside freshly laid olive ridley sea turtle \(Lepidochelys olivacea\) eggs collected directly from nesting females on the Pacific coast of Panama, providing the first direct evidence of pre-oviposition plastic transfer into sea turtle eggs.  
-   \[链接隐去\]
-
-2. **发言者 2**（回复第 1 条）：Luttons massivement contre la pollution plastique de nos mers et océans \!  
-   发言者 1
-
-### 讨论 2
-
-1. **发言者 1**：News: 🦎🐉 A real-life dragon\! Scientists found a spiky, yellow lizard in Thailand's mountains and named it after Syrax, the dragon from House of the Dragon. Found nowhere else on Earth, they share the forest with tigers. 🧐💚 \[某参与者\] Boycott4Wildlife NewSpecies  
-   \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 3
 
 1. **发言者 1**：Ricord's Rock Iguana \(Cyclura ricordii\)  
      
@@ -84,10 +70,29 @@ node gsm/tools/engine/collect-gecko-opinions.js
    Photo: Yolanda M. Leon, CC BY 3.0, via Wikimedia Commons  
    \[图片或视频省略，未读取画面\]
 
+### 讨论 2
+
+1. **发言者 1**：Satanic Leaf-tailed Gecko \(Uroplatus phantasticus\)  
+     
+   It has no eyelids, so it uses its long tongue to lick its own eyeballs clean, while its horn-like brow projections earned it the 'satanic' name.  
+     
+   Population: Unknown, no published population count found  
+     
+   Photo: Thomas Fuhrmann, CC BY-SA 4.0, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 3
+
+1. **发言者 1**：Researchers documented synthetic microplastics inside freshly laid olive ridley sea turtle \(Lepidochelys olivacea\) eggs collected directly from nesting females on the Pacific coast of Panama, providing the first direct evidence of pre-oviposition plastic transfer into sea turtle eggs.  
+   \[链接隐去\]
+
+2. **发言者 2**（回复第 1 条）：Luttons massivement contre la pollution plastique de nos mers et océans \!  
+   发言者 1
+
 ### 讨论 4
 
-1. **发言者 1**：Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’  
-   \[链接隐去\]
+1. **发言者 1**：News: 🦎🐉 A real-life dragon\! Scientists found a spiky, yellow lizard in Thailand's mountains and named it after Syrax, the dragon from House of the Dragon. Found nowhere else on Earth, they share the forest with tigers. 🧐💚 \[某参与者\] Boycott4Wildlife NewSpecies  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 5
 
@@ -96,52 +101,30 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 ### 讨论 6
 
-1. **发言者 1**：Awesome\!   
-   RT 发言者 2: GeckOmatic is the 6502 system I always dreamed of: a LiteX-based SoC on an FPGA, running my port of GeckOS, the multitasking OS by the amazing 发言者 1.  
-   It has Gbit Ethernet, Xosera-based DVI graphics, 8 MB of SDRAM and an MMU.  
-   In the video it boots from flash, then runs the Boing demo while I edit a file over telnet. Yes, that's multitasking on a 6502\!  
-   A lot of the hard work was done by Claude Code.  
-   \[链接隐去\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 发言者 2\[某参与者\] thanks for the RT. Since the mentioned video is missing, here a link to the original post: \[链接隐去\]
+1. **发言者 1**：Earless Monitor Lizard \(Lanthanotus borneensis\)  
+     
+   Unusually for a lizard, the earless monitor can swallow prey while completely submerged underwater, it drains the water out through its nostrils, much like a turtle does.  
+     
+   Population: About 150 individuals reported in total since its discovery in 1877 \(to 2014\)  
+     
+   Photo: Chien C. Lee, CC BY-SA 4.0, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 7
 
-1. **发言者 1**：Chinese Alligator \(Alligator sinensis\)  
-     
-   The Chinese alligator spends close to half of every year underground, brumating in burrows it digs itself from about late October to mid-April to survive the cold Yangtze winters.  
-     
-   Population: About 300 in the wild \(as of 2017\)  
-     
-   Photo: ProjectManhattan, CC0, via Wikimedia Commons: \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**：new gecko release. faster reconnection, mobile presence status, encrypted backups, UI improvements and more\! \[链接隐去\]
+
+2. **发言者 2**（回复第 1 条）：发言者 1 holy shit I need this
+
+3. **发言者 1**（回复第 2 条）：发言者 2 mac and ios builds are both on testflight currently. i should probably release a standalone mac build but i need to add autoupdates first
 
 ### 讨论 8
 
-1. **发言者 1**：🦎🦎🦎NEW GECKO UPDATE:🦎🦎🦎  
-     
-   - Group chat read receipts.  
-   - Password-protected chat backups, including attachments.  
-   - Automatic and manual message and file cleanup.  
-   - Faster message search and more reliable attachment downloads.  
-   - Mobile presence indicators for contacts.  
-   - Improved photo and video viewer controls.  
-   - Smoother chat scrolling and more reliable history restoration.  
-     
-   \[链接隐去\]
-
-### 讨论 9
-
-1. **发言者 1**：Pinocchio Anole \(Anolis proboscis\)  
-     
-   The male's long 'nose' is not a nose at all, and he uses it for romance rather than fighting, waving it like a wand and flicking it up while doing pushups for a female. When a rival shows up, he hoists it out of the way before lunging.  
-     
-   Population: Unknown, no published population count found  
-     
-   Photo: Tom Kennedy, CC BY-SA 4.0, via Wikimedia Commons  
+1. **发言者 1**：A very tolerant 4 cm. gecko.  
+   For scale, background is a roll of paper towel.  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 10
+### 讨论 9
 
 1. **发言者 1**：Turquoise Dwarf Gecko \(Lygodactylus williamsi\)  
      
@@ -151,5 +134,14 @@ node gsm/tools/engine/collect-gecko-opinions.js
      
    Photo: Esther Böck; AnimalBase.info, CC BY-SA 3.0, via Wikimedia Commons  
    \[图片或视频省略，未读取画面\]
+
+### 讨论 10
+
+1. **发言者 1**：A pocket of humidity, precisely where it is needed. 💧  
+   The 发言者 1 BIOTIC Humid Hide creates a localised humid microclimate when prepared with damp moss or another suitable moisture-retaining medium, offering reptiles a secure retreat and supporting their natural shedding process.  
+   🏡 A secure hiding space.  
+   💧 Localised humidity.  
+   ✨ Easy access for maintenance and cleaning.  
+   MORE: \[链接隐去\]
 
 <!-- samples:end -->
