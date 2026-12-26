@@ -1,5 +1,40 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-1b3e4f874f9705f0": {
+    "handle": "guest-1b3e4f874f9705f0",
+    "name": "3723墙边散步",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-1b3e4f874f9705f0.webp?v=f8a2a28d808e",
+    "color": "sand"
+  },
+  "guest-96f72d033c197eb3": {
+    "handle": "guest-96f72d033c197eb3",
+    "name": "小鹿_7973",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-96f72d033c197eb3.webp?v=8ba191455bd7",
+    "color": "rose"
+  },
+  "guest-2ecd529c78572f0f": {
+    "handle": "guest-2ecd529c78572f0f",
+    "name": "慢半步709",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-2ecd529c78572f0f.webp?v=8ba191455bd7",
+    "color": "sage"
+  },
+  "guest-e508901179f06b6f": {
+    "handle": "guest-e508901179f06b6f",
+    "name": "1831木木",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-e508901179f06b6f.webp?v=d880f2ec2809",
+    "color": "sand"
+  },
+  "guest-530e914c861dba66": {
+    "handle": "guest-530e914c861dba66",
+    "name": "Mio_7503",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-530e914c861dba66.webp?v=c4197b1129be",
+    "color": "rose"
+  },
   "guest-2e4406023fb92be3": {
     "handle": "guest-2e4406023fb92be3",
     "name": "Ryo_2866",
@@ -1206,6 +1241,206 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20261226085837-b28ccef2-05",
+    "date": "2026-12-26T15:06:32.962+08:00",
+    "createdAt": 1798268792962,
+    "author": "guest-1b3e4f874f9705f0",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我最不喜欢这种白眼珠子了，放大看你脚底下这条，踩成这样还露个白眼在外头。就这一两条也算了，往哪儿一趴底下全是翻白眼的鱼，你还挺喜欢"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/detail.webp",
+          "alt": "楼主图片的局部截图。左下的蓝鱼被脚趾挡住后半截，白色的眼点露在外面，右上另一条鱼朝右。",
+          "width": 984,
+          "height": 608
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我最不喜欢这种白眼珠子了，放大看你脚底下这条，踩成这样还露个白眼在外头。就这一两条也算了，往哪儿一趴底下全是翻白眼的鱼，你还挺喜欢"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/detail.webp",
+          "alt": "楼主图片的局部截图。左下的蓝鱼被脚趾挡住后半截，白色的眼点露在外面，右上另一条鱼朝右。",
+          "width": 984,
+          "height": 608
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我最不喜欢这种白眼珠子了，放大看你脚底下这条，踩成这样还露个白眼在外头。就这一两条也算了，往哪儿一趴底下全是翻白眼的鱼，你还挺喜欢"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/detail.webp",
+          "alt": "楼主图片的局部截图。左下的蓝鱼被脚趾挡住后半截，白色的眼点露在外面，右上另一条鱼朝右。",
+          "width": 984,
+          "height": 608
+        }
+      ]
+    },
+    "replyTo": "gsm-20261226085837-b28ccef2-7a03edb2913a"
+  },
+  {
+    "id": "gsm-20261226085837-b28ccef2-7a03edb2913a",
+    "date": "2026-12-26T15:05:20.732+08:00",
+    "createdAt": 1798268720732,
+    "author": "guest-96f72d033c197eb3",
+    "likes": 10,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "这回铺的纸我喜欢，踩哪儿都是小鱼"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/shoal.webp",
+          "alt": "白色压花纸上印着一群蓝色小鱼，右下角一只前脚踩住一条，鱼头露了出来。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "这回铺的纸我喜欢，踩哪儿都是小鱼"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/shoal.webp",
+          "alt": "白色压花纸上印着一群蓝色小鱼，右下角一只前脚踩住一条，鱼头露了出来。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "这回铺的纸我喜欢，踩哪儿都是小鱼"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/shoal.webp",
+          "alt": "白色压花纸上印着一群蓝色小鱼，右下角一只前脚踩住一条，鱼头露了出来。",
+          "width": 1152,
+          "height": 864
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261226085837-b28ccef2-98dbcf68e25c",
+    "date": "2026-12-26T13:32:00.049+08:00",
+    "createdAt": 1798263120049,
+    "author": "guest-2ecd529c78572f0f",
+    "likes": 8,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "绿鬣蜥 / Iguana iguana"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+          "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾沿石面弯向右下方。",
+          "width": 922,
+          "height": 1152
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "绿鬣蜥 / Iguana iguana"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+          "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾沿石面弯向右下方。",
+          "width": 922,
+          "height": 1152
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "绿鬣蜥 / Iguana iguana"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+          "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾沿石面弯向右下方。",
+          "width": 922,
+          "height": 1152
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20261226085837-b28ccef2-04",
+    "date": "2026-12-26T13:24:49.973+08:00",
+    "createdAt": 1798262689973,
+    "author": "guest-e508901179f06b6f",
+    "likes": 3,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "嫌沾水怎么了，我搁个下巴又没打算喝水"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "嫌沾水怎么了，我搁个下巴又没打算喝水"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "嫌沾水怎么了，我搁个下巴又没打算喝水"
+        }
+      ]
+    },
+    "replyTo": "gsm-20261226085837-b28ccef2-bb033af615b1"
+  },
+  {
+    "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+    "date": "2026-12-26T11:21:49.973+08:00",
+    "createdAt": 1798255309973,
+    "author": "guest-530e914c861dba66",
+    "likes": 1,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴"
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261224085821-d5f63802-6ed5ea49258d",
     "date": "2026-12-24T16:33:34.956+08:00",

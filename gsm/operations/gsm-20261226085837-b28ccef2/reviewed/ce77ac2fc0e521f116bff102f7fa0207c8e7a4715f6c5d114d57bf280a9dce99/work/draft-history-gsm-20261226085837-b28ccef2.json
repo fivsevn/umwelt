@@ -1,0 +1,756 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261226085837-b28ccef2",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "423f1934ffd0eb3f80083a7233affd119e4d8780adbf22dcd8406ea60a793b8b",
+      "planDigest": "b9ac80cddf88e14bcaf48c5283bdad97b2fcb8aa0d8530903950eca264bc0b3c",
+      "posts": [
+        {
+          "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "author": "guest-530e914c861dba66",
+          "guest": {
+            "name": "Mio_7503"
+          },
+          "createdAt": "2026-12-26T03:21:49.973Z",
+          "replyTo": null,
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-26T09:00:25.495Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "423f1934ffd0eb3f80083a7233affd119e4d8780adbf22dcd8406ea60a793b8b",
+      "planDigest": "b9ac80cddf88e14bcaf48c5283bdad97b2fcb8aa0d8530903950eca264bc0b3c",
+      "posts": [
+        {
+          "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "author": "guest-530e914c861dba66",
+          "guest": {
+            "name": "Mio_7503"
+          },
+          "createdAt": "2026-12-26T03:21:49.973Z",
+          "replyTo": null,
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-26T09:00:25.666Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "423f1934ffd0eb3f80083a7233affd119e4d8780adbf22dcd8406ea60a793b8b",
+      "planDigest": "b9ac80cddf88e14bcaf48c5283bdad97b2fcb8aa0d8530903950eca264bc0b3c",
+      "posts": [
+        {
+          "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "author": "guest-530e914c861dba66",
+          "guest": {
+            "name": "Mio_7503"
+          },
+          "createdAt": "2026-12-26T03:21:49.973Z",
+          "replyTo": null,
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-98dbcf68e25c",
+          "author": "guest-2ecd529c78572f0f",
+          "guest": {
+            "name": "慢半步709"
+          },
+          "createdAt": "2026-12-26T05:32:00.049Z",
+          "replyTo": null,
+          "text": "绿鬣蜥 / Iguana iguana",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+              "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾弯到石头下方。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-26T09:01:00.078Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "423f1934ffd0eb3f80083a7233affd119e4d8780adbf22dcd8406ea60a793b8b",
+      "planDigest": "b9ac80cddf88e14bcaf48c5283bdad97b2fcb8aa0d8530903950eca264bc0b3c",
+      "posts": [
+        {
+          "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "author": "guest-530e914c861dba66",
+          "guest": {
+            "name": "Mio_7503"
+          },
+          "createdAt": "2026-12-26T03:21:49.973Z",
+          "replyTo": null,
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-98dbcf68e25c",
+          "author": "guest-2ecd529c78572f0f",
+          "guest": {
+            "name": "慢半步709"
+          },
+          "createdAt": "2026-12-26T05:32:00.049Z",
+          "replyTo": null,
+          "text": "绿鬣蜥 / Iguana iguana",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+              "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾弯到石头下方。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-26T09:01:00.249Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "423f1934ffd0eb3f80083a7233affd119e4d8780adbf22dcd8406ea60a793b8b",
+      "planDigest": "b9ac80cddf88e14bcaf48c5283bdad97b2fcb8aa0d8530903950eca264bc0b3c",
+      "posts": [
+        {
+          "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "author": "guest-530e914c861dba66",
+          "guest": {
+            "name": "Mio_7503"
+          },
+          "createdAt": "2026-12-26T03:21:49.973Z",
+          "replyTo": null,
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-98dbcf68e25c",
+          "author": "guest-2ecd529c78572f0f",
+          "guest": {
+            "name": "慢半步709"
+          },
+          "createdAt": "2026-12-26T05:32:00.049Z",
+          "replyTo": null,
+          "text": "绿鬣蜥 / Iguana iguana",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+              "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾沿石面弯向右下方。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-26T09:01:38.721Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "423f1934ffd0eb3f80083a7233affd119e4d8780adbf22dcd8406ea60a793b8b",
+      "planDigest": "b9ac80cddf88e14bcaf48c5283bdad97b2fcb8aa0d8530903950eca264bc0b3c",
+      "posts": [
+        {
+          "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "author": "guest-530e914c861dba66",
+          "guest": {
+            "name": "Mio_7503"
+          },
+          "createdAt": "2026-12-26T03:21:49.973Z",
+          "replyTo": null,
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-98dbcf68e25c",
+          "author": "guest-2ecd529c78572f0f",
+          "guest": {
+            "name": "慢半步709"
+          },
+          "createdAt": "2026-12-26T05:32:00.049Z",
+          "replyTo": null,
+          "text": "绿鬣蜥 / Iguana iguana",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+              "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾沿石面弯向右下方。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-7a03edb2913a",
+          "author": "guest-96f72d033c197eb3",
+          "guest": {
+            "name": "小鹿_7973"
+          },
+          "createdAt": "2026-12-26T07:05:20.732Z",
+          "replyTo": null,
+          "text": "我就想看它掉下来，等半天了",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-26T09:02:05.149Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "423f1934ffd0eb3f80083a7233affd119e4d8780adbf22dcd8406ea60a793b8b",
+      "planDigest": "b9ac80cddf88e14bcaf48c5283bdad97b2fcb8aa0d8530903950eca264bc0b3c",
+      "posts": [
+        {
+          "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "author": "guest-530e914c861dba66",
+          "guest": {
+            "name": "Mio_7503"
+          },
+          "createdAt": "2026-12-26T03:21:49.973Z",
+          "replyTo": null,
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-98dbcf68e25c",
+          "author": "guest-2ecd529c78572f0f",
+          "guest": {
+            "name": "慢半步709"
+          },
+          "createdAt": "2026-12-26T05:32:00.049Z",
+          "replyTo": null,
+          "text": "绿鬣蜥 / Iguana iguana",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+              "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾沿石面弯向右下方。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-7a03edb2913a",
+          "author": "guest-96f72d033c197eb3",
+          "guest": {
+            "name": "小鹿_7973"
+          },
+          "createdAt": "2026-12-26T07:05:20.732Z",
+          "replyTo": null,
+          "text": "这回铺的纸我喜欢，踩哪儿都是小鱼",
+          "likes": 10,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/shoal.webp",
+              "alt": "白色压花纸上印着一群蓝色小鱼，右下角一只前脚踩住一条，鱼头露了出来。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-26T09:03:39.854Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "423f1934ffd0eb3f80083a7233affd119e4d8780adbf22dcd8406ea60a793b8b",
+      "planDigest": "b9ac80cddf88e14bcaf48c5283bdad97b2fcb8aa0d8530903950eca264bc0b3c",
+      "posts": [
+        {
+          "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "author": "guest-530e914c861dba66",
+          "guest": {
+            "name": "Mio_7503"
+          },
+          "createdAt": "2026-12-26T03:21:49.973Z",
+          "replyTo": null,
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-98dbcf68e25c",
+          "author": "guest-2ecd529c78572f0f",
+          "guest": {
+            "name": "慢半步709"
+          },
+          "createdAt": "2026-12-26T05:32:00.049Z",
+          "replyTo": null,
+          "text": "绿鬣蜥 / Iguana iguana",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+              "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾沿石面弯向右下方。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-7a03edb2913a",
+          "author": "guest-96f72d033c197eb3",
+          "guest": {
+            "name": "小鹿_7973"
+          },
+          "createdAt": "2026-12-26T07:05:20.732Z",
+          "replyTo": null,
+          "text": "这回铺的纸我喜欢，踩哪儿都是小鱼",
+          "likes": 10,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/shoal.webp",
+              "alt": "白色压花纸上印着一群蓝色小鱼，右下角一只前脚踩住一条，鱼头露了出来。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-26T09:03:39.979Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "423f1934ffd0eb3f80083a7233affd119e4d8780adbf22dcd8406ea60a793b8b",
+      "planDigest": "b9ac80cddf88e14bcaf48c5283bdad97b2fcb8aa0d8530903950eca264bc0b3c",
+      "posts": [
+        {
+          "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "author": "guest-530e914c861dba66",
+          "guest": {
+            "name": "Mio_7503"
+          },
+          "createdAt": "2026-12-26T03:21:49.973Z",
+          "replyTo": null,
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-98dbcf68e25c",
+          "author": "guest-2ecd529c78572f0f",
+          "guest": {
+            "name": "慢半步709"
+          },
+          "createdAt": "2026-12-26T05:32:00.049Z",
+          "replyTo": null,
+          "text": "绿鬣蜥 / Iguana iguana",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+              "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾沿石面弯向右下方。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-7a03edb2913a",
+          "author": "guest-96f72d033c197eb3",
+          "guest": {
+            "name": "小鹿_7973"
+          },
+          "createdAt": "2026-12-26T07:05:20.732Z",
+          "replyTo": null,
+          "text": "这回铺的纸我喜欢，踩哪儿都是小鱼",
+          "likes": 10,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/shoal.webp",
+              "alt": "白色压花纸上印着一群蓝色小鱼，右下角一只前脚踩住一条，鱼头露了出来。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-04",
+          "author": "guest-e508901179f06b6f",
+          "guest": {
+            "name": "1831木木"
+          },
+          "createdAt": "2026-12-26T05:24:49.973Z",
+          "replyTo": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "text": "嫌沾水怎么了，我搁个下巴又没打算喝水",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-26T09:04:10.491Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "423f1934ffd0eb3f80083a7233affd119e4d8780adbf22dcd8406ea60a793b8b",
+      "planDigest": "b9ac80cddf88e14bcaf48c5283bdad97b2fcb8aa0d8530903950eca264bc0b3c",
+      "posts": [
+        {
+          "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "author": "guest-530e914c861dba66",
+          "guest": {
+            "name": "Mio_7503"
+          },
+          "createdAt": "2026-12-26T03:21:49.973Z",
+          "replyTo": null,
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-98dbcf68e25c",
+          "author": "guest-2ecd529c78572f0f",
+          "guest": {
+            "name": "慢半步709"
+          },
+          "createdAt": "2026-12-26T05:32:00.049Z",
+          "replyTo": null,
+          "text": "绿鬣蜥 / Iguana iguana",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+              "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾沿石面弯向右下方。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-7a03edb2913a",
+          "author": "guest-96f72d033c197eb3",
+          "guest": {
+            "name": "小鹿_7973"
+          },
+          "createdAt": "2026-12-26T07:05:20.732Z",
+          "replyTo": null,
+          "text": "这回铺的纸我喜欢，踩哪儿都是小鱼",
+          "likes": 10,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/shoal.webp",
+              "alt": "白色压花纸上印着一群蓝色小鱼，右下角一只前脚踩住一条，鱼头露了出来。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-04",
+          "author": "guest-e508901179f06b6f",
+          "guest": {
+            "name": "1831木木"
+          },
+          "createdAt": "2026-12-26T05:24:49.973Z",
+          "replyTo": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "text": "嫌沾水怎么了，我搁个下巴又没打算喝水",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-26T09:04:10.650Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "423f1934ffd0eb3f80083a7233affd119e4d8780adbf22dcd8406ea60a793b8b",
+      "planDigest": "b9ac80cddf88e14bcaf48c5283bdad97b2fcb8aa0d8530903950eca264bc0b3c",
+      "posts": [
+        {
+          "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "author": "guest-530e914c861dba66",
+          "guest": {
+            "name": "Mio_7503"
+          },
+          "createdAt": "2026-12-26T03:21:49.973Z",
+          "replyTo": null,
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-98dbcf68e25c",
+          "author": "guest-2ecd529c78572f0f",
+          "guest": {
+            "name": "慢半步709"
+          },
+          "createdAt": "2026-12-26T05:32:00.049Z",
+          "replyTo": null,
+          "text": "绿鬣蜥 / Iguana iguana",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+              "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾沿石面弯向右下方。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-7a03edb2913a",
+          "author": "guest-96f72d033c197eb3",
+          "guest": {
+            "name": "小鹿_7973"
+          },
+          "createdAt": "2026-12-26T07:05:20.732Z",
+          "replyTo": null,
+          "text": "这回铺的纸我喜欢，踩哪儿都是小鱼",
+          "likes": 10,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/shoal.webp",
+              "alt": "白色压花纸上印着一群蓝色小鱼，右下角一只前脚踩住一条，鱼头露了出来。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-04",
+          "author": "guest-e508901179f06b6f",
+          "guest": {
+            "name": "1831木木"
+          },
+          "createdAt": "2026-12-26T05:24:49.973Z",
+          "replyTo": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "text": "嫌沾水怎么了，我搁个下巴又没打算喝水",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-05",
+          "author": "guest-1b3e4f874f9705f0",
+          "guest": {
+            "name": "3723墙边散步"
+          },
+          "createdAt": "2026-12-26T07:06:32.962Z",
+          "replyTo": "gsm-20261226085837-b28ccef2-7a03edb2913a",
+          "text": "你踩着这条我还挺喜欢的，刚才还往上翻想找找有没有别的圆头圆脑这么短的。找了半天，哦，你把后半截挡住了。露全了就跟右边这条一样，屁股上粘个三角，丑死了",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/detail.webp",
+              "alt": "楼主图片的局部截图。左边的蓝鱼只在脚趾间露出前半截，右上有一条朝右的小鱼。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-26T09:05:01.692Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "423f1934ffd0eb3f80083a7233affd119e4d8780adbf22dcd8406ea60a793b8b",
+      "planDigest": "b9ac80cddf88e14bcaf48c5283bdad97b2fcb8aa0d8530903950eca264bc0b3c",
+      "posts": [
+        {
+          "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "author": "guest-530e914c861dba66",
+          "guest": {
+            "name": "Mio_7503"
+          },
+          "createdAt": "2026-12-26T03:21:49.973Z",
+          "replyTo": null,
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-98dbcf68e25c",
+          "author": "guest-2ecd529c78572f0f",
+          "guest": {
+            "name": "慢半步709"
+          },
+          "createdAt": "2026-12-26T05:32:00.049Z",
+          "replyTo": null,
+          "text": "绿鬣蜥 / Iguana iguana",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+              "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾沿石面弯向右下方。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-7a03edb2913a",
+          "author": "guest-96f72d033c197eb3",
+          "guest": {
+            "name": "小鹿_7973"
+          },
+          "createdAt": "2026-12-26T07:05:20.732Z",
+          "replyTo": null,
+          "text": "这回铺的纸我喜欢，踩哪儿都是小鱼",
+          "likes": 10,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/shoal.webp",
+              "alt": "白色压花纸上印着一群蓝色小鱼，右下角一只前脚踩住一条，鱼头露了出来。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-04",
+          "author": "guest-e508901179f06b6f",
+          "guest": {
+            "name": "1831木木"
+          },
+          "createdAt": "2026-12-26T05:24:49.973Z",
+          "replyTo": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "text": "嫌沾水怎么了，我搁个下巴又没打算喝水",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-05",
+          "author": "guest-1b3e4f874f9705f0",
+          "guest": {
+            "name": "3723墙边散步"
+          },
+          "createdAt": "2026-12-26T07:06:32.962Z",
+          "replyTo": "gsm-20261226085837-b28ccef2-7a03edb2913a",
+          "text": "我最不喜欢这种白眼珠子了，放大看你脚底下这条，踩成这样还露个白眼在外头。就这一两条也算了，往哪儿一趴底下全是翻白眼的鱼，你还挺喜欢",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/detail.webp",
+              "alt": "楼主图片的局部截图。左边的蓝鱼只在脚趾间露出前半截，右上有一条朝右的小鱼。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-26T09:05:10.853Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "423f1934ffd0eb3f80083a7233affd119e4d8780adbf22dcd8406ea60a793b8b",
+      "planDigest": "b9ac80cddf88e14bcaf48c5283bdad97b2fcb8aa0d8530903950eca264bc0b3c",
+      "posts": [
+        {
+          "id": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "author": "guest-530e914c861dba66",
+          "guest": {
+            "name": "Mio_7503"
+          },
+          "createdAt": "2026-12-26T03:21:49.973Z",
+          "replyTo": null,
+          "text": "我就喜欢把下巴搁在水碗沿上，水太满了又嫌沾下巴",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-98dbcf68e25c",
+          "author": "guest-2ecd529c78572f0f",
+          "guest": {
+            "name": "慢半步709"
+          },
+          "createdAt": "2026-12-26T05:32:00.049Z",
+          "replyTo": null,
+          "text": "绿鬣蜥 / Iguana iguana",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+              "alt": "绿鬣蜥粉彩示意画。它抬着头趴在浅色岩石上，背上有一排尖刺，带深色环纹的长尾沿石面弯向右下方。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-7a03edb2913a",
+          "author": "guest-96f72d033c197eb3",
+          "guest": {
+            "name": "小鹿_7973"
+          },
+          "createdAt": "2026-12-26T07:05:20.732Z",
+          "replyTo": null,
+          "text": "这回铺的纸我喜欢，踩哪儿都是小鱼",
+          "likes": 10,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/shoal.webp",
+              "alt": "白色压花纸上印着一群蓝色小鱼，右下角一只前脚踩住一条，鱼头露了出来。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-04",
+          "author": "guest-e508901179f06b6f",
+          "guest": {
+            "name": "1831木木"
+          },
+          "createdAt": "2026-12-26T05:24:49.973Z",
+          "replyTo": "gsm-20261226085837-b28ccef2-bb033af615b1",
+          "text": "嫌沾水怎么了，我搁个下巴又没打算喝水",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261226085837-b28ccef2-05",
+          "author": "guest-1b3e4f874f9705f0",
+          "guest": {
+            "name": "3723墙边散步"
+          },
+          "createdAt": "2026-12-26T07:06:32.962Z",
+          "replyTo": "gsm-20261226085837-b28ccef2-7a03edb2913a",
+          "text": "我最不喜欢这种白眼珠子了，放大看你脚底下这条，踩成这样还露个白眼在外头。就这一两条也算了，往哪儿一趴底下全是翻白眼的鱼，你还挺喜欢",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/detail.webp",
+              "alt": "楼主图片的局部截图。左下的蓝鱼被脚趾挡住后半截，白色的眼点露在外面，右上另一条鱼朝右。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-26T09:06:01.170Z"
+    }
+  ]
+}

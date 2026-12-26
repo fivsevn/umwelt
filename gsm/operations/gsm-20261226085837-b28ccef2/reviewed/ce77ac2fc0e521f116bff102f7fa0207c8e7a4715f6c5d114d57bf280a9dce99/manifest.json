@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261226085837-b28ccef2",
+  "stage": "reviewed",
+  "sourceRevision": "a21016954ec325b630449846e0dfedcbf536d767",
+  "files": [
+    {
+      "path": "media/posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/detail.webp",
+      "bytes": 27824,
+      "sha256": "9314373c7ae75302a6969ae19174d5040caa6a36fd5c1fa8ee3226e828e46254"
+    },
+    {
+      "path": "media/posts/2026/12/gsm-20261226085837-b28ccef2-7a03edb2913a/media/shoal.webp",
+      "bytes": 67884,
+      "sha256": "2bc694b83d52b7703890baf3020a8cf42a4e56fc1dbbf475e745e7f29f180be2"
+    },
+    {
+      "path": "media/posts/2026/12/gsm-20261226085837-b28ccef2-98dbcf68e25c/media/iguana.webp",
+      "bytes": 301116,
+      "sha256": "18f08847b4868a2a2fe9af819a8e65f7e3ce1d5882f9f2020aac4eef22c06537"
+    },
+    {
+      "path": "work/daily-material.json",
+      "bytes": 11792,
+      "sha256": "d00fd126829829cb32b6378b40d3f28ae5aa72d69226dd15cd3e33a4c007f8dd"
+    },
+    {
+      "path": "work/draft-history-gsm-20261226085837-b28ccef2.json",
+      "bytes": 27885,
+      "sha256": "939d72fb109a54f866007bb61562493553957522ae94bc701961d033413b0ec4"
+    },
+    {
+      "path": "work/operation.json",
+      "bytes": 25797,
+      "sha256": "595f2baabd5336808609d47c0fa3ad9ff0fe32fff5071d81e1c419d3e3afe756"
+    },
+    {
+      "path": "work/reading-index.json",
+      "bytes": 6662,
+      "sha256": "b08e899c81f931b6e05581f74eea5fc4ef2bc2bab2fc66d1180b8a276660defa"
+    },
+    {
+      "path": "work/reading.md",
+      "bytes": 427430,
+      "sha256": "939ace661c60f3d402af16ef65bb7d26e1e45f2fc998ccd0602074815465c789"
+    }
+  ]
+}
