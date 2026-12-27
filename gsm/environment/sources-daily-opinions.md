@@ -57,20 +57,54 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-26 11:21:58（北京时间）
+采集时间：2026-12-27 10:51:06（北京时间）
 
 ### 讨论 1
 
-1. **发言者 1**：Ricord's Rock Iguana \(Cyclura ricordii\)  
-     
-   Hispaniola is the only island on Earth with two rock iguana species, and Ricord's rock iguana shares it with the rhinoceros iguana, the only place two rock iguanas coexist.  
-     
-   Population: About 3,000-4,000 mature individuals \(IUCN\)  
-     
-   Photo: Yolanda M. Leon, CC BY 3.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**：Researchers documented synthetic microplastics inside freshly laid olive ridley sea turtle \(Lepidochelys olivacea\) eggs collected directly from nesting females on the Pacific coast of Panama, providing the first direct evidence of pre-oviposition plastic transfer into sea turtle eggs.  
+   \[链接隐去\]
 
 ### 讨论 2
+
+1. **发言者 1**：Pig-nosed Turtle \(Carettochelys insculpta\)  
+     
+   The pig-nosed turtle is the only freshwater turtle with true flippers like a sea turtle, and it breathes through a fleshy pig-like snout that it pokes above the surface like a snorkel.  
+     
+   Population: About 3,000 individuals in Australia \(Australian government estimate; total including New Guinea not conclusively known\)  
+     
+   Photo: Bjoertvedt, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 3
+
+1. **发言者 1**：I know it's not festive but we went to the zoo for Christmas and I saw this wonderfully flat lil gecko and I have to share 😄  
+   \[图片或视频省略，未读取画面\]
+
+2. **发言者 2**（回复第 1 条）：发言者 1 it's pretty awesome I'd say 😁 I sometimes have my small balcony skinks rest on the outside of my kitchen window 🥲
+
+3. **发言者 3**（回复第 1 条）：发言者 1 Cute.
+
+4. **发言者 4**（回复第 1 条）：发言者 1 Geckos are amazing. I want a tattoo of one.
+
+5. **发言者 1**（回复第 4 条）：发言者 4 this one is modeling 😄
+
+6. **发言者 4**（回复第 5 条）：发言者 1 Do you think it would mind being made up to look like Lygodactylus williamsi?
+
+### 讨论 4
+
+1. **发言者 1**：A very tolerant 4 cm. gecko.  
+   For scale, background is a roll of paper towel.  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 5
+
+1. **发言者 1**：Spotted Turtle checking out his new piece of driftwood  
+     
+   This new addition was just added to his tank, it’s a nice stumpy piece of driftwood that will help break up the sight line in this section while giving him something to navigate around and hang onto for breathing. The top just barely emerges from the water with a slanted surface and he has already climbed up on top to look around.
+
+2. **发言者 2**（回复第 1 条）：Aww big jump\! 🥹
+
+### 讨论 6
 
 1. **发言者 1**：Satanic Leaf-tailed Gecko \(Uroplatus phantasticus\)  
      
@@ -81,50 +115,7 @@ node gsm/tools/engine/collect-gecko-opinions.js
    Photo: Thomas Fuhrmann, CC BY-SA 4.0, via Wikimedia Commons  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 3
-
-1. **发言者 1**：Researchers documented synthetic microplastics inside freshly laid olive ridley sea turtle \(Lepidochelys olivacea\) eggs collected directly from nesting females on the Pacific coast of Panama, providing the first direct evidence of pre-oviposition plastic transfer into sea turtle eggs.  
-   \[链接隐去\]
-
-2. **发言者 2**（回复第 1 条）：Luttons massivement contre la pollution plastique de nos mers et océans \!  
-   发言者 1
-
-### 讨论 4
-
-1. **发言者 1**：News: 🦎🐉 A real-life dragon\! Scientists found a spiky, yellow lizard in Thailand's mountains and named it after Syrax, the dragon from House of the Dragon. Found nowhere else on Earth, they share the forest with tigers. 🧐💚 \[某参与者\] Boycott4Wildlife NewSpecies  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 5
-
-1. **发言者 1**：Green Iguana / Iguana Iguana  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 6
-
-1. **发言者 1**：Earless Monitor Lizard \(Lanthanotus borneensis\)  
-     
-   Unusually for a lizard, the earless monitor can swallow prey while completely submerged underwater, it drains the water out through its nostrils, much like a turtle does.  
-     
-   Population: About 150 individuals reported in total since its discovery in 1877 \(to 2014\)  
-     
-   Photo: Chien C. Lee, CC BY-SA 4.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
-
 ### 讨论 7
-
-1. **发言者 1**：new gecko release. faster reconnection, mobile presence status, encrypted backups, UI improvements and more\! \[链接隐去\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 holy shit I need this
-
-3. **发言者 1**（回复第 2 条）：发言者 2 mac and ios builds are both on testflight currently. i should probably release a standalone mac build but i need to add autoupdates first
-
-### 讨论 8
-
-1. **发言者 1**：A very tolerant 4 cm. gecko.  
-   For scale, background is a roll of paper towel.  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 9
 
 1. **发言者 1**：Turquoise Dwarf Gecko \(Lygodactylus williamsi\)  
      
@@ -135,13 +126,46 @@ node gsm/tools/engine/collect-gecko-opinions.js
    Photo: Esther Böck; AnimalBase.info, CC BY-SA 3.0, via Wikimedia Commons  
    \[图片或视频省略，未读取画面\]
 
+### 讨论 8
+
+1. **发言者 1**：GeckOmatic is the 6502 system I always dreamed of: a LiteX-based SoC on an FPGA, running my port of GeckOS, the multitasking OS by the amazing \[某参与者\]  
+   It has Gbit Ethernet, Xosera-based DVI graphics, 8 MB of SDRAM and an MMU.  
+   In the video it boots from flash, then runs the Boing demo while I edit a file over telnet. Yes, that's multitasking on a 6502\!  
+   A lot of the hard work was done by Claude Code.  
+   \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 9
+
+1. **发言者 1**：Bolson Tortoise \(Gopherus flavomarginatus\)  
+     
+   North America's largest tortoise spends more than 95 percent of its life in one burrow about 2.5 metres deep and 10 metres long, and defends that single burrow by blocking the entrance with its own body.  
+     
+   Population: Fewer than 2,500 adults in the wild  
+     
+   Photo: US Fish and Wildlife Service, public domain  
+   \[图片或视频省略，未读取画面\]
+
 ### 讨论 10
 
-1. **发言者 1**：A pocket of humidity, precisely where it is needed. 💧  
-   The 发言者 1 BIOTIC Humid Hide creates a localised humid microclimate when prepared with damp moss or another suitable moisture-retaining medium, offering reptiles a secure retreat and supporting their natural shedding process.  
-   🏡 A secure hiding space.  
-   💧 Localised humidity.  
-   ✨ Easy access for maintenance and cleaning.  
-   MORE: \[链接隐去\]
+1. **发言者 1**：Ricord's Rock Iguana \(Cyclura ricordii\)  
+     
+   Hispaniola is the only island on Earth with two rock iguana species, and Ricord's rock iguana shares it with the rhinoceros iguana, the only place two rock iguanas coexist.  
+     
+   Population: About 3,000-4,000 mature individuals \(IUCN\)  
+     
+   Photo: Yolanda M. Leon, CC BY 3.0, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 11
+
+1. **发言者 1**：Chinese Crocodile Lizard \(Shinisaurus crocodilurus\)  
+     
+   This endangered lizard is nicknamed the lizard of great sleepiness because when temperatures drop it slips into brumation and sleeps for months, and it is the last surviving species of a family that dates back more than 100 million years.  
+     
+   Population: About 1,000 individuals remaining in the wild  
+     
+   Photo: TimVickers, public domain, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
