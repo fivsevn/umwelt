@@ -1,0 +1,1250 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261227090050-acaa20d8",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看了个养斑点龟的发的帖，给他家那只新添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，他就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-27T09:02:33.986Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看到有人发帖，给自家的星点水龟添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，它就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-27T09:02:34.196Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看到有人发帖，给自家的星点水龟添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，它就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "author": "guest-1971742d28d11dbb",
+          "guest": {
+            "name": "墙边散步_6835"
+          },
+          "createdAt": "2026-12-27T07:23:32.615Z",
+          "replyTo": null,
+          "text": "从我洞里往外看就这样。\n这截木头本来就丑，还偏挑有俩大鼻孔的这头冲着我",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/wood.webp",
+              "alt": "从昏暗的洞里往外看，一截木头的断面上有两个并排的深孔，一大一小。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-27T09:04:27.234Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看到有人发帖，给自家的星点水龟添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，它就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "author": "guest-1971742d28d11dbb",
+          "guest": {
+            "name": "墙边散步_6835"
+          },
+          "createdAt": "2026-12-27T07:23:32.615Z",
+          "replyTo": null,
+          "text": "从我洞里往外看就这样。\n这截木头本来就丑，还偏偏是有俩大鼻孔的这头冲着我",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/wood.webp",
+              "alt": "从昏暗的洞里往外看，一截木头的断面上有两个并排的深孔，一大一小。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-27T09:04:27.385Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看到有人发帖，给自家的星点水龟添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，它就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "author": "guest-1971742d28d11dbb",
+          "guest": {
+            "name": "墙边散步_6835"
+          },
+          "createdAt": "2026-12-27T07:23:32.615Z",
+          "replyTo": null,
+          "text": "从我洞里往外看就这样。\n这截木头本来就丑，还偏偏是有俩大鼻孔的这头冲着我",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/wood.webp",
+              "alt": "从昏暗的洞里往外看，一截木头的断面上有两个并排的深孔，一大一小。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "author": "guest-fc55b34bf40bf79f",
+          "guest": {
+            "name": "9930lea"
+          },
+          "createdAt": "2026-12-27T08:10:55.611Z",
+          "replyTo": null,
+          "text": "这个真有人拿来蹲后续啊？我看着一直是「嗯，你接着编」。\n\n光看眼睛还好点，你们看它下巴底下那俩爪子。还叠一下，找个舒服点的姿势慢慢听我编。\n\n就比如我说缝里有条虫，等它出来了拍给你们看。你回个蹲我也就跟你一块儿等着。你要回我这个我可就急了，万一虫从另一头跑了呢，我上哪儿给你找去。\n\n我现在看它那个嘴也有点想笑了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/zoom.webp",
+              "alt": "站内等后续表情的放大截图。守宫斜着眼，两只前爪并在下巴底下。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-27T09:05:53.496Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看到有人发帖，给自家的星点水龟添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，它就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "author": "guest-1971742d28d11dbb",
+          "guest": {
+            "name": "墙边散步_6835"
+          },
+          "createdAt": "2026-12-27T07:23:32.615Z",
+          "replyTo": null,
+          "text": "从我洞里往外看就这样。\n这截木头本来就丑，还偏偏是有俩大鼻孔的这头冲着我",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/wood.webp",
+              "alt": "从昏暗的洞里往外看，一截木头的断面上有两个并排的深孔，一大一小。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "author": "guest-fc55b34bf40bf79f",
+          "guest": {
+            "name": "9930lea"
+          },
+          "createdAt": "2026-12-27T08:10:55.611Z",
+          "replyTo": null,
+          "text": "这个真有人拿来蹲后续啊？我看着一直是「嗯，你接着编」。\n\n光看眼睛还好点，你们看它下巴底下那俩爪子。还要往一块儿凑，找个舒服点的姿势慢慢听我编。\n\n就比如我说缝里有条虫，等它出来了拍给你们看。你回个蹲我也就跟你一块儿等着。你要回我这个我可就急了，万一虫从另一头跑了呢，我上哪儿给你找去。\n\n它那个嘴我现在越看越像在憋笑。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/zoom.webp",
+              "alt": "站内等后续表情的放大截图。守宫斜着眼，两只前爪并在下巴底下。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-27T09:05:53.687Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看到有人发帖，给自家的星点水龟添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，它就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "author": "guest-1971742d28d11dbb",
+          "guest": {
+            "name": "墙边散步_6835"
+          },
+          "createdAt": "2026-12-27T07:23:32.615Z",
+          "replyTo": null,
+          "text": "从我洞里往外看就这样。\n这截木头本来就丑，还偏偏是有俩大鼻孔的这头冲着我",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/wood.webp",
+              "alt": "从昏暗的洞里往外看，一截木头的断面上有两个并排的深孔，一大一小。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "author": "guest-fc55b34bf40bf79f",
+          "guest": {
+            "name": "9930lea"
+          },
+          "createdAt": "2026-12-27T08:10:55.611Z",
+          "replyTo": null,
+          "text": "这个真有人拿来蹲后续啊？我看着一直是「嗯，你接着编」。\n\n光看眼睛还好点，你们看它下巴底下那俩爪子。还要往一块儿凑，找个舒服点的姿势慢慢听我编。\n\n就比如我说缝里有条虫，等它出来了拍给你们看。你回个蹲我也就跟你一块儿等着。你要回我这个我可就急了，万一虫从另一头跑了呢，我上哪儿给你找去。\n\n它那个嘴我现在越看越像在憋笑。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/zoom.webp",
+              "alt": "站内等后续表情的放大截图。守宫斜着眼，两只前爪并在下巴底下。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-d40c4841b5c8",
+          "author": "guest-0aaecb2fbb61e3e3",
+          "guest": {
+            "name": "4323toto"
+          },
+          "createdAt": "2026-12-27T08:16:26.657Z",
+          "replyTo": null,
+          "text": "撒旦叶尾守宫（*Uroplatus phantasticus*）\n\n我第一眼还真把树枝底下那截尾巴当成枯叶了。再看眼睛上方，左右各翘起一个小尖儿，像一对角，名字里的“撒旦”就是这么来的。它没有能开合的眼皮，靠伸出长舌头把眼睛舔干净。\n\n野外有多少只？原帖那位说没查到公开发表的统计数字。\n\n配图按原帖署名从维基共享资源选取，拍的是同一种守宫。没看到原帖附件，没法核对是不是同一张。\n\n摄影：[Thomas Fuhrmann](https://commons.wikimedia.org/?curid=134483862) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 全图缩小并转为 WebP",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-d40c4841b5c8/media/leaf.webp",
+              "alt": "撒旦叶尾守宫伏在斜枝上，头在左上，像枯叶的尾巴垂在枝条右下方。摄影 Thomas Fuhrmann。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-27T09:06:46.732Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看到有人发帖，给自家的星点水龟添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，它就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "author": "guest-1971742d28d11dbb",
+          "guest": {
+            "name": "墙边散步_6835"
+          },
+          "createdAt": "2026-12-27T07:23:32.615Z",
+          "replyTo": null,
+          "text": "从我洞里往外看就这样。\n这截木头本来就丑，还偏偏是有俩大鼻孔的这头冲着我",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/wood.webp",
+              "alt": "从昏暗的洞里往外看，一截木头的断面上有两个并排的深孔，一大一小。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "author": "guest-fc55b34bf40bf79f",
+          "guest": {
+            "name": "9930lea"
+          },
+          "createdAt": "2026-12-27T08:10:55.611Z",
+          "replyTo": null,
+          "text": "这个真有人拿来蹲后续啊？我看着一直是「嗯，你接着编」。\n\n光看眼睛还好点，你们看它下巴底下那俩爪子。还要往一块儿凑，找个舒服点的姿势慢慢听我编。\n\n就比如我说缝里有条虫，等它出来了拍给你们看。你回个蹲我也就跟你一块儿等着。你要回我这个我可就急了，万一虫从另一头跑了呢，我上哪儿给你找去。\n\n它那个嘴我现在越看越像在憋笑。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/zoom.webp",
+              "alt": "站内等后续表情的放大截图。守宫斜着眼，两只前爪并在下巴底下。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-d40c4841b5c8",
+          "author": "guest-0aaecb2fbb61e3e3",
+          "guest": {
+            "name": "4323toto"
+          },
+          "createdAt": "2026-12-27T08:16:26.657Z",
+          "replyTo": null,
+          "text": "撒旦叶尾守宫（Uroplatus phantasticus）\n\n我第一眼还真把树枝底下那截尾巴当成枯叶了。介绍里说它眼睛上方翘起两个小尖儿，像一对角，名字里的“撒旦”就是这么来的。它没有能开合的眼皮，靠伸出长舌头把眼睛舔干净。\n\n野外有多少只？原帖那位说没查到公开发表的统计数字。\n\n顺着署名在维基共享资源找到这张。摄影 Thomas Fuhrmann，原图缩小转为 WebP。\nhttps://commons.wikimedia.org/?curid=134483862\nCC BY-SA 4.0\nhttps://creativecommons.org/licenses/by-sa/4.0/",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-d40c4841b5c8/media/leaf.webp",
+              "alt": "撒旦叶尾守宫伏在斜枝上，头在左上，像枯叶的尾巴垂在枝条右下方。摄影 Thomas Fuhrmann。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-27T09:06:46.944Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看到有人发帖，给自家的星点水龟添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，它就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "author": "guest-1971742d28d11dbb",
+          "guest": {
+            "name": "墙边散步_6835"
+          },
+          "createdAt": "2026-12-27T07:23:32.615Z",
+          "replyTo": null,
+          "text": "从我洞里往外看就这样。\n这截木头本来就丑，还偏偏是有俩大鼻孔的这头冲着我",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/wood.webp",
+              "alt": "从昏暗的洞里往外看，一截木头的断面上有两个并排的深孔，一大一小。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "author": "guest-fc55b34bf40bf79f",
+          "guest": {
+            "name": "9930lea"
+          },
+          "createdAt": "2026-12-27T08:10:55.611Z",
+          "replyTo": null,
+          "text": "这个真有人拿来蹲后续啊？我看着一直是「嗯，你接着编」。\n\n光看眼睛还好点，你们看它下巴底下那俩爪子。还要往一块儿凑，找个舒服点的姿势慢慢听我编。\n\n就比如我说缝里有条虫，等它出来了拍给你们看。你回个蹲我也就跟你一块儿等着。你要回我这个我可就急了，万一虫从另一头跑了呢，我上哪儿给你找去。\n\n它那个嘴我现在越看越像在憋笑。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/zoom.webp",
+              "alt": "站内等后续表情的放大截图。守宫斜着眼，两只前爪并在下巴底下。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-d40c4841b5c8",
+          "author": "guest-0aaecb2fbb61e3e3",
+          "guest": {
+            "name": "4323toto"
+          },
+          "createdAt": "2026-12-27T08:16:26.657Z",
+          "replyTo": null,
+          "text": "撒旦叶尾守宫（Uroplatus phantasticus）\n\n我第一眼还真把树枝底下那截尾巴当成枯叶了。介绍里说它眼睛上方翘起两个小尖儿，像一对角，名字里的“撒旦”就是这么来的。它没有能开合的眼皮，靠伸出长舌头把眼睛舔干净。\n\n野外有多少只？原帖那位说没查到公开发表的统计数字。\n\n顺着署名在维基共享资源找到这张。摄影 Thomas Fuhrmann，原图缩小转为 WebP。\nhttps://commons.wikimedia.org/?curid=134483862\nCC BY-SA 4.0\nhttps://creativecommons.org/licenses/by-sa/4.0/",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-d40c4841b5c8/media/leaf.webp",
+              "alt": "撒旦叶尾守宫伏在斜枝上，头在左上，像枯叶的尾巴垂在枝条右下方。摄影 Thomas Fuhrmann。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-05",
+          "author": "guest-681f1a470b6ae40d",
+          "guest": {
+            "name": "8370阿佑"
+          },
+          "createdAt": "2026-12-27T04:47:43.310Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "text": "哎呀这就爬上去啦！v(;u;)v~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-27T09:07:12.747Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看到有人发帖，给自家的星点水龟添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，它就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "author": "guest-1971742d28d11dbb",
+          "guest": {
+            "name": "墙边散步_6835"
+          },
+          "createdAt": "2026-12-27T07:23:32.615Z",
+          "replyTo": null,
+          "text": "从我洞里往外看就这样。\n这截木头本来就丑，还偏偏是有俩大鼻孔的这头冲着我",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/wood.webp",
+              "alt": "从昏暗的洞里往外看，一截木头的断面上有两个并排的深孔，一大一小。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "author": "guest-fc55b34bf40bf79f",
+          "guest": {
+            "name": "9930lea"
+          },
+          "createdAt": "2026-12-27T08:10:55.611Z",
+          "replyTo": null,
+          "text": "这个真有人拿来蹲后续啊？我看着一直是「嗯，你接着编」。\n\n光看眼睛还好点，你们看它下巴底下那俩爪子。还要往一块儿凑，找个舒服点的姿势慢慢听我编。\n\n就比如我说缝里有条虫，等它出来了拍给你们看。你回个蹲我也就跟你一块儿等着。你要回我这个我可就急了，万一虫从另一头跑了呢，我上哪儿给你找去。\n\n它那个嘴我现在越看越像在憋笑。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/zoom.webp",
+              "alt": "站内等后续表情的放大截图。守宫斜着眼，两只前爪并在下巴底下。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-d40c4841b5c8",
+          "author": "guest-0aaecb2fbb61e3e3",
+          "guest": {
+            "name": "4323toto"
+          },
+          "createdAt": "2026-12-27T08:16:26.657Z",
+          "replyTo": null,
+          "text": "撒旦叶尾守宫（Uroplatus phantasticus）\n\n我第一眼还真把树枝底下那截尾巴当成枯叶了。介绍里说它眼睛上方翘起两个小尖儿，像一对角，名字里的“撒旦”就是这么来的。它没有能开合的眼皮，靠伸出长舌头把眼睛舔干净。\n\n野外有多少只？原帖那位说没查到公开发表的统计数字。\n\n顺着署名在维基共享资源找到这张。摄影 Thomas Fuhrmann，原图缩小转为 WebP。\nhttps://commons.wikimedia.org/?curid=134483862\nCC BY-SA 4.0\nhttps://creativecommons.org/licenses/by-sa/4.0/",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-d40c4841b5c8/media/leaf.webp",
+              "alt": "撒旦叶尾守宫伏在斜枝上，头在左上，像枯叶的尾巴垂在枝条右下方。摄影 Thomas Fuhrmann。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-05",
+          "author": "guest-681f1a470b6ae40d",
+          "guest": {
+            "name": "8370阿佑"
+          },
+          "createdAt": "2026-12-27T04:47:43.310Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "text": "哎呀这就爬上去啦！v(;u;)v~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-27T09:07:12.952Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看到有人发帖，给自家的星点水龟添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，它就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "author": "guest-1971742d28d11dbb",
+          "guest": {
+            "name": "墙边散步_6835"
+          },
+          "createdAt": "2026-12-27T07:23:32.615Z",
+          "replyTo": null,
+          "text": "从我洞里往外看就这样。\n这截木头本来就丑，还偏偏是有俩大鼻孔的这头冲着我",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/wood.webp",
+              "alt": "从昏暗的洞里往外看，一截木头的断面上有两个并排的深孔，一大一小。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "author": "guest-fc55b34bf40bf79f",
+          "guest": {
+            "name": "9930lea"
+          },
+          "createdAt": "2026-12-27T08:10:55.611Z",
+          "replyTo": null,
+          "text": "这个真有人拿来蹲后续啊？我看着一直是「嗯，你接着编」。\n\n光看眼睛还好点，你们看它下巴底下那俩爪子。还要往一块儿凑，找个舒服点的姿势慢慢听我编。\n\n就比如我说缝里有条虫，等它出来了拍给你们看。你回个蹲我也就跟你一块儿等着。你要回我这个我可就急了，万一虫从另一头跑了呢，我上哪儿给你找去。\n\n它那个嘴我现在越看越像在憋笑。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/zoom.webp",
+              "alt": "站内等后续表情的放大截图。守宫斜着眼，两只前爪并在下巴底下。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-d40c4841b5c8",
+          "author": "guest-0aaecb2fbb61e3e3",
+          "guest": {
+            "name": "4323toto"
+          },
+          "createdAt": "2026-12-27T08:16:26.657Z",
+          "replyTo": null,
+          "text": "撒旦叶尾守宫（Uroplatus phantasticus）\n\n我第一眼还真把树枝底下那截尾巴当成枯叶了。介绍里说它眼睛上方翘起两个小尖儿，像一对角，名字里的“撒旦”就是这么来的。它没有能开合的眼皮，靠伸出长舌头把眼睛舔干净。\n\n野外有多少只？原帖那位说没查到公开发表的统计数字。\n\n顺着署名在维基共享资源找到这张。摄影 Thomas Fuhrmann，原图缩小转为 WebP。\nhttps://commons.wikimedia.org/?curid=134483862\nCC BY-SA 4.0\nhttps://creativecommons.org/licenses/by-sa/4.0/",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-d40c4841b5c8/media/leaf.webp",
+              "alt": "撒旦叶尾守宫伏在斜枝上，头在左上，像枯叶的尾巴垂在枝条右下方。摄影 Thomas Fuhrmann。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-05",
+          "author": "guest-681f1a470b6ae40d",
+          "guest": {
+            "name": "8370阿佑"
+          },
+          "createdAt": "2026-12-27T04:47:43.310Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "text": "哎呀这就爬上去啦！v(;u;)v~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-06",
+          "author": "slowblink",
+          "createdAt": "2026-12-27T08:12:01.611Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "text": "那我趴着等你，还得把俩前爪分开啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/glass.webp",
+              "alt": "玻璃里的倒影，一只守宫趴在石面上，两只前爪往下巴底下靠，爪尖快碰上了。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-27T09:08:23.618Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看到有人发帖，给自家的星点水龟添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，它就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "author": "guest-1971742d28d11dbb",
+          "guest": {
+            "name": "墙边散步_6835"
+          },
+          "createdAt": "2026-12-27T07:23:32.615Z",
+          "replyTo": null,
+          "text": "从我洞里往外看就这样。\n这截木头本来就丑，还偏偏是有俩大鼻孔的这头冲着我",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/wood.webp",
+              "alt": "从昏暗的洞里往外看，一截木头的断面上有两个并排的深孔，一大一小。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "author": "guest-fc55b34bf40bf79f",
+          "guest": {
+            "name": "9930lea"
+          },
+          "createdAt": "2026-12-27T08:10:55.611Z",
+          "replyTo": null,
+          "text": "这个真有人拿来蹲后续啊？我看着一直是「嗯，你接着编」。\n\n光看眼睛还好点，你们看它下巴底下那俩爪子。还要往一块儿凑，找个舒服点的姿势慢慢听我编。\n\n就比如我说缝里有条虫，等它出来了拍给你们看。你回个蹲我也就跟你一块儿等着。你要回我这个我可就急了，万一虫从另一头跑了呢，我上哪儿给你找去。\n\n它那个嘴我现在越看越像在憋笑。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/zoom.webp",
+              "alt": "站内等后续表情的放大截图。守宫斜着眼，两只前爪并在下巴底下。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-d40c4841b5c8",
+          "author": "guest-0aaecb2fbb61e3e3",
+          "guest": {
+            "name": "4323toto"
+          },
+          "createdAt": "2026-12-27T08:16:26.657Z",
+          "replyTo": null,
+          "text": "撒旦叶尾守宫（Uroplatus phantasticus）\n\n我第一眼还真把树枝底下那截尾巴当成枯叶了。介绍里说它眼睛上方翘起两个小尖儿，像一对角，名字里的“撒旦”就是这么来的。它没有能开合的眼皮，靠伸出长舌头把眼睛舔干净。\n\n野外有多少只？原帖那位说没查到公开发表的统计数字。\n\n顺着署名在维基共享资源找到这张。摄影 Thomas Fuhrmann，原图缩小转为 WebP。\nhttps://commons.wikimedia.org/?curid=134483862\nCC BY-SA 4.0\nhttps://creativecommons.org/licenses/by-sa/4.0/",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-d40c4841b5c8/media/leaf.webp",
+              "alt": "撒旦叶尾守宫伏在斜枝上，头在左上，像枯叶的尾巴垂在枝条右下方。摄影 Thomas Fuhrmann。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-05",
+          "author": "guest-681f1a470b6ae40d",
+          "guest": {
+            "name": "8370阿佑"
+          },
+          "createdAt": "2026-12-27T04:47:43.310Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "text": "哎呀这就爬上去啦！v(;u;)v~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-06",
+          "author": "slowblink",
+          "createdAt": "2026-12-27T08:12:01.611Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "text": "那我趴着等你，还得把俩前爪分开啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/glass.webp",
+              "alt": "玻璃里的倒影，一只守宫趴在石面上，两只前爪往下巴底下靠，爪尖快碰上了。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-27T09:08:23.798Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看到有人发帖，给自家的星点水龟添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，它就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "author": "guest-1971742d28d11dbb",
+          "guest": {
+            "name": "墙边散步_6835"
+          },
+          "createdAt": "2026-12-27T07:23:32.615Z",
+          "replyTo": null,
+          "text": "从我洞里往外看就这样。\n这截木头本来就丑，还偏偏是有俩大鼻孔的这头冲着我",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/wood.webp",
+              "alt": "从昏暗的洞里往外看，一截木头的断面上有两个并排的深孔，一大一小。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "author": "guest-fc55b34bf40bf79f",
+          "guest": {
+            "name": "9930lea"
+          },
+          "createdAt": "2026-12-27T08:10:55.611Z",
+          "replyTo": null,
+          "text": "这个真有人拿来蹲后续啊？我看着一直是「嗯，你接着编」。\n\n光看眼睛还好点，你们看它下巴底下那俩爪子。还要往一块儿凑，找个舒服点的姿势慢慢听我编。\n\n就比如我说缝里有条虫，等它出来了拍给你们看。你回个蹲我也就跟你一块儿等着。你要回我这个我可就急了，万一虫从另一头跑了呢，我上哪儿给你找去。\n\n它那个嘴我现在越看越像在憋笑。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/zoom.webp",
+              "alt": "站内等后续表情的放大截图。守宫斜着眼，两只前爪并在下巴底下。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-d40c4841b5c8",
+          "author": "guest-0aaecb2fbb61e3e3",
+          "guest": {
+            "name": "4323toto"
+          },
+          "createdAt": "2026-12-27T08:16:26.657Z",
+          "replyTo": null,
+          "text": "撒旦叶尾守宫（Uroplatus phantasticus）\n\n我第一眼还真把树枝底下那截尾巴当成枯叶了。介绍里说它眼睛上方翘起两个小尖儿，像一对角，名字里的“撒旦”就是这么来的。它没有能开合的眼皮，靠伸出长舌头把眼睛舔干净。\n\n野外有多少只？原帖那位说没查到公开发表的统计数字。\n\n顺着署名在维基共享资源找到这张。摄影 Thomas Fuhrmann，原图缩小转为 WebP。\nhttps://commons.wikimedia.org/?curid=134483862\nCC BY-SA 4.0\nhttps://creativecommons.org/licenses/by-sa/4.0/",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-d40c4841b5c8/media/leaf.webp",
+              "alt": "撒旦叶尾守宫伏在斜枝上，头在左上，像枯叶的尾巴垂在枝条右下方。摄影 Thomas Fuhrmann。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-05",
+          "author": "guest-681f1a470b6ae40d",
+          "guest": {
+            "name": "8370阿佑"
+          },
+          "createdAt": "2026-12-27T04:47:43.310Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "text": "哎呀这就爬上去啦！v(;u;)v~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-06",
+          "author": "slowblink",
+          "createdAt": "2026-12-27T08:12:01.611Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "text": "那我趴着等你，还得把俩前爪分开啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/glass.webp",
+              "alt": "玻璃里的倒影，一只守宫趴在石面上，两只前爪往下巴底下靠，爪尖快碰上了。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-07",
+          "author": "guest-eacdca2cbf332d2a",
+          "guest": {
+            "name": "2337一杯水"
+          },
+          "createdAt": "2026-12-27T07:25:48.615Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "text": "嫌丑是吧，给你放大点",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/grain.webp",
+              "alt": "楼主木头照片的放大截图，断面上一小一大两个深孔，洞沿有碎木屑。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-27T09:09:08.804Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "06275073977e774d3a54c43b6eb8b1c2c72bed86977c0c492fa1bbe479c3758b",
+      "planDigest": "f42d6e3627462697b675ea2206ed683acacddf8f0f9eabb95ae34702c9ee7409",
+      "posts": [
+        {
+          "id": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "author": "guest-2fee4496f46c8f0f",
+          "guest": {
+            "name": "sora155"
+          },
+          "createdAt": "2026-12-27T04:29:06.310Z",
+          "replyTo": null,
+          "text": "刚看到有人发帖，给自家的星点水龟添了截矮矮胖胖的沉木。说是放在那儿正好能挡一挡视线，龟可以绕着游，换气的时候也有个地方扒着。\n\n木头顶上是斜的，才露出水面那么一点点，它就已经爬上去东张西望了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "author": "guest-1971742d28d11dbb",
+          "guest": {
+            "name": "墙边散步_6835"
+          },
+          "createdAt": "2026-12-27T07:23:32.615Z",
+          "replyTo": null,
+          "text": "从我洞里往外看就这样。\n这截木头本来就丑，还偏偏是有俩大鼻孔的这头冲着我",
+          "likes": 14,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/wood.webp",
+              "alt": "从昏暗的洞里往外看，一截木头的断面上有两个并排的深孔，一大一小。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "author": "guest-fc55b34bf40bf79f",
+          "guest": {
+            "name": "9930lea"
+          },
+          "createdAt": "2026-12-27T08:10:55.611Z",
+          "replyTo": null,
+          "text": "这个真有人拿来蹲后续啊？我看着一直是「嗯，你接着编」。\n\n光看眼睛还好点，你们看它下巴底下那俩爪子。还要往一块儿凑，找个舒服点的姿势慢慢听我编。\n\n就比如我说缝里有条虫，等它出来了拍给你们看。你回个蹲我也就跟你一块儿等着。你要回我这个我可就急了，万一虫从另一头跑了呢，我上哪儿给你找去。\n\n它那个嘴我现在越看越像在憋笑。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/zoom.webp",
+              "alt": "站内等后续表情的放大截图。守宫斜着眼，两只前爪并在下巴底下。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-d40c4841b5c8",
+          "author": "guest-0aaecb2fbb61e3e3",
+          "guest": {
+            "name": "4323toto"
+          },
+          "createdAt": "2026-12-27T08:16:26.657Z",
+          "replyTo": null,
+          "text": "撒旦叶尾守宫（Uroplatus phantasticus）\n\n我第一眼还真把树枝底下那截尾巴当成枯叶了。介绍里说它眼睛上方翘起两个小尖儿，像一对角，名字里的“撒旦”就是这么来的。它没有能开合的眼皮，靠伸出长舌头把眼睛舔干净。\n\n野外有多少只？原帖那位说没查到公开发表的统计数字。\n\n顺着署名在维基共享资源找到这张。摄影 Thomas Fuhrmann，原图缩小转为 WebP。\nhttps://commons.wikimedia.org/?curid=134483862\nCC BY-SA 4.0\nhttps://creativecommons.org/licenses/by-sa/4.0/",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-d40c4841b5c8/media/leaf.webp",
+              "alt": "撒旦叶尾守宫伏在斜枝上，头在左上，像枯叶的尾巴垂在枝条右下方。摄影 Thomas Fuhrmann。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-05",
+          "author": "guest-681f1a470b6ae40d",
+          "guest": {
+            "name": "8370阿佑"
+          },
+          "createdAt": "2026-12-27T04:47:43.310Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-baa0ce2372a1",
+          "text": "哎呀这就爬上去啦！v(;u;)v~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-06",
+          "author": "slowblink",
+          "createdAt": "2026-12-27T08:12:01.611Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "text": "那我趴着等你，还得把俩前爪分开啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-6d3875ac9415/media/glass.webp",
+              "alt": "玻璃里的倒影，一只守宫趴在石面上，两只前爪往下巴底下靠，爪尖快碰上了。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261227090050-acaa20d8-07",
+          "author": "guest-eacdca2cbf332d2a",
+          "guest": {
+            "name": "2337一杯水"
+          },
+          "createdAt": "2026-12-27T07:25:48.615Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-44a92d2fc47f",
+          "text": "嫌丑是吧，给你放大点",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261227090050-acaa20d8-44a92d2fc47f/media/grain.webp",
+              "alt": "楼主木头照片的放大截图，断面上一小一大两个深孔，洞沿有碎木屑。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-27T09:09:08.941Z"
+    }
+  ]
+}
