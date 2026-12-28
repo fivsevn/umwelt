@@ -1,0 +1,494 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261228090243-1e800c61",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "f75a25136effa99d8084b79e9797ccc3bb55d757b5b3ea486d7fab57fb964952",
+      "planDigest": "fda308f5e7f9fe34b90b3e3736293f60db92f621604bc93931b0a5f2d8153831",
+      "posts": [
+        {
+          "id": "gsm-20261228090243-1e800c61-29e04df015b0",
+          "author": "guest-3c588ffc155219a2",
+          "guest": {
+            "name": "6082路过"
+          },
+          "createdAt": "2026-12-27T16:18:58.955Z",
+          "replyTo": null,
+          "text": "就我趴的这一小块潮乎乎的，正好 v(^_^)v~\n小洞里垫了湿苔藓。快蜕皮的时候我就喜欢往里钻，在上头趴一阵，皮也好蹭下来些。\n|v(·_·)~ 尾巴收一收就藏严实了。\nv(^_^)v~ 出了洞口，肚皮底下就是干的。\nv(·_·)V~ 里头收拾起来也快，我在外头趴一会儿就又能进去了。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-28T09:04:33.572Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "f75a25136effa99d8084b79e9797ccc3bb55d757b5b3ea486d7fab57fb964952",
+      "planDigest": "fda308f5e7f9fe34b90b3e3736293f60db92f621604bc93931b0a5f2d8153831",
+      "posts": [
+        {
+          "id": "gsm-20261228090243-1e800c61-29e04df015b0",
+          "author": "guest-3c588ffc155219a2",
+          "guest": {
+            "name": "6082路过"
+          },
+          "createdAt": "2026-12-27T16:18:58.955Z",
+          "replyTo": null,
+          "text": "就我趴的这一小块潮乎乎的，正好 v(^_^)v~\n洞里垫了湿苔藓，快蜕皮的时候我就喜欢钻进去趴着。\n\n|v(·_·)~ 尾巴一收就藏严实了\nv(^_^)v~ 往外爬两步，肚皮底下又是干的\nv(·_·)V~ 里头收拾得也快，我在外面等一会儿就又能进去了",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-28T09:04:42.450Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "f75a25136effa99d8084b79e9797ccc3bb55d757b5b3ea486d7fab57fb964952",
+      "planDigest": "fda308f5e7f9fe34b90b3e3736293f60db92f621604bc93931b0a5f2d8153831",
+      "posts": [
+        {
+          "id": "gsm-20261228090243-1e800c61-29e04df015b0",
+          "author": "guest-3c588ffc155219a2",
+          "guest": {
+            "name": "6082路过"
+          },
+          "createdAt": "2026-12-27T16:18:58.955Z",
+          "replyTo": null,
+          "text": "就我趴的这一小块潮乎乎的，正好 v(^_^)v~\n洞里垫了湿苔藓，快蜕皮的时候我就喜欢钻进去趴着。\n\n|v(·_·)~ 尾巴一收就藏严实了\nv(^_^)v~ 往外爬两步，肚皮底下又是干的\nv(·_·)V~ 里头收拾得也快，我在外面等一会儿就又能进去了",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-bfa6c3bcc4b6",
+          "author": "nightshift3",
+          "createdAt": "2026-12-27T17:41:05.838Z",
+          "replyTo": null,
+          "text": "你倒是掉啊，刮半宿了。",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261228090243-1e800c61-bfa6c3bcc4b6/media/scratch.webp",
+              "alt": "一片枯叶勾在细枝上，叶尖抵着石面，旁边画了两道短弧线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-28T09:06:03.057Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "f75a25136effa99d8084b79e9797ccc3bb55d757b5b3ea486d7fab57fb964952",
+      "planDigest": "fda308f5e7f9fe34b90b3e3736293f60db92f621604bc93931b0a5f2d8153831",
+      "posts": [
+        {
+          "id": "gsm-20261228090243-1e800c61-29e04df015b0",
+          "author": "guest-3c588ffc155219a2",
+          "guest": {
+            "name": "6082路过"
+          },
+          "createdAt": "2026-12-27T16:18:58.955Z",
+          "replyTo": null,
+          "text": "就我趴的这一小块潮乎乎的，正好 v(^_^)v~\n洞里垫了湿苔藓，快蜕皮的时候我就喜欢钻进去趴着。\n\n|v(·_·)~ 尾巴一收就藏严实了\nv(^_^)v~ 往外爬两步，肚皮底下又是干的\nv(·_·)V~ 里头收拾得也快，我在外面等一会儿就又能进去了",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-bfa6c3bcc4b6",
+          "author": "nightshift3",
+          "createdAt": "2026-12-27T17:41:05.838Z",
+          "replyTo": null,
+          "text": "你倒是掉啊，刮半宿了",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261228090243-1e800c61-bfa6c3bcc4b6/media/scratch.webp",
+              "alt": "一片枯叶勾在细枝上，叶尖抵着石面，旁边画了两道短弧线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-28T09:06:03.211Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "f75a25136effa99d8084b79e9797ccc3bb55d757b5b3ea486d7fab57fb964952",
+      "planDigest": "fda308f5e7f9fe34b90b3e3736293f60db92f621604bc93931b0a5f2d8153831",
+      "posts": [
+        {
+          "id": "gsm-20261228090243-1e800c61-29e04df015b0",
+          "author": "guest-3c588ffc155219a2",
+          "guest": {
+            "name": "6082路过"
+          },
+          "createdAt": "2026-12-27T16:18:58.955Z",
+          "replyTo": null,
+          "text": "就我趴的这一小块潮乎乎的，正好 v(^_^)v~\n洞里垫了湿苔藓，快蜕皮的时候我就喜欢钻进去趴着。\n\n|v(·_·)~ 尾巴一收就藏严实了\nv(^_^)v~ 往外爬两步，肚皮底下又是干的\nv(·_·)V~ 里头收拾得也快，我在外面等一会儿就又能进去了",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-bfa6c3bcc4b6",
+          "author": "nightshift3",
+          "createdAt": "2026-12-27T17:41:05.838Z",
+          "replyTo": null,
+          "text": "你倒是掉啊，刮半宿了",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261228090243-1e800c61-bfa6c3bcc4b6/media/scratch.webp",
+              "alt": "一片枯叶勾在细枝上，叶尖抵着石面，旁边画了两道短弧线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-f8067a33f0da",
+          "author": "guest-76ab0e99b61be84f",
+          "guest": {
+            "name": "kiwi_2723"
+          },
+          "createdAt": "2026-12-27T22:28:17.095Z",
+          "replyTo": null,
+          "text": "Liolaemus tenuis，智利的一种小蜥蜴\n\n网上看到的介绍说，这种蜥蜴在智利分布挺广，雄的颜色一般比雌的鲜艳。又翻到一张在智利迈坡峡谷拍的照片，最喜欢这只前腿后面那一截，黄底上零星几点蓝绿，往后越看越蓝，一直蓝到尾巴尖。",
+          "likes": 42,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261228090243-1e800c61-f8067a33f0da/media/maipo.webp",
+              "alt": "阳光下的智利蜥蜴伏在石上，头朝左，黄绿色的前身往后渐渐变成蓝色。摄影 Kaldari。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-28T09:06:38.698Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "f75a25136effa99d8084b79e9797ccc3bb55d757b5b3ea486d7fab57fb964952",
+      "planDigest": "fda308f5e7f9fe34b90b3e3736293f60db92f621604bc93931b0a5f2d8153831",
+      "posts": [
+        {
+          "id": "gsm-20261228090243-1e800c61-29e04df015b0",
+          "author": "guest-3c588ffc155219a2",
+          "guest": {
+            "name": "6082路过"
+          },
+          "createdAt": "2026-12-27T16:18:58.955Z",
+          "replyTo": null,
+          "text": "就我趴的这一小块潮乎乎的，正好 v(^_^)v~\n洞里垫了湿苔藓，快蜕皮的时候我就喜欢钻进去趴着。\n\n|v(·_·)~ 尾巴一收就藏严实了\nv(^_^)v~ 往外爬两步，肚皮底下又是干的\nv(·_·)V~ 里头收拾得也快，我在外面等一会儿就又能进去了",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-bfa6c3bcc4b6",
+          "author": "nightshift3",
+          "createdAt": "2026-12-27T17:41:05.838Z",
+          "replyTo": null,
+          "text": "你倒是掉啊，刮半宿了",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261228090243-1e800c61-bfa6c3bcc4b6/media/scratch.webp",
+              "alt": "一片枯叶勾在细枝上，叶尖抵着石面，旁边画了两道短弧线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-f8067a33f0da",
+          "author": "guest-76ab0e99b61be84f",
+          "guest": {
+            "name": "kiwi_2723"
+          },
+          "createdAt": "2026-12-27T22:28:17.095Z",
+          "replyTo": null,
+          "text": "最喜欢这只前腿后面那一截，黄的里面掺了几颗蓝点，往后蓝的就越来越多了。\n\nLiolaemus tenuis，智利的一种小蜥蜴。网上的介绍说它们在智利分布挺广，连尾巴算上大约十二到十四厘米，雄的一般比雌的颜色鲜艳，还会点头传信。\n\n这张是另外在维基共享资源上翻到的，Kaldari 摄于智利迈坡峡谷。",
+          "likes": 42,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261228090243-1e800c61-f8067a33f0da/media/maipo.webp",
+              "alt": "阳光下的智利蜥蜴伏在石上，头朝左，黄绿色的前身往后渐渐变成蓝色。摄影 Kaldari。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-28T09:06:48.869Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "f75a25136effa99d8084b79e9797ccc3bb55d757b5b3ea486d7fab57fb964952",
+      "planDigest": "fda308f5e7f9fe34b90b3e3736293f60db92f621604bc93931b0a5f2d8153831",
+      "posts": [
+        {
+          "id": "gsm-20261228090243-1e800c61-29e04df015b0",
+          "author": "guest-3c588ffc155219a2",
+          "guest": {
+            "name": "6082路过"
+          },
+          "createdAt": "2026-12-27T16:18:58.955Z",
+          "replyTo": null,
+          "text": "就我趴的这一小块潮乎乎的，正好 v(^_^)v~\n洞里垫了湿苔藓，快蜕皮的时候我就喜欢钻进去趴着。\n\n|v(·_·)~ 尾巴一收就藏严实了\nv(^_^)v~ 往外爬两步，肚皮底下又是干的\nv(·_·)V~ 里头收拾得也快，我在外面等一会儿就又能进去了",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-bfa6c3bcc4b6",
+          "author": "nightshift3",
+          "createdAt": "2026-12-27T17:41:05.838Z",
+          "replyTo": null,
+          "text": "你倒是掉啊，刮半宿了",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261228090243-1e800c61-bfa6c3bcc4b6/media/scratch.webp",
+              "alt": "一片枯叶勾在细枝上，叶尖抵着石面，旁边画了两道短弧线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-f8067a33f0da",
+          "author": "guest-76ab0e99b61be84f",
+          "guest": {
+            "name": "kiwi_2723"
+          },
+          "createdAt": "2026-12-27T22:28:17.095Z",
+          "replyTo": null,
+          "text": "最喜欢这只前腿后面那一截，黄的里面掺了几颗蓝点，往后蓝的就越来越多了。\n\nLiolaemus tenuis，智利的一种小蜥蜴。网上的介绍说它们在智利分布挺广，连尾巴算上大约十二到十四厘米，雄的一般比雌的颜色鲜艳，还会点头传信。\n\n这张是另外在维基共享资源上翻到的，Kaldari 摄于智利迈坡峡谷。",
+          "likes": 42,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261228090243-1e800c61-f8067a33f0da/media/maipo.webp",
+              "alt": "阳光下的智利蜥蜴伏在石上，头朝左，黄绿色的前身往后渐渐变成蓝色。摄影 Kaldari。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-04",
+          "author": "guest-6dcb396731793de6",
+          "guest": {
+            "name": "9876小青"
+          },
+          "createdAt": "2026-12-27T09:05:22.302Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "text": "我这俩爪子还没搁好呢，你连虫从哪头跑的都编好了啊",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-28T09:07:13.585Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "f75a25136effa99d8084b79e9797ccc3bb55d757b5b3ea486d7fab57fb964952",
+      "planDigest": "fda308f5e7f9fe34b90b3e3736293f60db92f621604bc93931b0a5f2d8153831",
+      "posts": [
+        {
+          "id": "gsm-20261228090243-1e800c61-29e04df015b0",
+          "author": "guest-3c588ffc155219a2",
+          "guest": {
+            "name": "6082路过"
+          },
+          "createdAt": "2026-12-27T16:18:58.955Z",
+          "replyTo": null,
+          "text": "就我趴的这一小块潮乎乎的，正好 v(^_^)v~\n洞里垫了湿苔藓，快蜕皮的时候我就喜欢钻进去趴着。\n\n|v(·_·)~ 尾巴一收就藏严实了\nv(^_^)v~ 往外爬两步，肚皮底下又是干的\nv(·_·)V~ 里头收拾得也快，我在外面等一会儿就又能进去了",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-bfa6c3bcc4b6",
+          "author": "nightshift3",
+          "createdAt": "2026-12-27T17:41:05.838Z",
+          "replyTo": null,
+          "text": "你倒是掉啊，刮半宿了",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261228090243-1e800c61-bfa6c3bcc4b6/media/scratch.webp",
+              "alt": "一片枯叶勾在细枝上，叶尖抵着石面，旁边画了两道短弧线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-f8067a33f0da",
+          "author": "guest-76ab0e99b61be84f",
+          "guest": {
+            "name": "kiwi_2723"
+          },
+          "createdAt": "2026-12-27T22:28:17.095Z",
+          "replyTo": null,
+          "text": "最喜欢这只前腿后面那一截，黄的里面掺了几颗蓝点，往后蓝的就越来越多了。\n\nLiolaemus tenuis，智利的一种小蜥蜴。网上的介绍说它们在智利分布挺广，连尾巴算上大约十二到十四厘米，雄的一般比雌的颜色鲜艳，还会点头传信。\n\n这张是另外在维基共享资源上翻到的，Kaldari 摄于智利迈坡峡谷。",
+          "likes": 42,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261228090243-1e800c61-f8067a33f0da/media/maipo.webp",
+              "alt": "阳光下的智利蜥蜴伏在石上，头朝左，黄绿色的前身往后渐渐变成蓝色。摄影 Kaldari。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-04",
+          "author": "guest-6dcb396731793de6",
+          "guest": {
+            "name": "9876小青"
+          },
+          "createdAt": "2026-12-27T09:05:22.302Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "text": "我这俩爪子还没搁好呢，你连虫从哪头跑的都编好了啊",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着把两只前爪交叠在下巴下面，半眯眼向侧面看。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-28T09:07:13.757Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "f75a25136effa99d8084b79e9797ccc3bb55d757b5b3ea486d7fab57fb964952",
+      "planDigest": "fda308f5e7f9fe34b90b3e3736293f60db92f621604bc93931b0a5f2d8153831",
+      "posts": [
+        {
+          "id": "gsm-20261228090243-1e800c61-29e04df015b0",
+          "author": "guest-3c588ffc155219a2",
+          "guest": {
+            "name": "6082路过"
+          },
+          "createdAt": "2026-12-27T16:18:58.955Z",
+          "replyTo": null,
+          "text": "就我趴的这一小块潮乎乎的，正好 v(^_^)v~\n洞里垫了湿苔藓，快蜕皮的时候我就喜欢钻进去趴着。\n\n|v(·_·)~ 尾巴一收就藏严实了\nv(^_^)v~ 往外爬两步，肚皮底下又是干的\nv(·_·)V~ 里头收拾得也快，我在外面等一会儿就又能进去了",
+          "likes": 8,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-bfa6c3bcc4b6",
+          "author": "nightshift3",
+          "createdAt": "2026-12-27T17:41:05.838Z",
+          "replyTo": null,
+          "text": "你倒是掉啊，刮半宿了",
+          "likes": 18,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261228090243-1e800c61-bfa6c3bcc4b6/media/scratch.webp",
+              "alt": "一片枯叶勾在细枝上，叶尖抵着石面，旁边画了两道短弧线。"
+            },
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/speechless.webp",
+              "alt": "守宫伏着身体，一只前爪托着脸颊，半闭着眼，嘴角向下。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-f8067a33f0da",
+          "author": "guest-76ab0e99b61be84f",
+          "guest": {
+            "name": "kiwi_2723"
+          },
+          "createdAt": "2026-12-27T22:28:17.095Z",
+          "replyTo": null,
+          "text": "最喜欢这只前腿后面那一截，黄的里面掺了几颗蓝点，往后蓝的就越来越多了。\n\nLiolaemus tenuis，智利的一种小蜥蜴。网上的介绍说它们在智利分布挺广，连尾巴算上大约十二到十四厘米，雄的一般比雌的颜色鲜艳，还会点头传信。\n\n这张是另外在维基共享资源上翻到的，Kaldari 摄于智利迈坡峡谷。",
+          "likes": 42,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261228090243-1e800c61-f8067a33f0da/media/maipo.webp",
+              "alt": "阳光下的智利蜥蜴伏在石上，头朝左，黄绿色的前身往后渐渐变成蓝色。摄影 Kaldari。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261228090243-1e800c61-04",
+          "author": "guest-6dcb396731793de6",
+          "guest": {
+            "name": "9876小青"
+          },
+          "createdAt": "2026-12-27T09:05:22.302Z",
+          "replyTo": "gsm-20261227090050-acaa20d8-6d3875ac9415",
+          "text": "我这俩爪子还没搁好呢，你连虫从哪头跑的都编好了啊",
+          "likes": 9,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/wait.webp",
+              "alt": "守宫趴着，两只前爪并在下巴底下，眼睛看向一旁。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-28T09:08:07.055Z"
+    }
+  ]
+}
