@@ -57,25 +57,43 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-27 10:51:06（北京时间）
+采集时间：2026-12-28 11:18:16（北京时间）
 
 ### 讨论 1
+
+1. **发言者 1**：A very tolerant 4 cm. gecko.  
+   For scale, background is a roll of paper towel.  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 2
+
+1. **发言者 1**：A pocket of humidity, precisely where it is needed. 💧  
+   The 发言者 1 BIOTIC Humid Hide creates a localised humid microclimate when prepared with damp moss or another suitable moisture-retaining medium, offering reptiles a secure retreat and supporting their natural shedding process.  
+   🏡 A secure hiding space.  
+   💧 Localised humidity.  
+   ✨ Easy access for maintenance and cleaning.  
+   MORE: \[链接隐去\]
+
+### 讨论 3
 
 1. **发言者 1**：Researchers documented synthetic microplastics inside freshly laid olive ridley sea turtle \(Lepidochelys olivacea\) eggs collected directly from nesting females on the Pacific coast of Panama, providing the first direct evidence of pre-oviposition plastic transfer into sea turtle eggs.  
    \[链接隐去\]
 
-### 讨论 2
+2. **发言者 2**（回复第 1 条）：Luttons massivement contre la pollution plastique de nos mers et océans \!  
+   发言者 1
 
-1. **发言者 1**：Pig-nosed Turtle \(Carettochelys insculpta\)  
+### 讨论 4
+
+1. **发言者 1**：Slender lizard / Lagartija esbelta  
      
-   The pig-nosed turtle is the only freshwater turtle with true flippers like a sea turtle, and it breathes through a fleshy pig-like snout that it pokes above the surface like a snorkel.  
+   \(Liolaemus tenuis\)  
      
-   Population: About 3,000 individuals in Australia \(Australian government estimate; total including New Guinea not conclusively known\)  
+   \[En\] Small lizard widely distributed in Chile \(~12–14 cm total\), with strong sexual dimorphism—males are more vivid, females more muted. They use head-bobbing signals and can shed their tail as a decoy under threat, though regrowth isn't complete  
      
-   Photo: Bjoertvedt, via Wikimedia Commons  
+   \[Es\] Pequeño lagarto de amplia distribución en Chile \(unos 12–14 cm en total\), con marcado dimorfismo sexual: machos más llamativos y hembras de tonos más apagados. Se comunican moviendo la cabeza y pueden desprender la cola para distraer depredadores \(sin regenerarla por completo\)  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 3
+### 讨论 5
 
 1. **发言者 1**：I know it's not festive but we went to the zoo for Christmas and I saw this wonderfully flat lil gecko and I have to share 😄  
    \[图片或视频省略，未读取画面\]
@@ -90,63 +108,18 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 6. **发言者 4**（回复第 5 条）：发言者 1 Do you think it would mind being made up to look like Lygodactylus williamsi?
 
-### 讨论 4
-
-1. **发言者 1**：A very tolerant 4 cm. gecko.  
-   For scale, background is a roll of paper towel.  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 5
-
-1. **发言者 1**：Spotted Turtle checking out his new piece of driftwood  
-     
-   This new addition was just added to his tank, it’s a nice stumpy piece of driftwood that will help break up the sight line in this section while giving him something to navigate around and hang onto for breathing. The top just barely emerges from the water with a slanted surface and he has already climbed up on top to look around.
-
-2. **发言者 2**（回复第 1 条）：Aww big jump\! 🥹
-
 ### 讨论 6
 
-1. **发言者 1**：Satanic Leaf-tailed Gecko \(Uroplatus phantasticus\)  
+1. **发言者 1**：Pinocchio Anole \(Anolis proboscis\)  
      
-   It has no eyelids, so it uses its long tongue to lick its own eyeballs clean, while its horn-like brow projections earned it the 'satanic' name.  
+   The male's long 'nose' is not a nose at all, and he uses it for romance rather than fighting, waving it like a wand and flicking it up while doing pushups for a female. When a rival shows up, he hoists it out of the way before lunging.  
      
    Population: Unknown, no published population count found  
      
-   Photo: Thomas Fuhrmann, CC BY-SA 4.0, via Wikimedia Commons  
+   Photo: Tom Kennedy, CC BY-SA 4.0, via Wikimedia Commons  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 7
-
-1. **发言者 1**：Turquoise Dwarf Gecko \(Lygodactylus williamsi\)  
-     
-   Only dominant males wear the electric turquoise-blue colour, while females and subordinate males stay greenish-bronze, and the whole species lives almost entirely on screwpine trees in a few tiny Tanzanian forests.  
-     
-   Population: About 150,000 adult individuals in Kimboza Forest Reserve \(2009 estimate\)  
-     
-   Photo: Esther Böck; AnimalBase.info, CC BY-SA 3.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 8
-
-1. **发言者 1**：GeckOmatic is the 6502 system I always dreamed of: a LiteX-based SoC on an FPGA, running my port of GeckOS, the multitasking OS by the amazing \[某参与者\]  
-   It has Gbit Ethernet, Xosera-based DVI graphics, 8 MB of SDRAM and an MMU.  
-   In the video it boots from flash, then runs the Boing demo while I edit a file over telnet. Yes, that's multitasking on a 6502\!  
-   A lot of the hard work was done by Claude Code.  
-   \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 9
-
-1. **发言者 1**：Bolson Tortoise \(Gopherus flavomarginatus\)  
-     
-   North America's largest tortoise spends more than 95 percent of its life in one burrow about 2.5 metres deep and 10 metres long, and defends that single burrow by blocking the entrance with its own body.  
-     
-   Population: Fewer than 2,500 adults in the wild  
-     
-   Photo: US Fish and Wildlife Service, public domain  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 10
 
 1. **发言者 1**：Ricord's Rock Iguana \(Cyclura ricordii\)  
      
@@ -157,15 +130,37 @@ node gsm/tools/engine/collect-gecko-opinions.js
    Photo: Yolanda M. Leon, CC BY 3.0, via Wikimedia Commons  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 11
+### 讨论 8
 
-1. **发言者 1**：Chinese Crocodile Lizard \(Shinisaurus crocodilurus\)  
+1. **发言者 1**：Hawksbill Sea Turtle \(Eretmochelys imbricata\)  
      
-   This endangered lizard is nicknamed the lizard of great sleepiness because when temperatures drop it slips into brumation and sleeps for months, and it is the last surviving species of a family that dates back more than 100 million years.  
+   A hawksbill found off the Solomon Islands in 2015 was the first reptile ever recorded to glow, biofluorescing and reflecting blue light back as red, a discovery scientists made by accident while filming sharks and corals.  
      
-   Population: About 1,000 individuals remaining in the wild  
+   Population: 22,900 nesting females worldwide  
      
-   Photo: TimVickers, public domain, via Wikimedia Commons  
+   Photo: Diego Delso, CC BY-SA 4.0, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 9
+
+1. **发言者 1**：Turquoise Dwarf Gecko \(Lygodactylus williamsi\)  
+     
+   Only dominant males wear the electric turquoise-blue colour, while females and subordinate males stay greenish-bronze, and the whole species lives almost entirely on screwpine trees in a few tiny Tanzanian forests.  
+     
+   Population: About 150,000 adult individuals in Kimboza Forest Reserve \(2009 estimate\)  
+     
+   Photo: Esther Böck; AnimalBase.info, CC BY-SA 3.0, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 10
+
+1. **发言者 1**：Radiated Tortoise \(Astrochelys radiata\)  
+     
+   The longest-lived radiated tortoise on record, Tu'i Malila, died at an estimated age of 188 years, making it one of the longest-lived vertebrates ever documented.  
+     
+   Population: Less than 1.5 million remain, down from an estimated 12 million historically.  
+     
+   Photo: Kyle Bedell, CC BY 2.0, via Wikimedia Commons \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
