@@ -57,43 +57,79 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-28 11:18:16（北京时间）
+采集时间：2026-12-29 12:56:58（北京时间）
 
 ### 讨论 1
+
+1. **发言者 1**：Researchers documented synthetic microplastics inside freshly laid olive ridley sea turtle \(Lepidochelys olivacea\) eggs collected directly from nesting females on the Pacific coast of Panama, providing the first direct evidence of pre-oviposition plastic transfer into sea turtle eggs.  
+   \[链接隐去\]
+
+### 讨论 2
+
+1. **发言者 1**：Iguana resting on a branch  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 3
 
 1. **发言者 1**：A very tolerant 4 cm. gecko.  
    For scale, background is a roll of paper towel.  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 2
-
-1. **发言者 1**：A pocket of humidity, precisely where it is needed. 💧  
-   The 发言者 1 BIOTIC Humid Hide creates a localised humid microclimate when prepared with damp moss or another suitable moisture-retaining medium, offering reptiles a secure retreat and supporting their natural shedding process.  
-   🏡 A secure hiding space.  
-   💧 Localised humidity.  
-   ✨ Easy access for maintenance and cleaning.  
-   MORE: \[链接隐去\]
-
-### 讨论 3
-
-1. **发言者 1**：Researchers documented synthetic microplastics inside freshly laid olive ridley sea turtle \(Lepidochelys olivacea\) eggs collected directly from nesting females on the Pacific coast of Panama, providing the first direct evidence of pre-oviposition plastic transfer into sea turtle eggs.  
-   \[链接隐去\]
-
-2. **发言者 2**（回复第 1 条）：Luttons massivement contre la pollution plastique de nos mers et océans \!  
-   发言者 1
-
 ### 讨论 4
 
-1. **发言者 1**：Slender lizard / Lagartija esbelta  
-     
-   \(Liolaemus tenuis\)  
-     
-   \[En\] Small lizard widely distributed in Chile \(~12–14 cm total\), with strong sexual dimorphism—males are more vivid, females more muted. They use head-bobbing signals and can shed their tail as a decoy under threat, though regrowth isn't complete  
-     
-   \[Es\] Pequeño lagarto de amplia distribución en Chile \(unos 12–14 cm en total\), con marcado dimorfismo sexual: machos más llamativos y hembras de tonos más apagados. Se comunican moviendo la cabeza y pueden desprender la cola para distraer depredadores \(sin regenerarla por completo\)  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**：An ancient ocean full of giant predators reveals a surprising twist in evolution  
+   Researchers uncovered an incredibly diverse ancient marine ecosystem where giant reptiles, sharks, and other creatures thrived as older evolutionary groups approached extinction and newer ones emerged. They call this previously unrecognized pattern a "Biotic Inflection," suggesting that major transformations in life can occur without massextinctions.   
+   \[链接隐去\]
 
 ### 讨论 5
+
+1. **发言者 1**：Turquoise Dwarf Gecko \(Lygodactylus williamsi\)  
+     
+   Only dominant males wear the electric turquoise-blue colour, while females and subordinate males stay greenish-bronze, and the whole species lives almost entirely on screwpine trees in a few tiny Tanzanian forests.  
+     
+   Population: About 150,000 adult individuals in Kimboza Forest Reserve \(2009 estimate\)  
+     
+   Photo: Esther Böck; AnimalBase.info, CC BY-SA 3.0, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 6
+
+1. **发言者 1**：Crested Anole \(?\)  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 7
+
+父回复关系未提供。
+
+1. **发言者 1**：I’ll add more details later but here’s my recent panther bioactive build.  It’s a Dubia Enclosure that I modified with lower vents etc.    
+     
+   		  
+   		  
+   	  
+     
+   	  
+   		  
+   \[图片省略，未读取画面\]  
+     
+   \[图片省略，未读取画面\]  
+     
+   	  
+     
+   		  
+   \[图片省略，未读取画面\]  
+     
+   \[图片省略，未读取画面\]  
+     
+   	  
+     
+   		  
+   \[图片省略，未读取画面\]  
+     
+   \[图片省略，未读取画面\]
+
+2. **发言者 2**：That looks amazing\!
+
+### 讨论 8
 
 1. **发言者 1**：I know it's not festive but we went to the zoo for Christmas and I saw this wonderfully flat lil gecko and I have to share 😄  
    \[图片或视频省略，未读取画面\]
@@ -108,18 +144,7 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 6. **发言者 4**（回复第 5 条）：发言者 1 Do you think it would mind being made up to look like Lygodactylus williamsi?
 
-### 讨论 6
-
-1. **发言者 1**：Pinocchio Anole \(Anolis proboscis\)  
-     
-   The male's long 'nose' is not a nose at all, and he uses it for romance rather than fighting, waving it like a wand and flicking it up while doing pushups for a female. When a rival shows up, he hoists it out of the way before lunging.  
-     
-   Population: Unknown, no published population count found  
-     
-   Photo: Tom Kennedy, CC BY-SA 4.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 7
+### 讨论 9
 
 1. **发言者 1**：Ricord's Rock Iguana \(Cyclura ricordii\)  
      
@@ -130,37 +155,17 @@ node gsm/tools/engine/collect-gecko-opinions.js
    Photo: Yolanda M. Leon, CC BY 3.0, via Wikimedia Commons  
    \[图片或视频省略，未读取画面\]
 
-### 讨论 8
-
-1. **发言者 1**：Hawksbill Sea Turtle \(Eretmochelys imbricata\)  
-     
-   A hawksbill found off the Solomon Islands in 2015 was the first reptile ever recorded to glow, biofluorescing and reflecting blue light back as red, a discovery scientists made by accident while filming sharks and corals.  
-     
-   Population: 22,900 nesting females worldwide  
-     
-   Photo: Diego Delso, CC BY-SA 4.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 9
-
-1. **发言者 1**：Turquoise Dwarf Gecko \(Lygodactylus williamsi\)  
-     
-   Only dominant males wear the electric turquoise-blue colour, while females and subordinate males stay greenish-bronze, and the whole species lives almost entirely on screwpine trees in a few tiny Tanzanian forests.  
-     
-   Population: About 150,000 adult individuals in Kimboza Forest Reserve \(2009 estimate\)  
-     
-   Photo: Esther Böck; AnimalBase.info, CC BY-SA 3.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
-
 ### 讨论 10
 
-1. **发言者 1**：Radiated Tortoise \(Astrochelys radiata\)  
+1. **发言者 1**：Obtained from: \[链接隐去\]  
+   sound on\!\!\!  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 11
+
+1. **发言者 1**：My Word of the Day today is SQUAMOSE.  
      
-   The longest-lived radiated tortoise on record, Tu'i Malila, died at an estimated age of 188 years, making it one of the longest-lived vertebrates ever documented.  
-     
-   Population: Less than 1.5 million remain, down from an estimated 12 million historically.  
-     
-   Photo: Kyle Bedell, CC BY 2.0, via Wikimedia Commons \[链接隐去\]  
+   Read the definition and see more interesting words paired with beautiful photos at \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
