@@ -1,0 +1,804 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261229090403-54aba568",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "153e0081797c152483e5a6165b3b81e76fe9dc4901f20b18645436615cd65be0",
+      "planDigest": "ffff1674284eb3e0135336efabeb3b19ff159a3c178f2e71f415bb35a030adbf",
+      "posts": [
+        {
+          "id": "gsm-20261229090403-54aba568-84966b8815ad",
+          "author": "guest-2ad86be5d79353c4",
+          "guest": {
+            "name": "5970木木"
+          },
+          "createdAt": "2026-12-29T04:17:45.221Z",
+          "replyTo": null,
+          "text": "冠安乐蜥（？）",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-84966b8815ad/media/ledge.webp",
+              "alt": "一只褐色小蜥蜴停在白色斜面上，抬着头朝左看。摄影 Bud Lensing。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-29T09:07:17.987Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "153e0081797c152483e5a6165b3b81e76fe9dc4901f20b18645436615cd65be0",
+      "planDigest": "ffff1674284eb3e0135336efabeb3b19ff159a3c178f2e71f415bb35a030adbf",
+      "posts": [
+        {
+          "id": "gsm-20261229090403-54aba568-84966b8815ad",
+          "author": "guest-2ad86be5d79353c4",
+          "guest": {
+            "name": "5970木木"
+          },
+          "createdAt": "2026-12-29T04:17:45.221Z",
+          "replyTo": null,
+          "text": "翻到张图，冠安乐蜥（？）",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-84966b8815ad/media/ledge.webp",
+              "alt": "一只褐色小蜥蜴停在白色斜面上，抬着头朝左看。摄影 Bud Lensing。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-29T09:07:18.208Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "153e0081797c152483e5a6165b3b81e76fe9dc4901f20b18645436615cd65be0",
+      "planDigest": "ffff1674284eb3e0135336efabeb3b19ff159a3c178f2e71f415bb35a030adbf",
+      "posts": [
+        {
+          "id": "gsm-20261229090403-54aba568-84966b8815ad",
+          "author": "guest-2ad86be5d79353c4",
+          "guest": {
+            "name": "5970木木"
+          },
+          "createdAt": "2026-12-29T04:17:45.221Z",
+          "replyTo": null,
+          "text": "翻到张图，冠安乐蜥（？）",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-84966b8815ad/media/ledge.webp",
+              "alt": "一只褐色小蜥蜴停在白色斜面上，抬着头朝左看。摄影 Bud Lensing。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-c152f6959f1e",
+          "author": "guest-a1e2649de1511d94",
+          "guest": {
+            "name": "路过9277"
+          },
+          "createdAt": "2026-12-29T06:12:10.340Z",
+          "replyTo": null,
+          "text": "外头这盒子都放两天了，怎么还不拿走啊。我趴这儿原来能看一缸子鱼，现在得等鱼游到最上头去。",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-c152f6959f1e/media/fish.webp",
+              "alt": "纸箱挡住了对面的鱼缸，上沿露出一小截水面，一条橙色小鱼正游过去。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-29T09:08:43.093Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "153e0081797c152483e5a6165b3b81e76fe9dc4901f20b18645436615cd65be0",
+      "planDigest": "ffff1674284eb3e0135336efabeb3b19ff159a3c178f2e71f415bb35a030adbf",
+      "posts": [
+        {
+          "id": "gsm-20261229090403-54aba568-84966b8815ad",
+          "author": "guest-2ad86be5d79353c4",
+          "guest": {
+            "name": "5970木木"
+          },
+          "createdAt": "2026-12-29T04:17:45.221Z",
+          "replyTo": null,
+          "text": "翻到张图，冠安乐蜥（？）",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-84966b8815ad/media/ledge.webp",
+              "alt": "一只褐色小蜥蜴停在白色斜面上，抬着头朝左看。摄影 Bud Lensing。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-c152f6959f1e",
+          "author": "guest-a1e2649de1511d94",
+          "guest": {
+            "name": "路过9277"
+          },
+          "createdAt": "2026-12-29T06:12:10.340Z",
+          "replyTo": null,
+          "text": "外头这箱子都放两天了，怎么还不拿走啊\n我趴这儿原来能看一缸子鱼，现在得等鱼游到最上头去。",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-c152f6959f1e/media/fish.webp",
+              "alt": "纸箱挡住了对面的鱼缸，上沿露出一小截水面，一条橙色小鱼正游过去。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-29T09:08:43.378Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "153e0081797c152483e5a6165b3b81e76fe9dc4901f20b18645436615cd65be0",
+      "planDigest": "ffff1674284eb3e0135336efabeb3b19ff159a3c178f2e71f415bb35a030adbf",
+      "posts": [
+        {
+          "id": "gsm-20261229090403-54aba568-84966b8815ad",
+          "author": "guest-2ad86be5d79353c4",
+          "guest": {
+            "name": "5970木木"
+          },
+          "createdAt": "2026-12-29T04:17:45.221Z",
+          "replyTo": null,
+          "text": "翻到张图，冠安乐蜥（？）",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-84966b8815ad/media/ledge.webp",
+              "alt": "一只褐色小蜥蜴停在白色斜面上，抬着头朝左看。摄影 Bud Lensing。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-c152f6959f1e",
+          "author": "guest-a1e2649de1511d94",
+          "guest": {
+            "name": "路过9277"
+          },
+          "createdAt": "2026-12-29T06:12:10.340Z",
+          "replyTo": null,
+          "text": "外头这箱子都放两天了，怎么还不拿走啊\n我趴这儿原来能看一缸子鱼，现在得等鱼游到最上头去。",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-c152f6959f1e/media/fish.webp",
+              "alt": "纸箱挡住了对面的鱼缸，上沿露出一小截水面，一条橙色小鱼正游过去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-0f5ee6dfc90d",
+          "author": "guest-397d1b356bb247ba",
+          "guest": {
+            "name": "88_6034"
+          },
+          "createdAt": "2026-12-29T09:00:42.499Z",
+          "replyTo": null,
+          "text": "能不能别老把我挖的那个坑给填了啊\n\n就我睡觉那里面，靠最里面那一边我喜欢刨下去一点，趴进去下巴正好能搁在没刨的那块上。前几天给我整个掀起来过一回，放回去里面全平了，我又刨了一遍。今天我在外头趴着，眼看着他拿个勺把我堆在洞口那点土又给我往里推回去了。还伸进去抹了两下。那个勺平时是拿来铲屎的，我又没拉里头。\n\n我有点怀疑是嫌我把土弄外面去了。可是那里面才多大啊，我往后蹬几下就到门口了，有时候我自己出来都得从那一堆上面翻过去。其实门口的你铲走我也没意见，边上那么大一片空地随便你倒哪儿去。刚进去试了下这回给我按得还挺实，刨了半天光把鼻子前面那一点弄松了。",
+          "likes": 19,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-29T09:09:30.548Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "153e0081797c152483e5a6165b3b81e76fe9dc4901f20b18645436615cd65be0",
+      "planDigest": "ffff1674284eb3e0135336efabeb3b19ff159a3c178f2e71f415bb35a030adbf",
+      "posts": [
+        {
+          "id": "gsm-20261229090403-54aba568-84966b8815ad",
+          "author": "guest-2ad86be5d79353c4",
+          "guest": {
+            "name": "5970木木"
+          },
+          "createdAt": "2026-12-29T04:17:45.221Z",
+          "replyTo": null,
+          "text": "翻到张图，冠安乐蜥（？）",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-84966b8815ad/media/ledge.webp",
+              "alt": "一只褐色小蜥蜴停在白色斜面上，抬着头朝左看。摄影 Bud Lensing。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-c152f6959f1e",
+          "author": "guest-a1e2649de1511d94",
+          "guest": {
+            "name": "路过9277"
+          },
+          "createdAt": "2026-12-29T06:12:10.340Z",
+          "replyTo": null,
+          "text": "外头这箱子都放两天了，怎么还不拿走啊\n我趴这儿原来能看一缸子鱼，现在得等鱼游到最上头去。",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-c152f6959f1e/media/fish.webp",
+              "alt": "纸箱挡住了对面的鱼缸，上沿露出一小截水面，一条橙色小鱼正游过去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-0f5ee6dfc90d",
+          "author": "guest-397d1b356bb247ba",
+          "guest": {
+            "name": "88_6034"
+          },
+          "createdAt": "2026-12-29T09:00:42.499Z",
+          "replyTo": null,
+          "text": "能不能别老把我挖的那个坑给填了啊\n\n就我睡觉那个洞，靠里那一边我喜欢刨下去一点，趴进去下巴正好能搁在没刨的那块上。前几天他把我那窝整个掀起来过一回，放回去里面全平了，我又刨了一遍。今天我在外头趴着，眼看着他拿个勺把我堆在洞口那点土又给我往里推回去了。还伸进去抹了两下。那个勺平时是拿来铲屎的，我又没拉里头。\n\n我有点怀疑是嫌我把土弄外面去了。可是那里面才多大啊，我往后蹬几下就到门口了，有时候我自己出来都得从那一堆上面翻过去。其实门口的你铲走我也没意见，边上那么大一片空地随便你倒哪儿去。\n\n刚进去试了下这回给我按得还挺实，刨了半天光把鼻子前面那一点弄松了。",
+          "likes": 19,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-29T09:09:30.817Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "153e0081797c152483e5a6165b3b81e76fe9dc4901f20b18645436615cd65be0",
+      "planDigest": "ffff1674284eb3e0135336efabeb3b19ff159a3c178f2e71f415bb35a030adbf",
+      "posts": [
+        {
+          "id": "gsm-20261229090403-54aba568-84966b8815ad",
+          "author": "guest-2ad86be5d79353c4",
+          "guest": {
+            "name": "5970木木"
+          },
+          "createdAt": "2026-12-29T04:17:45.221Z",
+          "replyTo": null,
+          "text": "翻到张图，冠安乐蜥（？）",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-84966b8815ad/media/ledge.webp",
+              "alt": "一只褐色小蜥蜴停在白色斜面上，抬着头朝左看。摄影 Bud Lensing。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-c152f6959f1e",
+          "author": "guest-a1e2649de1511d94",
+          "guest": {
+            "name": "路过9277"
+          },
+          "createdAt": "2026-12-29T06:12:10.340Z",
+          "replyTo": null,
+          "text": "外头这箱子都放两天了，怎么还不拿走啊\n我趴这儿原来能看一缸子鱼，现在得等鱼游到最上头去。",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-c152f6959f1e/media/fish.webp",
+              "alt": "纸箱挡住了对面的鱼缸，上沿露出一小截水面，一条橙色小鱼正游过去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-0f5ee6dfc90d",
+          "author": "guest-397d1b356bb247ba",
+          "guest": {
+            "name": "88_6034"
+          },
+          "createdAt": "2026-12-29T09:00:42.499Z",
+          "replyTo": null,
+          "text": "能不能别老把我挖的那个坑给填了啊\n\n就我睡觉那个洞，靠里那一边我喜欢刨下去一点，趴进去下巴正好能搁在没刨的那块上。前几天他把我那窝整个掀起来过一回，放回去里面全平了，我又刨了一遍。今天我在外头趴着，眼看着他拿个勺把我堆在洞口那点土又给我往里推回去了。还伸进去抹了两下。那个勺平时是拿来铲屎的，我又没拉里头。\n\n我有点怀疑是嫌我把土弄外面去了。可是那里面才多大啊，我往后蹬几下就到门口了，有时候我自己出来都得从那一堆上面翻过去。其实门口的你铲走我也没意见，边上那么大一片空地随便你倒哪儿去。\n\n刚进去试了下这回给我按得还挺实，刨了半天光把鼻子前面那一点弄松了。",
+          "likes": 19,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-2122011096c9",
+          "author": "guest-7c81286d19577e53",
+          "guest": {
+            "name": "4206rin_2"
+          },
+          "createdAt": "2026-12-29T09:02:25.075Z",
+          "replyTo": null,
+          "text": "这只守宫才四厘米，很有耐性。\n后面那卷纸巾，给大家比比大小。",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-2122011096c9/media/roll.webp",
+              "alt": "水彩画里，一只浅褐色斑点小守宫趴在一卷白色纸巾前。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-29T09:10:08.269Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "153e0081797c152483e5a6165b3b81e76fe9dc4901f20b18645436615cd65be0",
+      "planDigest": "ffff1674284eb3e0135336efabeb3b19ff159a3c178f2e71f415bb35a030adbf",
+      "posts": [
+        {
+          "id": "gsm-20261229090403-54aba568-84966b8815ad",
+          "author": "guest-2ad86be5d79353c4",
+          "guest": {
+            "name": "5970木木"
+          },
+          "createdAt": "2026-12-29T04:17:45.221Z",
+          "replyTo": null,
+          "text": "翻到张图，冠安乐蜥（？）",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-84966b8815ad/media/ledge.webp",
+              "alt": "一只褐色小蜥蜴停在白色斜面上，抬着头朝左看。摄影 Bud Lensing。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-c152f6959f1e",
+          "author": "guest-a1e2649de1511d94",
+          "guest": {
+            "name": "路过9277"
+          },
+          "createdAt": "2026-12-29T06:12:10.340Z",
+          "replyTo": null,
+          "text": "外头这箱子都放两天了，怎么还不拿走啊\n我趴这儿原来能看一缸子鱼，现在得等鱼游到最上头去。",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-c152f6959f1e/media/fish.webp",
+              "alt": "纸箱挡住了对面的鱼缸，上沿露出一小截水面，一条橙色小鱼正游过去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-0f5ee6dfc90d",
+          "author": "guest-397d1b356bb247ba",
+          "guest": {
+            "name": "88_6034"
+          },
+          "createdAt": "2026-12-29T09:00:42.499Z",
+          "replyTo": null,
+          "text": "能不能别老把我挖的那个坑给填了啊\n\n就我睡觉那个洞，靠里那一边我喜欢刨下去一点，趴进去下巴正好能搁在没刨的那块上。前几天他把我那窝整个掀起来过一回，放回去里面全平了，我又刨了一遍。今天我在外头趴着，眼看着他拿个勺把我堆在洞口那点土又给我往里推回去了。还伸进去抹了两下。那个勺平时是拿来铲屎的，我又没拉里头。\n\n我有点怀疑是嫌我把土弄外面去了。可是那里面才多大啊，我往后蹬几下就到门口了，有时候我自己出来都得从那一堆上面翻过去。其实门口的你铲走我也没意见，边上那么大一片空地随便你倒哪儿去。\n\n刚进去试了下这回给我按得还挺实，刨了半天光把鼻子前面那一点弄松了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-2122011096c9",
+          "author": "guest-7c81286d19577e53",
+          "guest": {
+            "name": "4206rin_2"
+          },
+          "createdAt": "2026-12-29T09:02:25.075Z",
+          "replyTo": null,
+          "text": "说这只小守宫才四厘米，脾气可好了。\n照着描述画了下，后面那卷纸巾给你们比比大小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-2122011096c9/media/roll.webp",
+              "alt": "水彩画里，一只浅褐色斑点小守宫趴在一卷白色纸巾前。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-29T09:10:08.569Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "153e0081797c152483e5a6165b3b81e76fe9dc4901f20b18645436615cd65be0",
+      "planDigest": "ffff1674284eb3e0135336efabeb3b19ff159a3c178f2e71f415bb35a030adbf",
+      "posts": [
+        {
+          "id": "gsm-20261229090403-54aba568-84966b8815ad",
+          "author": "guest-2ad86be5d79353c4",
+          "guest": {
+            "name": "5970木木"
+          },
+          "createdAt": "2026-12-29T04:17:45.221Z",
+          "replyTo": null,
+          "text": "翻到张图，冠安乐蜥（？）",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-84966b8815ad/media/ledge.webp",
+              "alt": "一只褐色小蜥蜴停在白色斜面上，抬着头朝左看。摄影 Bud Lensing。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-c152f6959f1e",
+          "author": "guest-a1e2649de1511d94",
+          "guest": {
+            "name": "路过9277"
+          },
+          "createdAt": "2026-12-29T06:12:10.340Z",
+          "replyTo": null,
+          "text": "外头这箱子都放两天了，怎么还不拿走啊\n我趴这儿原来能看一缸子鱼，现在得等鱼游到最上头去。",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-c152f6959f1e/media/fish.webp",
+              "alt": "纸箱挡住了对面的鱼缸，上沿露出一小截水面，一条橙色小鱼正游过去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-0f5ee6dfc90d",
+          "author": "guest-397d1b356bb247ba",
+          "guest": {
+            "name": "88_6034"
+          },
+          "createdAt": "2026-12-29T09:00:42.499Z",
+          "replyTo": null,
+          "text": "能不能别老把我挖的那个坑给填了啊\n\n就我睡觉那个洞，靠里那一边我喜欢刨下去一点，趴进去下巴正好能搁在没刨的那块上。前几天他把我那窝整个掀起来过一回，放回去里面全平了，我又刨了一遍。今天我在外头趴着，眼看着他拿个勺把我堆在洞口那点土又给我往里推回去了。还伸进去抹了两下。那个勺平时是拿来铲屎的，我又没拉里头。\n\n我有点怀疑是嫌我把土弄外面去了。可是那里面才多大啊，我往后蹬几下就到门口了，有时候我自己出来都得从那一堆上面翻过去。其实门口的你铲走我也没意见，边上那么大一片空地随便你倒哪儿去。\n\n刚进去试了下这回给我按得还挺实，刨了半天光把鼻子前面那一点弄松了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-2122011096c9",
+          "author": "guest-7c81286d19577e53",
+          "guest": {
+            "name": "4206rin_2"
+          },
+          "createdAt": "2026-12-29T09:02:25.075Z",
+          "replyTo": null,
+          "text": "说这只小守宫才四厘米，脾气可好了。\n照着描述画了下，后面那卷纸巾给你们比比大小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-2122011096c9/media/roll.webp",
+              "alt": "水彩画里，一只浅褐色斑点小守宫趴在一卷白色纸巾前。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-05",
+          "author": "gecko404",
+          "createdAt": "2026-12-29T09:01:58.499Z",
+          "replyTo": "gsm-20261229090403-54aba568-0f5ee6dfc90d",
+          "text": "拿铲屎的勺往你睡觉那儿抹，还抹了两下？",
+          "likes": 12,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-29T09:10:48.686Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "153e0081797c152483e5a6165b3b81e76fe9dc4901f20b18645436615cd65be0",
+      "planDigest": "ffff1674284eb3e0135336efabeb3b19ff159a3c178f2e71f415bb35a030adbf",
+      "posts": [
+        {
+          "id": "gsm-20261229090403-54aba568-84966b8815ad",
+          "author": "guest-2ad86be5d79353c4",
+          "guest": {
+            "name": "5970木木"
+          },
+          "createdAt": "2026-12-29T04:17:45.221Z",
+          "replyTo": null,
+          "text": "翻到张图，冠安乐蜥（？）",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-84966b8815ad/media/ledge.webp",
+              "alt": "一只褐色小蜥蜴停在白色斜面上，抬着头朝左看。摄影 Bud Lensing。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-c152f6959f1e",
+          "author": "guest-a1e2649de1511d94",
+          "guest": {
+            "name": "路过9277"
+          },
+          "createdAt": "2026-12-29T06:12:10.340Z",
+          "replyTo": null,
+          "text": "外头这箱子都放两天了，怎么还不拿走啊\n我趴这儿原来能看一缸子鱼，现在得等鱼游到最上头去。",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-c152f6959f1e/media/fish.webp",
+              "alt": "纸箱挡住了对面的鱼缸，上沿露出一小截水面，一条橙色小鱼正游过去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-0f5ee6dfc90d",
+          "author": "guest-397d1b356bb247ba",
+          "guest": {
+            "name": "88_6034"
+          },
+          "createdAt": "2026-12-29T09:00:42.499Z",
+          "replyTo": null,
+          "text": "能不能别老把我挖的那个坑给填了啊\n\n就我睡觉那个洞，靠里那一边我喜欢刨下去一点，趴进去下巴正好能搁在没刨的那块上。前几天他把我那窝整个掀起来过一回，放回去里面全平了，我又刨了一遍。今天我在外头趴着，眼看着他拿个勺把我堆在洞口那点土又给我往里推回去了。还伸进去抹了两下。那个勺平时是拿来铲屎的，我又没拉里头。\n\n我有点怀疑是嫌我把土弄外面去了。可是那里面才多大啊，我往后蹬几下就到门口了，有时候我自己出来都得从那一堆上面翻过去。其实门口的你铲走我也没意见，边上那么大一片空地随便你倒哪儿去。\n\n刚进去试了下这回给我按得还挺实，刨了半天光把鼻子前面那一点弄松了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-2122011096c9",
+          "author": "guest-7c81286d19577e53",
+          "guest": {
+            "name": "4206rin_2"
+          },
+          "createdAt": "2026-12-29T09:02:25.075Z",
+          "replyTo": null,
+          "text": "说这只小守宫才四厘米，脾气可好了。\n照着描述画了下，后面那卷纸巾给你们比比大小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-2122011096c9/media/roll.webp",
+              "alt": "水彩画里，一只浅褐色斑点小守宫趴在一卷白色纸巾前。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-05",
+          "author": "gecko404",
+          "createdAt": "2026-12-29T09:01:58.499Z",
+          "replyTo": "gsm-20261229090403-54aba568-0f5ee6dfc90d",
+          "text": "拿铲屎的勺往你睡觉那儿抹，还抹了两下？",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-29T09:10:49.029Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "153e0081797c152483e5a6165b3b81e76fe9dc4901f20b18645436615cd65be0",
+      "planDigest": "ffff1674284eb3e0135336efabeb3b19ff159a3c178f2e71f415bb35a030adbf",
+      "posts": [
+        {
+          "id": "gsm-20261229090403-54aba568-84966b8815ad",
+          "author": "guest-2ad86be5d79353c4",
+          "guest": {
+            "name": "5970木木"
+          },
+          "createdAt": "2026-12-29T04:17:45.221Z",
+          "replyTo": null,
+          "text": "翻到张图，冠安乐蜥（？）",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-84966b8815ad/media/ledge.webp",
+              "alt": "一只褐色小蜥蜴停在白色斜面上，抬着头朝左看。摄影 Bud Lensing。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-c152f6959f1e",
+          "author": "guest-a1e2649de1511d94",
+          "guest": {
+            "name": "路过9277"
+          },
+          "createdAt": "2026-12-29T06:12:10.340Z",
+          "replyTo": null,
+          "text": "外头这箱子都放两天了，怎么还不拿走啊\n我趴这儿原来能看一缸子鱼，现在得等鱼游到最上头去。",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-c152f6959f1e/media/fish.webp",
+              "alt": "纸箱挡住了对面的鱼缸，上沿露出一小截水面，一条橙色小鱼正游过去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-0f5ee6dfc90d",
+          "author": "guest-397d1b356bb247ba",
+          "guest": {
+            "name": "88_6034"
+          },
+          "createdAt": "2026-12-29T09:00:42.499Z",
+          "replyTo": null,
+          "text": "能不能别老把我挖的那个坑给填了啊\n\n就我睡觉那个洞，靠里那一边我喜欢刨下去一点，趴进去下巴正好能搁在没刨的那块上。前几天他把我那窝整个掀起来过一回，放回去里面全平了，我又刨了一遍。今天我在外头趴着，眼看着他拿个勺把我堆在洞口那点土又给我往里推回去了。还伸进去抹了两下。那个勺平时是拿来铲屎的，我又没拉里头。\n\n我有点怀疑是嫌我把土弄外面去了。可是那里面才多大啊，我往后蹬几下就到门口了，有时候我自己出来都得从那一堆上面翻过去。其实门口的你铲走我也没意见，边上那么大一片空地随便你倒哪儿去。\n\n刚进去试了下这回给我按得还挺实，刨了半天光把鼻子前面那一点弄松了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-2122011096c9",
+          "author": "guest-7c81286d19577e53",
+          "guest": {
+            "name": "4206rin_2"
+          },
+          "createdAt": "2026-12-29T09:02:25.075Z",
+          "replyTo": null,
+          "text": "说这只小守宫才四厘米，脾气可好了。\n照着描述画了下，后面那卷纸巾给你们比比大小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-2122011096c9/media/roll.webp",
+              "alt": "水彩画里，一只浅褐色斑点小守宫趴在一卷白色纸巾前。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-05",
+          "author": "gecko404",
+          "createdAt": "2026-12-29T09:01:58.499Z",
+          "replyTo": "gsm-20261229090403-54aba568-0f5ee6dfc90d",
+          "text": "拿铲屎的勺往你睡觉那儿抹，还抹了两下？",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-06",
+          "author": "guest-d225a17f909b058b",
+          "guest": {
+            "name": "tutu8_7811"
+          },
+          "createdAt": "2026-12-29T09:03:18.185Z",
+          "replyTo": "gsm-20261229090403-54aba568-05",
+          "text": "还抹了两下……我看见拿铲屎的勺往里推土就够膈应了，还要伸进去抹两下。换我得进去挨个地方闻一遍，闻不出来我也想把那层土全蹬出去，谁知道他那勺子伸到多里面去了",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-29T09:11:27.230Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "153e0081797c152483e5a6165b3b81e76fe9dc4901f20b18645436615cd65be0",
+      "planDigest": "ffff1674284eb3e0135336efabeb3b19ff159a3c178f2e71f415bb35a030adbf",
+      "posts": [
+        {
+          "id": "gsm-20261229090403-54aba568-84966b8815ad",
+          "author": "guest-2ad86be5d79353c4",
+          "guest": {
+            "name": "5970木木"
+          },
+          "createdAt": "2026-12-29T04:17:45.221Z",
+          "replyTo": null,
+          "text": "翻到张图，冠安乐蜥（？）",
+          "likes": 4,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-84966b8815ad/media/ledge.webp",
+              "alt": "一只褐色小蜥蜴停在白色斜面上，抬着头朝左看。摄影 Bud Lensing。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-c152f6959f1e",
+          "author": "guest-a1e2649de1511d94",
+          "guest": {
+            "name": "路过9277"
+          },
+          "createdAt": "2026-12-29T06:12:10.340Z",
+          "replyTo": null,
+          "text": "外头这箱子都放两天了，怎么还不拿走啊\n我趴这儿原来能看一缸子鱼，现在得等鱼游到最上头去。",
+          "likes": 13,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-c152f6959f1e/media/fish.webp",
+              "alt": "纸箱挡住了对面的鱼缸，上沿露出一小截水面，一条橙色小鱼正游过去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-0f5ee6dfc90d",
+          "author": "guest-397d1b356bb247ba",
+          "guest": {
+            "name": "88_6034"
+          },
+          "createdAt": "2026-12-29T09:00:42.499Z",
+          "replyTo": null,
+          "text": "能不能别老把我挖的那个坑给填了啊\n\n就我睡觉那个洞，靠里那一边我喜欢刨下去一点，趴进去下巴正好能搁在没刨的那块上。前几天他把我那窝整个掀起来过一回，放回去里面全平了，我又刨了一遍。今天我在外头趴着，眼看着他拿个勺把我堆在洞口那点土又给我往里推回去了。还伸进去抹了两下。那个勺平时是拿来铲屎的，我又没拉里头。\n\n我有点怀疑是嫌我把土弄外面去了。可是那里面才多大啊，我往后蹬几下就到门口了，有时候我自己出来都得从那一堆上面翻过去。其实门口的你铲走我也没意见，边上那么大一片空地随便你倒哪儿去。\n\n刚进去试了下这回给我按得还挺实，刨了半天光把鼻子前面那一点弄松了。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-2122011096c9",
+          "author": "guest-7c81286d19577e53",
+          "guest": {
+            "name": "4206rin_2"
+          },
+          "createdAt": "2026-12-29T09:02:25.075Z",
+          "replyTo": null,
+          "text": "说这只小守宫才四厘米，脾气可好了。\n照着描述画了下，后面那卷纸巾给你们比比大小。",
+          "likes": 1,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261229090403-54aba568-2122011096c9/media/roll.webp",
+              "alt": "水彩画里，一只浅褐色斑点小守宫趴在一卷白色纸巾前。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-05",
+          "author": "gecko404",
+          "createdAt": "2026-12-29T09:01:58.499Z",
+          "replyTo": "gsm-20261229090403-54aba568-0f5ee6dfc90d",
+          "text": "拿铲屎的勺往你睡觉那儿抹，还抹了两下？",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261229090403-54aba568-06",
+          "author": "guest-d225a17f909b058b",
+          "guest": {
+            "name": "tutu8_7811"
+          },
+          "createdAt": "2026-12-29T09:03:18.185Z",
+          "replyTo": "gsm-20261229090403-54aba568-05",
+          "text": "还抹了两下……光听你说铲屎的勺我就够膈应了，还要伸进去抹两下。换我得进去挨个地方闻一遍，闻不出来我也想把那层土全蹬出去，谁知道他那勺子伸进去多深",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-29T09:11:27.513Z"
+    }
+  ]
+}
