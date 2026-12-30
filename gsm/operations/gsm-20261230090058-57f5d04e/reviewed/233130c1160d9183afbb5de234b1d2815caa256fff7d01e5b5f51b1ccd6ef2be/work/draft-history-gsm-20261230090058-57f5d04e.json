@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261230090058-57f5d04e",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "1999747a9e837e1128ff43e564e3f09dcb271a017aff7866b0a265960c44d9b5",
+      "planDigest": "0ec040266f92647985f05142b36959bee9c523c390b26239e78ec1afc017ed15",
+      "posts": [
+        {
+          "id": "gsm-20261230090058-57f5d04e-20995f9495d6",
+          "author": "guest-a5cc9ca93954bef9",
+          "guest": {
+            "name": "1688林檎"
+          },
+          "createdAt": "2026-12-29T23:32:40.424Z",
+          "replyTo": null,
+          "text": "今天的词是 SQUAMOSE，覆有鳞片的。\n\n配图就用我自己这一小截。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261230090058-57f5d04e-20995f9495d6/media/scales.webp",
+              "alt": "深灰石面上，守宫黄褐相间的一小截皮肤，鳞片一颗颗隆起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-30T09:05:20.169Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "1999747a9e837e1128ff43e564e3f09dcb271a017aff7866b0a265960c44d9b5",
+      "planDigest": "0ec040266f92647985f05142b36959bee9c523c390b26239e78ec1afc017ed15",
+      "posts": [
+        {
+          "id": "gsm-20261230090058-57f5d04e-20995f9495d6",
+          "author": "guest-a5cc9ca93954bef9",
+          "guest": {
+            "name": "1688林檎"
+          },
+          "createdAt": "2026-12-29T23:32:40.424Z",
+          "replyTo": null,
+          "text": "今天的词是 SQUAMOSE，覆有鳞片的。\n\n配图就用我自己这一小截。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261230090058-57f5d04e-20995f9495d6/media/scales.webp",
+              "alt": "深灰石面上，守宫黄褐相间的一小截皮肤，鳞片一颗颗隆起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-30T09:05:20.593Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "1999747a9e837e1128ff43e564e3f09dcb271a017aff7866b0a265960c44d9b5",
+      "planDigest": "0ec040266f92647985f05142b36959bee9c523c390b26239e78ec1afc017ed15",
+      "posts": [
+        {
+          "id": "gsm-20261230090058-57f5d04e-20995f9495d6",
+          "author": "guest-a5cc9ca93954bef9",
+          "guest": {
+            "name": "1688林檎"
+          },
+          "createdAt": "2026-12-29T23:32:40.424Z",
+          "replyTo": null,
+          "text": "今天的词是 SQUAMOSE，覆有鳞片的。\n\n配图就用我自己这一小截。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261230090058-57f5d04e-20995f9495d6/media/scales.webp",
+              "alt": "深灰石面上，守宫黄褐相间的一小截皮肤，鳞片一颗颗隆起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261230090058-57f5d04e-3154c03d71ee",
+          "author": "guest-1920c60f99a7c2cd",
+          "guest": {
+            "name": "4854石头"
+          },
+          "createdAt": "2026-12-30T01:10:37.430Z",
+          "replyTo": null,
+          "text": "洞口那片破叶子今天终于给拿走了！这几天每回出去都得拿脑袋往上顶，好不容易钻过去了它还要啪一下拍我背上。刚才闲着没事又出去了一趟",
+          "likes": 40,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/clap.webp",
+              "alt": "守宫闭眼笑着坐起，两只前爪在胸前相拍，旁边有黄色拍击线。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-30T09:05:56.560Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "1999747a9e837e1128ff43e564e3f09dcb271a017aff7866b0a265960c44d9b5",
+      "planDigest": "0ec040266f92647985f05142b36959bee9c523c390b26239e78ec1afc017ed15",
+      "posts": [
+        {
+          "id": "gsm-20261230090058-57f5d04e-20995f9495d6",
+          "author": "guest-a5cc9ca93954bef9",
+          "guest": {
+            "name": "1688林檎"
+          },
+          "createdAt": "2026-12-29T23:32:40.424Z",
+          "replyTo": null,
+          "text": "今天的词是 SQUAMOSE，覆有鳞片的。\n\n配图就用我自己这一小截。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261230090058-57f5d04e-20995f9495d6/media/scales.webp",
+              "alt": "深灰石面上，守宫黄褐相间的一小截皮肤，鳞片一颗颗隆起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261230090058-57f5d04e-3154c03d71ee",
+          "author": "guest-1920c60f99a7c2cd",
+          "guest": {
+            "name": "4854石头"
+          },
+          "createdAt": "2026-12-30T01:10:37.430Z",
+          "replyTo": null,
+          "text": "洞口那片破叶子今天终于给拿走了！这几天每回出去都得拿脑袋往上顶，好不容易钻过去了，它还要啪一下拍我背上。\n\n刚才闲着没事又出去了一趟",
+          "likes": 40,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/clap.webp",
+              "alt": "守宫闭眼笑着坐起，两只前爪在胸前相拍，旁边有黄色拍击线。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-30T09:05:56.785Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "1999747a9e837e1128ff43e564e3f09dcb271a017aff7866b0a265960c44d9b5",
+      "planDigest": "0ec040266f92647985f05142b36959bee9c523c390b26239e78ec1afc017ed15",
+      "posts": [
+        {
+          "id": "gsm-20261230090058-57f5d04e-20995f9495d6",
+          "author": "guest-a5cc9ca93954bef9",
+          "guest": {
+            "name": "1688林檎"
+          },
+          "createdAt": "2026-12-29T23:32:40.424Z",
+          "replyTo": null,
+          "text": "今天的词是 SQUAMOSE，覆有鳞片的。\n\n配图就用我自己这一小截。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261230090058-57f5d04e-20995f9495d6/media/scales.webp",
+              "alt": "深灰石面上，守宫黄褐相间的一小截皮肤，鳞片一颗颗隆起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261230090058-57f5d04e-3154c03d71ee",
+          "author": "guest-1920c60f99a7c2cd",
+          "guest": {
+            "name": "4854石头"
+          },
+          "createdAt": "2026-12-30T01:10:37.430Z",
+          "replyTo": null,
+          "text": "洞口那片破叶子今天终于给拿走了！这几天每回出去都得拿脑袋往上顶，好不容易钻过去了，它还要啪一下拍我背上。\n\n刚才闲着没事又出去了一趟",
+          "likes": 40,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/clap.webp",
+              "alt": "守宫闭眼笑着坐起，两只前爪在胸前相拍，旁边有黄色拍击线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261230090058-57f5d04e-42c3bc2cc88a",
+          "author": "guest-9ac0e8a73b091624",
+          "guest": {
+            "name": "7658YY"
+          },
+          "createdAt": "2026-12-30T03:42:26.933Z",
+          "replyTo": null,
+          "text": "趴在树枝上歇着的鬣蜥\n\n图源 [Makuahine Pa'i Ki'i](https://commons.wikimedia.org/?curid=26563500) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · 全幅缩小并转为 WebP",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261230090058-57f5d04e-42c3bc2cc88a/media/branch.webp",
+              "alt": "绿鬣蜥侧身伏在树枝上，前爪垂在枝旁，下颌有块圆形大鳞。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-30T09:06:33.210Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "1999747a9e837e1128ff43e564e3f09dcb271a017aff7866b0a265960c44d9b5",
+      "planDigest": "0ec040266f92647985f05142b36959bee9c523c390b26239e78ec1afc017ed15",
+      "posts": [
+        {
+          "id": "gsm-20261230090058-57f5d04e-20995f9495d6",
+          "author": "guest-a5cc9ca93954bef9",
+          "guest": {
+            "name": "1688林檎"
+          },
+          "createdAt": "2026-12-29T23:32:40.424Z",
+          "replyTo": null,
+          "text": "今天的词是 SQUAMOSE，覆有鳞片的。\n\n配图就用我自己这一小截。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261230090058-57f5d04e-20995f9495d6/media/scales.webp",
+              "alt": "深灰石面上，守宫黄褐相间的一小截皮肤，鳞片一颗颗隆起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261230090058-57f5d04e-3154c03d71ee",
+          "author": "guest-1920c60f99a7c2cd",
+          "guest": {
+            "name": "4854石头"
+          },
+          "createdAt": "2026-12-30T01:10:37.430Z",
+          "replyTo": null,
+          "text": "洞口那片破叶子今天终于给拿走了！这几天每回出去都得拿脑袋往上顶，好不容易钻过去了，它还要啪一下拍我背上。\n\n刚才闲着没事又出去了一趟",
+          "likes": 40,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/clap.webp",
+              "alt": "守宫闭眼笑着坐起，两只前爪在胸前相拍，旁边有黄色拍击线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261230090058-57f5d04e-42c3bc2cc88a",
+          "author": "guest-9ac0e8a73b091624",
+          "guest": {
+            "name": "7658YY"
+          },
+          "createdAt": "2026-12-30T03:42:26.933Z",
+          "replyTo": null,
+          "text": "趴在树枝上歇着的鬣蜥\n\n摄影 Makuahine Pa'i Ki'i\nhttps://commons.wikimedia.org/?curid=26563500\nCC BY 2.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by/2.0/",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261230090058-57f5d04e-42c3bc2cc88a/media/branch.webp",
+              "alt": "绿鬣蜥侧身伏在树枝上，前爪垂在枝旁，下颌有块圆形大鳞。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-30T09:06:33.512Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "1999747a9e837e1128ff43e564e3f09dcb271a017aff7866b0a265960c44d9b5",
+      "planDigest": "0ec040266f92647985f05142b36959bee9c523c390b26239e78ec1afc017ed15",
+      "posts": [
+        {
+          "id": "gsm-20261230090058-57f5d04e-20995f9495d6",
+          "author": "guest-a5cc9ca93954bef9",
+          "guest": {
+            "name": "1688林檎"
+          },
+          "createdAt": "2026-12-29T23:32:40.424Z",
+          "replyTo": null,
+          "text": "今天的词是 SQUAMOSE，覆有鳞片的。\n\n配图就用我自己这一小截。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261230090058-57f5d04e-20995f9495d6/media/scales.webp",
+              "alt": "深灰石面上，守宫黄褐相间的一小截皮肤，鳞片一颗颗隆起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261230090058-57f5d04e-3154c03d71ee",
+          "author": "guest-1920c60f99a7c2cd",
+          "guest": {
+            "name": "4854石头"
+          },
+          "createdAt": "2026-12-30T01:10:37.430Z",
+          "replyTo": null,
+          "text": "洞口那片破叶子今天终于给拿走了！这几天每回出去都得拿脑袋往上顶，好不容易钻过去了，它还要啪一下拍我背上。\n\n刚才闲着没事又出去了一趟",
+          "likes": 40,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/clap.webp",
+              "alt": "守宫闭眼笑着坐起，两只前爪在胸前相拍，旁边有黄色拍击线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261230090058-57f5d04e-42c3bc2cc88a",
+          "author": "guest-9ac0e8a73b091624",
+          "guest": {
+            "name": "7658YY"
+          },
+          "createdAt": "2026-12-30T03:42:26.933Z",
+          "replyTo": null,
+          "text": "趴在树枝上歇着的鬣蜥\n\n摄影 Makuahine Pa'i Ki'i\nhttps://commons.wikimedia.org/?curid=26563500\nCC BY 2.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by/2.0/",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261230090058-57f5d04e-42c3bc2cc88a/media/branch.webp",
+              "alt": "绿鬣蜥侧身伏在树枝上，前爪垂在枝旁，下颌有块圆形大鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261230090058-57f5d04e-04",
+          "author": "guest-397d1b356bb247ba",
+          "guest": {
+            "name": "88_6034"
+          },
+          "createdAt": "2026-12-29T09:06:49.185Z",
+          "replyTo": "gsm-20261229090403-54aba568-05",
+          "text": "嗯，第二下还来回蹭了蹭。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-30T09:07:14.830Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "1999747a9e837e1128ff43e564e3f09dcb271a017aff7866b0a265960c44d9b5",
+      "planDigest": "0ec040266f92647985f05142b36959bee9c523c390b26239e78ec1afc017ed15",
+      "posts": [
+        {
+          "id": "gsm-20261230090058-57f5d04e-20995f9495d6",
+          "author": "guest-a5cc9ca93954bef9",
+          "guest": {
+            "name": "1688林檎"
+          },
+          "createdAt": "2026-12-29T23:32:40.424Z",
+          "replyTo": null,
+          "text": "今天的词是 SQUAMOSE，覆有鳞片的。\n\n配图就用我自己这一小截。",
+          "likes": 8,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261230090058-57f5d04e-20995f9495d6/media/scales.webp",
+              "alt": "深灰石面上，守宫黄褐相间的一小截皮肤，鳞片一颗颗隆起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261230090058-57f5d04e-3154c03d71ee",
+          "author": "guest-1920c60f99a7c2cd",
+          "guest": {
+            "name": "4854石头"
+          },
+          "createdAt": "2026-12-30T01:10:37.430Z",
+          "replyTo": null,
+          "text": "洞口那片破叶子今天终于给拿走了！这几天每回出去都得拿脑袋往上顶，好不容易钻过去了，它还要啪一下拍我背上。\n\n刚才闲着没事又出去了一趟",
+          "likes": 40,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/clap.webp",
+              "alt": "守宫闭眼笑着坐起，两只前爪在胸前相拍，旁边有黄色拍击线。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261230090058-57f5d04e-42c3bc2cc88a",
+          "author": "guest-9ac0e8a73b091624",
+          "guest": {
+            "name": "7658YY"
+          },
+          "createdAt": "2026-12-30T03:42:26.933Z",
+          "replyTo": null,
+          "text": "趴在树枝上歇着的鬣蜥\n\n摄影 Makuahine Pa'i Ki'i\nhttps://commons.wikimedia.org/?curid=26563500\nCC BY 2.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by/2.0/",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261230090058-57f5d04e-42c3bc2cc88a/media/branch.webp",
+              "alt": "绿鬣蜥侧身伏在树枝上，前爪垂在枝旁，下颌有块圆形大鳞。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261230090058-57f5d04e-04",
+          "author": "guest-397d1b356bb247ba",
+          "guest": {
+            "name": "88_6034"
+          },
+          "createdAt": "2026-12-29T09:06:49.185Z",
+          "replyTo": "gsm-20261229090403-54aba568-05",
+          "text": "嗯，第二下还来回蹭了蹭。",
+          "likes": 6,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/disgust.webp",
+              "alt": "守宫皱嘴斜眼，一只前爪朝外推开，另一只前爪撑地，尾巴横在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-30T09:07:15.093Z"
+    }
+  ]
+}
