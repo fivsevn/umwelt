@@ -57,47 +57,37 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-29 12:56:58（北京时间）
+采集时间：2026-12-30 11:43:44（北京时间）
 
 ### 讨论 1
 
-1. **发言者 1**：Researchers documented synthetic microplastics inside freshly laid olive ridley sea turtle \(Lepidochelys olivacea\) eggs collected directly from nesting females on the Pacific coast of Panama, providing the first direct evidence of pre-oviposition plastic transfer into sea turtle eggs.  
-   \[链接隐去\]
+1. **发言者 1**：Before bed, check the lid. Snakes and geckos are better at getting out than you'd think, and a pair of screen clips beats a night spent searching behind the fridge.  
+   \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 2
 
-1. **发言者 1**：Iguana resting on a branch  
+1. **发言者 1**：Chinese Crocodile Lizard \(Shinisaurus crocodilurus\)  
+     
+   This endangered lizard is nicknamed the lizard of great sleepiness because when temperatures drop it slips into brumation and sleeps for months, and it is the last surviving species of a family that dates back more than 100 million years.  
+     
+   Population: About 1,000 individuals remaining in the wild  
+     
+   Photo: TimVickers, public domain, via Wikimedia Commons  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 3
 
-1. **发言者 1**：A very tolerant 4 cm. gecko.  
-   For scale, background is a roll of paper towel.  
+1. **发言者 1**：First reptile? Put your money into heating, lighting and a good thermometer first. The fancy decor can come later. Your gecko won't judge.  
+   \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 4
 
-1. **发言者 1**：An ancient ocean full of giant predators reveals a surprising twist in evolution  
-   Researchers uncovered an incredibly diverse ancient marine ecosystem where giant reptiles, sharks, and other creatures thrived as older evolutionary groups approached extinction and newer ones emerged. They call this previously unrecognized pattern a "Biotic Inflection," suggesting that major transformations in life can occur without massextinctions.   
-   \[链接隐去\]
+1. **发言者 1**：Iguana resting on a branch  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 5
-
-1. **发言者 1**：Turquoise Dwarf Gecko \(Lygodactylus williamsi\)  
-     
-   Only dominant males wear the electric turquoise-blue colour, while females and subordinate males stay greenish-bronze, and the whole species lives almost entirely on screwpine trees in a few tiny Tanzanian forests.  
-     
-   Population: About 150,000 adult individuals in Kimboza Forest Reserve \(2009 estimate\)  
-     
-   Photo: Esther Böck; AnimalBase.info, CC BY-SA 3.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 6
-
-1. **发言者 1**：Crested Anole \(?\)  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 7
 
 父回复关系未提供。
 
@@ -129,7 +119,60 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 2. **发言者 2**：That looks amazing\!
 
+3. **发言者 3**：\[引用开始，目标未知\]  
+     
+   	  
+   		  
+   	  
+   	  
+   		  
+   		  
+   			I’ll add more details later but here’s my recent panther bioactive build.  It’s a Dubia Enclosure that I modified with lower vents etc.   
+     
+   View attachment 370934View attachment 370935View attachment 370936  
+   		  
+     
+   		Click to expand...  
+     
+   	  
+     
+   \[引用结束\]  
+   Beautiful, well done
+
+### 讨论 6
+
+1. **发言者 1**：Ricord's Rock Iguana \(Cyclura ricordii\)  
+     
+   Hispaniola is the only island on Earth with two rock iguana species, and Ricord's rock iguana shares it with the rhinoceros iguana, the only place two rock iguanas coexist.  
+     
+   Population: About 3,000-4,000 mature individuals \(IUCN\)  
+     
+   Photo: Yolanda M. Leon, CC BY 3.0, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 7
+
+1. **发言者 1**：Turquoise Dwarf Gecko \(Lygodactylus williamsi\)  
+     
+   Only dominant males wear the electric turquoise-blue colour, while females and subordinate males stay greenish-bronze, and the whole species lives almost entirely on screwpine trees in a few tiny Tanzanian forests.  
+     
+   Population: About 150,000 adult individuals in Kimboza Forest Reserve \(2009 estimate\)  
+     
+   Photo: Esther Böck; AnimalBase.info, CC BY-SA 3.0, via Wikimedia Commons  
+   \[图片或视频省略，未读取画面\]
+
 ### 讨论 8
+
+1. **发言者 1**：Grand Cayman Blue Iguana \(Cyclura lewisi\)  
+     
+   One of the longest-living lizards on Earth, it can live up to 69 years, remarkable for an animal that was down to fewer than 15 in the wild in 2003.  
+     
+   Population: 443 mature individuals in the wild \(IUCN Red List\)  
+     
+   Photo: Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons: \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 9
 
 1. **发言者 1**：I know it's not festive but we went to the zoo for Christmas and I saw this wonderfully flat lil gecko and I have to share 😄  
    \[图片或视频省略，未读取画面\]
@@ -144,21 +187,15 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 6. **发言者 4**（回复第 5 条）：发言者 1 Do you think it would mind being made up to look like Lygodactylus williamsi?
 
-### 讨论 9
-
-1. **发言者 1**：Ricord's Rock Iguana \(Cyclura ricordii\)  
-     
-   Hispaniola is the only island on Earth with two rock iguana species, and Ricord's rock iguana shares it with the rhinoceros iguana, the only place two rock iguanas coexist.  
-     
-   Population: About 3,000-4,000 mature individuals \(IUCN\)  
-     
-   Photo: Yolanda M. Leon, CC BY 3.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
-
 ### 讨论 10
 
-1. **发言者 1**：Obtained from: \[链接隐去\]  
-   sound on\!\!\!  
+1. **发言者 1**：Leatherback Sea Turtle \(Dermochelys coriacea\)  
+     
+   The leatherback is the only sea turtle with no hard shell, and every adult has a unique pink spot on top of its head, like a fingerprint.  
+     
+   Population: More than 30,000 nesting females worldwide  
+     
+   Photo: National Oceanic and Atmospheric Administration \(NOAA\), \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 11
@@ -167,5 +204,13 @@ node gsm/tools/engine/collect-gecko-opinions.js
      
    Read the definition and see more interesting words paired with beautiful photos at \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
+
+### 讨论 12
+
+1. **发言者 1**：Researchers documented synthetic microplastics inside freshly laid olive ridley sea turtle \(Lepidochelys olivacea\) eggs collected directly from nesting females on the Pacific coast of Panama, providing the first direct evidence of pre-oviposition plastic transfer into sea turtle eggs.  
+   \[链接隐去\]
+
+2. **发言者 2**（回复第 1 条）：Luttons massivement contre la pollution plastique de nos mers et océans \!  
+   发言者 1
 
 <!-- samples:end -->
