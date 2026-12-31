@@ -1,0 +1,654 @@
+{
+  "version": 1,
+  "operationId": "gsm-20261231090454-d0df8ee4",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "7a3a87fba5b92e8401a05c3056ee1643df6f6de90df21316cfca3645a0b1f4f7",
+      "planDigest": "9b77399bd362b6322564c590100f2bc5394ce68e215cc60be04ef41c9b76336b",
+      "posts": [
+        {
+          "id": "gsm-20261231090454-d0df8ee4-2f860b237eae",
+          "author": "leafback7",
+          "createdAt": "2026-12-31T04:38:08.255Z",
+          "replyTo": null,
+          "text": "暹罗鳄（Crocodylus siamensis）\n\n刚出壳的小鳄鱼，从窝里到水里这段路，是妈妈用嘴叼着走的。读到这儿我又回头看了看图里那一排牙。\n\n《大英百科全书》说，暹罗鳄攻击人的报道蛮少，野外估计还有500到1000只。\n\n图里这只在莫斯科动物园。摄影 [Rigelus](https://commons.wikimedia.org/?curid=31581404)，[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，已缩小并转为 WebP。",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-2f860b237eae/media/zoo.webp",
+              "alt": "莫斯科动物园的暹罗鳄侧身趴在水边的浅色岩石上，吻部朝右，嘴边露出一排牙齿，后面是绿竹。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-31T09:06:40.426Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7a3a87fba5b92e8401a05c3056ee1643df6f6de90df21316cfca3645a0b1f4f7",
+      "planDigest": "9b77399bd362b6322564c590100f2bc5394ce68e215cc60be04ef41c9b76336b",
+      "posts": [
+        {
+          "id": "gsm-20261231090454-d0df8ee4-2f860b237eae",
+          "author": "leafback7",
+          "createdAt": "2026-12-31T04:38:08.255Z",
+          "replyTo": null,
+          "text": "暹罗鳄（Crocodylus siamensis）\n\n刚出壳的小鳄鱼，从窝里到水里这段路，是妈妈用嘴叼着走的。读到这儿我又回头看了看图里那一排牙。\n\n《大英百科全书》说，暹罗鳄攻击人的报道蛮少，野外估计还有500到1000只。\n\n图里这只在莫斯科动物园。\n摄影 Rigelus\nhttps://commons.wikimedia.org/?curid=31581404\nCC BY-SA 3.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by-sa/3.0/",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-2f860b237eae/media/zoo.webp",
+              "alt": "莫斯科动物园的暹罗鳄侧身趴在水边的浅色岩石上，吻部朝右，嘴边露出一排牙齿，后面是绿竹。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-31T09:06:40.532Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "7a3a87fba5b92e8401a05c3056ee1643df6f6de90df21316cfca3645a0b1f4f7",
+      "planDigest": "9b77399bd362b6322564c590100f2bc5394ce68e215cc60be04ef41c9b76336b",
+      "posts": [
+        {
+          "id": "gsm-20261231090454-d0df8ee4-2f860b237eae",
+          "author": "leafback7",
+          "createdAt": "2026-12-31T04:38:08.255Z",
+          "replyTo": null,
+          "text": "暹罗鳄（Crocodylus siamensis）\n\n刚出壳的小鳄鱼，从窝里到水里这段路，是妈妈用嘴叼着走的。读到这儿我又回头看了看图里那一排牙。\n\n《大英百科全书》说，暹罗鳄攻击人的报道蛮少，野外估计还有500到1000只。\n\n图里这只在莫斯科动物园。\n摄影 Rigelus\nhttps://commons.wikimedia.org/?curid=31581404\nCC BY-SA 3.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by-sa/3.0/",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-2f860b237eae/media/zoo.webp",
+              "alt": "莫斯科动物园的暹罗鳄侧身趴在水边的浅色岩石上，吻部朝右，嘴边露出一排牙齿，后面是绿竹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "author": "mango27",
+          "createdAt": "2026-12-31T06:24:18.490Z",
+          "replyTo": null,
+          "text": "哪儿都扒拉平了，偏偏肚子底下留了粒最大的。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-31T09:07:14.642Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7a3a87fba5b92e8401a05c3056ee1643df6f6de90df21316cfca3645a0b1f4f7",
+      "planDigest": "9b77399bd362b6322564c590100f2bc5394ce68e215cc60be04ef41c9b76336b",
+      "posts": [
+        {
+          "id": "gsm-20261231090454-d0df8ee4-2f860b237eae",
+          "author": "leafback7",
+          "createdAt": "2026-12-31T04:38:08.255Z",
+          "replyTo": null,
+          "text": "暹罗鳄（Crocodylus siamensis）\n\n刚出壳的小鳄鱼，从窝里到水里这段路，是妈妈用嘴叼着走的。读到这儿我又回头看了看图里那一排牙。\n\n《大英百科全书》说，暹罗鳄攻击人的报道蛮少，野外估计还有500到1000只。\n\n图里这只在莫斯科动物园。\n摄影 Rigelus\nhttps://commons.wikimedia.org/?curid=31581404\nCC BY-SA 3.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by-sa/3.0/",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-2f860b237eae/media/zoo.webp",
+              "alt": "莫斯科动物园的暹罗鳄侧身趴在水边的浅色岩石上，吻部朝右，嘴边露出一排牙齿，后面是绿竹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "author": "mango27",
+          "createdAt": "2026-12-31T06:24:18.490Z",
+          "replyTo": null,
+          "text": "扒拉半天，最大那粒还硌在我肚子底下。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-31T09:07:14.795Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "7a3a87fba5b92e8401a05c3056ee1643df6f6de90df21316cfca3645a0b1f4f7",
+      "planDigest": "9b77399bd362b6322564c590100f2bc5394ce68e215cc60be04ef41c9b76336b",
+      "posts": [
+        {
+          "id": "gsm-20261231090454-d0df8ee4-2f860b237eae",
+          "author": "leafback7",
+          "createdAt": "2026-12-31T04:38:08.255Z",
+          "replyTo": null,
+          "text": "暹罗鳄（Crocodylus siamensis）\n\n刚出壳的小鳄鱼，从窝里到水里这段路，是妈妈用嘴叼着走的。读到这儿我又回头看了看图里那一排牙。\n\n《大英百科全书》说，暹罗鳄攻击人的报道蛮少，野外估计还有500到1000只。\n\n图里这只在莫斯科动物园。\n摄影 Rigelus\nhttps://commons.wikimedia.org/?curid=31581404\nCC BY-SA 3.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by-sa/3.0/",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-2f860b237eae/media/zoo.webp",
+              "alt": "莫斯科动物园的暹罗鳄侧身趴在水边的浅色岩石上，吻部朝右，嘴边露出一排牙齿，后面是绿竹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "author": "mango27",
+          "createdAt": "2026-12-31T06:24:18.490Z",
+          "replyTo": null,
+          "text": "扒拉半天，最大那粒还硌在我肚子底下。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-03",
+          "author": "peachcrumble",
+          "createdAt": "2026-12-31T06:25:47.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "我最烦刚趴下就得又撑起来。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-31T09:07:44.742Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7a3a87fba5b92e8401a05c3056ee1643df6f6de90df21316cfca3645a0b1f4f7",
+      "planDigest": "9b77399bd362b6322564c590100f2bc5394ce68e215cc60be04ef41c9b76336b",
+      "posts": [
+        {
+          "id": "gsm-20261231090454-d0df8ee4-2f860b237eae",
+          "author": "leafback7",
+          "createdAt": "2026-12-31T04:38:08.255Z",
+          "replyTo": null,
+          "text": "暹罗鳄（Crocodylus siamensis）\n\n刚出壳的小鳄鱼，从窝里到水里这段路，是妈妈用嘴叼着走的。读到这儿我又回头看了看图里那一排牙。\n\n《大英百科全书》说，暹罗鳄攻击人的报道蛮少，野外估计还有500到1000只。\n\n图里这只在莫斯科动物园。\n摄影 Rigelus\nhttps://commons.wikimedia.org/?curid=31581404\nCC BY-SA 3.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by-sa/3.0/",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-2f860b237eae/media/zoo.webp",
+              "alt": "莫斯科动物园的暹罗鳄侧身趴在水边的浅色岩石上，吻部朝右，嘴边露出一排牙齿，后面是绿竹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "author": "mango27",
+          "createdAt": "2026-12-31T06:24:18.490Z",
+          "replyTo": null,
+          "text": "扒拉半天，最大那粒还硌在我肚子底下。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-03",
+          "author": "peachcrumble",
+          "createdAt": "2026-12-31T06:25:47.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "我最烦刚趴下就又得撑起来。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-31T09:07:44.847Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "7a3a87fba5b92e8401a05c3056ee1643df6f6de90df21316cfca3645a0b1f4f7",
+      "planDigest": "9b77399bd362b6322564c590100f2bc5394ce68e215cc60be04ef41c9b76336b",
+      "posts": [
+        {
+          "id": "gsm-20261231090454-d0df8ee4-2f860b237eae",
+          "author": "leafback7",
+          "createdAt": "2026-12-31T04:38:08.255Z",
+          "replyTo": null,
+          "text": "暹罗鳄（Crocodylus siamensis）\n\n刚出壳的小鳄鱼，从窝里到水里这段路，是妈妈用嘴叼着走的。读到这儿我又回头看了看图里那一排牙。\n\n《大英百科全书》说，暹罗鳄攻击人的报道蛮少，野外估计还有500到1000只。\n\n图里这只在莫斯科动物园。\n摄影 Rigelus\nhttps://commons.wikimedia.org/?curid=31581404\nCC BY-SA 3.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by-sa/3.0/",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-2f860b237eae/media/zoo.webp",
+              "alt": "莫斯科动物园的暹罗鳄侧身趴在水边的浅色岩石上，吻部朝右，嘴边露出一排牙齿，后面是绿竹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "author": "mango27",
+          "createdAt": "2026-12-31T06:24:18.490Z",
+          "replyTo": null,
+          "text": "扒拉半天，最大那粒还硌在我肚子底下。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-03",
+          "author": "peachcrumble",
+          "createdAt": "2026-12-31T06:25:47.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "我最烦刚趴下就又得撑起来。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-04",
+          "author": "guest-d8c227d84e422ad9",
+          "guest": {
+            "name": "7789kiwi"
+          },
+          "createdAt": "2026-12-31T06:42:21.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "你倒是挪挪肚子啊，光扒拉有啥用",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-31T09:08:03.657Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7a3a87fba5b92e8401a05c3056ee1643df6f6de90df21316cfca3645a0b1f4f7",
+      "planDigest": "9b77399bd362b6322564c590100f2bc5394ce68e215cc60be04ef41c9b76336b",
+      "posts": [
+        {
+          "id": "gsm-20261231090454-d0df8ee4-2f860b237eae",
+          "author": "leafback7",
+          "createdAt": "2026-12-31T04:38:08.255Z",
+          "replyTo": null,
+          "text": "暹罗鳄（Crocodylus siamensis）\n\n刚出壳的小鳄鱼，从窝里到水里这段路，是妈妈用嘴叼着走的。读到这儿我又回头看了看图里那一排牙。\n\n《大英百科全书》说，暹罗鳄攻击人的报道蛮少，野外估计还有500到1000只。\n\n图里这只在莫斯科动物园。\n摄影 Rigelus\nhttps://commons.wikimedia.org/?curid=31581404\nCC BY-SA 3.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by-sa/3.0/",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-2f860b237eae/media/zoo.webp",
+              "alt": "莫斯科动物园的暹罗鳄侧身趴在水边的浅色岩石上，吻部朝右，嘴边露出一排牙齿，后面是绿竹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "author": "mango27",
+          "createdAt": "2026-12-31T06:24:18.490Z",
+          "replyTo": null,
+          "text": "扒拉半天，最大那粒还硌在我肚子底下。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-03",
+          "author": "peachcrumble",
+          "createdAt": "2026-12-31T06:25:47.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "我最烦刚趴下就又得撑起来。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-04",
+          "author": "guest-d8c227d84e422ad9",
+          "guest": {
+            "name": "7789kiwi"
+          },
+          "createdAt": "2026-12-31T06:42:21.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "你倒是挪挪肚子啊，光扒拉有啥用",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-31T09:08:03.831Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "7a3a87fba5b92e8401a05c3056ee1643df6f6de90df21316cfca3645a0b1f4f7",
+      "planDigest": "9b77399bd362b6322564c590100f2bc5394ce68e215cc60be04ef41c9b76336b",
+      "posts": [
+        {
+          "id": "gsm-20261231090454-d0df8ee4-2f860b237eae",
+          "author": "leafback7",
+          "createdAt": "2026-12-31T04:38:08.255Z",
+          "replyTo": null,
+          "text": "暹罗鳄（Crocodylus siamensis）\n\n刚出壳的小鳄鱼，从窝里到水里这段路，是妈妈用嘴叼着走的。读到这儿我又回头看了看图里那一排牙。\n\n《大英百科全书》说，暹罗鳄攻击人的报道蛮少，野外估计还有500到1000只。\n\n图里这只在莫斯科动物园。\n摄影 Rigelus\nhttps://commons.wikimedia.org/?curid=31581404\nCC BY-SA 3.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by-sa/3.0/",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-2f860b237eae/media/zoo.webp",
+              "alt": "莫斯科动物园的暹罗鳄侧身趴在水边的浅色岩石上，吻部朝右，嘴边露出一排牙齿，后面是绿竹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "author": "mango27",
+          "createdAt": "2026-12-31T06:24:18.490Z",
+          "replyTo": null,
+          "text": "扒拉半天，最大那粒还硌在我肚子底下。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-03",
+          "author": "peachcrumble",
+          "createdAt": "2026-12-31T06:25:47.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "我最烦刚趴下就又得撑起来。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-04",
+          "author": "guest-d8c227d84e422ad9",
+          "guest": {
+            "name": "7789kiwi"
+          },
+          "createdAt": "2026-12-31T06:42:21.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "你倒是挪挪肚子啊，光扒拉有啥用",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-05",
+          "author": "guest-82a9f65f3948a626",
+          "guest": {
+            "name": "5581七号"
+          },
+          "createdAt": "2026-12-31T06:45:10.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-04",
+          "text": "你说往哪儿挪啊？我这儿就图里这么宽，往里挪是能挪，得把头扭过来贴着里头那面墙，我还想朝外看呢。上回有一粒正好硌在我后腿前头，我都挪到半截身子在洞外了，趴了一会儿嫌亮，又退回来扒拉。你们那儿都能并排趴俩吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-96ea9d996f43/media/space.webp",
+              "alt": "窄洞俯视草图，黄底带斑点的守宫朝右边的洞口趴着，四脚贴近洞壁。后腿前面露出一颗棕色小粒，外面画了红圈。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-31T09:09:32.102Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7a3a87fba5b92e8401a05c3056ee1643df6f6de90df21316cfca3645a0b1f4f7",
+      "planDigest": "9b77399bd362b6322564c590100f2bc5394ce68e215cc60be04ef41c9b76336b",
+      "posts": [
+        {
+          "id": "gsm-20261231090454-d0df8ee4-2f860b237eae",
+          "author": "leafback7",
+          "createdAt": "2026-12-31T04:38:08.255Z",
+          "replyTo": null,
+          "text": "暹罗鳄（Crocodylus siamensis）\n\n刚出壳的小鳄鱼，从窝里到水里这段路，是妈妈用嘴叼着走的。读到这儿我又回头看了看图里那一排牙。\n\n《大英百科全书》说，暹罗鳄攻击人的报道蛮少，野外估计还有500到1000只。\n\n图里这只在莫斯科动物园。\n摄影 Rigelus\nhttps://commons.wikimedia.org/?curid=31581404\nCC BY-SA 3.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by-sa/3.0/",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-2f860b237eae/media/zoo.webp",
+              "alt": "莫斯科动物园的暹罗鳄侧身趴在水边的浅色岩石上，吻部朝右，嘴边露出一排牙齿，后面是绿竹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "author": "mango27",
+          "createdAt": "2026-12-31T06:24:18.490Z",
+          "replyTo": null,
+          "text": "扒拉半天，最大那粒还硌在我肚子底下。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-03",
+          "author": "peachcrumble",
+          "createdAt": "2026-12-31T06:25:47.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "我最烦刚趴下就又得撑起来。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-04",
+          "author": "guest-d8c227d84e422ad9",
+          "guest": {
+            "name": "7789kiwi"
+          },
+          "createdAt": "2026-12-31T06:42:21.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "你倒是挪挪肚子啊，光扒拉有啥用",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-05",
+          "author": "guest-82a9f65f3948a626",
+          "guest": {
+            "name": "5581七号"
+          },
+          "createdAt": "2026-12-31T06:45:10.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-04",
+          "text": "你说往哪儿挪啊？我这儿就图里这么宽。掉个头倒是行，我还想朝外看呢。\n\n上回有一粒正好硌在我后腿前头，我都挪到半截身子在洞外了，趴了一会儿嫌亮，又退回来扒拉。你们那儿都能并排趴俩吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-96ea9d996f43/media/space.webp",
+              "alt": "窄洞俯视草图，黄底带斑点的守宫朝右边的洞口趴着，四脚贴近洞壁。后腿前面露出一颗棕色小粒，外面画了红圈。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2026-12-31T09:09:32.218Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "7a3a87fba5b92e8401a05c3056ee1643df6f6de90df21316cfca3645a0b1f4f7",
+      "planDigest": "9b77399bd362b6322564c590100f2bc5394ce68e215cc60be04ef41c9b76336b",
+      "posts": [
+        {
+          "id": "gsm-20261231090454-d0df8ee4-2f860b237eae",
+          "author": "leafback7",
+          "createdAt": "2026-12-31T04:38:08.255Z",
+          "replyTo": null,
+          "text": "暹罗鳄（Crocodylus siamensis）\n\n刚出壳的小鳄鱼，从窝里到水里这段路，是妈妈用嘴叼着走的。读到这儿我又回头看了看图里那一排牙。\n\n《大英百科全书》说，暹罗鳄攻击人的报道蛮少，野外估计还有500到1000只。\n\n图里这只在莫斯科动物园。\n摄影 Rigelus\nhttps://commons.wikimedia.org/?curid=31581404\nCC BY-SA 3.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by-sa/3.0/",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-2f860b237eae/media/zoo.webp",
+              "alt": "莫斯科动物园的暹罗鳄侧身趴在水边的浅色岩石上，吻部朝右，嘴边露出一排牙齿，后面是绿竹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "author": "mango27",
+          "createdAt": "2026-12-31T06:24:18.490Z",
+          "replyTo": null,
+          "text": "扒拉半天，最大那粒还硌在我肚子底下。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-03",
+          "author": "peachcrumble",
+          "createdAt": "2026-12-31T06:25:47.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "我最烦刚趴下就又得撑起来。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-04",
+          "author": "guest-d8c227d84e422ad9",
+          "guest": {
+            "name": "7789kiwi"
+          },
+          "createdAt": "2026-12-31T06:42:21.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "你倒是挪挪肚子啊，光扒拉有啥用",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-05",
+          "author": "guest-82a9f65f3948a626",
+          "guest": {
+            "name": "5581七号"
+          },
+          "createdAt": "2026-12-31T06:45:10.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-04",
+          "text": "你说往哪儿挪啊？我这儿就图里这么宽。掉个头倒是行，我还想朝外看呢。\n\n上回有一粒正好硌在我后腿前头，我都挪到半截身子在洞外了，趴了一会儿嫌亮，又退回来扒拉。你们那儿都能并排趴俩吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-96ea9d996f43/media/space.webp",
+              "alt": "窄洞俯视草图，黄底带斑点的守宫朝右边的洞口趴着，四脚贴近洞壁。后腿前面露出一颗棕色小粒，外面画了红圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-06",
+          "author": "guest-d8c227d84e422ad9",
+          "guest": {
+            "name": "7789kiwi"
+          },
+          "createdAt": "2026-12-31T06:57:26.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-05",
+          "text": "谁说让你横着挪了，往后退点儿也硌啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-31T09:10:11.000Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "7a3a87fba5b92e8401a05c3056ee1643df6f6de90df21316cfca3645a0b1f4f7",
+      "planDigest": "9b77399bd362b6322564c590100f2bc5394ce68e215cc60be04ef41c9b76336b",
+      "posts": [
+        {
+          "id": "gsm-20261231090454-d0df8ee4-2f860b237eae",
+          "author": "leafback7",
+          "createdAt": "2026-12-31T04:38:08.255Z",
+          "replyTo": null,
+          "text": "暹罗鳄（Crocodylus siamensis）\n\n刚出壳的小鳄鱼，从窝里到水里这段路，是妈妈用嘴叼着走的。读到这儿我又回头看了看图里那一排牙。\n\n《大英百科全书》说，暹罗鳄攻击人的报道蛮少，野外估计还有500到1000只。\n\n图里这只在莫斯科动物园。\n摄影 Rigelus\nhttps://commons.wikimedia.org/?curid=31581404\nCC BY-SA 3.0（缩小转 WebP）\nhttps://creativecommons.org/licenses/by-sa/3.0/",
+          "likes": 11,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-2f860b237eae/media/zoo.webp",
+              "alt": "莫斯科动物园的暹罗鳄侧身趴在水边的浅色岩石上，吻部朝右，嘴边露出一排牙齿，后面是绿竹。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "author": "mango27",
+          "createdAt": "2026-12-31T06:24:18.490Z",
+          "replyTo": null,
+          "text": "扒拉半天，最大那粒还硌在我肚子底下。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-03",
+          "author": "peachcrumble",
+          "createdAt": "2026-12-31T06:25:47.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "我最烦刚趴下就又得撑起来。",
+          "likes": 3,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-04",
+          "author": "guest-d8c227d84e422ad9",
+          "guest": {
+            "name": "7789kiwi"
+          },
+          "createdAt": "2026-12-31T06:42:21.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-96ea9d996f43",
+          "text": "你倒是挪挪肚子啊，光扒拉有啥用",
+          "likes": 5,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-05",
+          "author": "guest-82a9f65f3948a626",
+          "guest": {
+            "name": "5581七号"
+          },
+          "createdAt": "2026-12-31T06:45:10.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-04",
+          "text": "你说往哪儿挪啊？我这儿就图里这么宽。掉个头倒是行，我还想朝外看呢。\n\n上回有一粒正好硌在我后腿前头，我都挪到半截身子在洞外了，趴了一会儿嫌亮，又退回来扒拉。你们那儿都能并排趴俩吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20261231090454-d0df8ee4-96ea9d996f43/media/space.webp",
+              "alt": "窄洞俯视草图，黄底带斑点的守宫朝右边的洞口趴着，四脚贴近洞壁。后腿前面露出一颗棕色小粒，外面画了红圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20261231090454-d0df8ee4-06",
+          "author": "guest-d8c227d84e422ad9",
+          "guest": {
+            "name": "7789kiwi"
+          },
+          "createdAt": "2026-12-31T06:57:26.490Z",
+          "replyTo": "gsm-20261231090454-d0df8ee4-05",
+          "text": "谁说让你横着挪了，往后退点儿也硌啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2026-12-31T09:10:11.132Z"
+    }
+  ]
+}
