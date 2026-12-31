@@ -57,37 +57,57 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-30 11:43:44（北京时间）
+采集时间：2026-12-31 11:53:02（北京时间）
 
 ### 讨论 1
 
-1. **发言者 1**：Before bed, check the lid. Snakes and geckos are better at getting out than you'd think, and a pair of screen clips beats a night spent searching behind the fridge.  
-   \[链接隐去\]  
+1. **发言者 1**：Ricord's Rock Iguana \(Cyclura ricordii\)  
+     
+   Hispaniola is the only island on Earth with two rock iguana species, and Ricord's rock iguana shares it with the rhinoceros iguana, the only place two rock iguanas coexist.  
+     
+   Population: About 3,000-4,000 mature individuals \(IUCN\)  
+     
+   Photo: Yolanda M. Leon, CC BY 3.0, via Wikimedia Commons  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 2
 
-1. **发言者 1**：Chinese Crocodile Lizard \(Shinisaurus crocodilurus\)  
-     
-   This endangered lizard is nicknamed the lizard of great sleepiness because when temperatures drop it slips into brumation and sleeps for months, and it is the last surviving species of a family that dates back more than 100 million years.  
-     
-   Population: About 1,000 individuals remaining in the wild  
-     
-   Photo: TimVickers, public domain, via Wikimedia Commons  
+1. **发言者 1**：I know it's not festive but we went to the zoo for Christmas and I saw this wonderfully flat lil gecko and I have to share 😄  
    \[图片或视频省略，未读取画面\]
+
+2. **发言者 2**（回复第 1 条）：发言者 1 it's pretty awesome I'd say 😁 I sometimes have my small balcony skinks rest on the outside of my kitchen window 🥲
+
+3. **发言者 3**（回复第 1 条）：发言者 1 Cute.
+
+4. **发言者 4**（回复第 1 条）：发言者 1 Geckos are amazing. I want a tattoo of one.
+
+5. **发言者 1**（回复第 4 条）：发言者 4 this one is modeling 😄
+
+6. **发言者 4**（回复第 5 条）：发言者 1 Do you think it would mind being made up to look like Lygodactylus williamsi?
 
 ### 讨论 3
 
-1. **发言者 1**：First reptile? Put your money into heating, lighting and a good thermometer first. The fancy decor can come later. Your gecko won't judge.  
+1. **发言者 1**：Heat lamp basics: fit a guard if your reptile can reach the bulb, leave a cooler end to escape to, and use a thermostat. The right wattage depends on the tank and the room, so test it before anyone moves in.  
    \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 4
 
-1. **发言者 1**：Iguana resting on a branch  
+1. **发言者 1**：Not sure which bedding to pick for a new reptile? A plain liner or paper towel is a safe start. You can see droppings clearly, and there's no loose stuff to swallow with dinner.  
+   \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 5
+
+1. **发言者 1**：🐸🐍🦎 There's over 10K reptiles species, many remain undiscovered. Our cold-blooded kin are threatened by palmoil and meat deforestation. Help them survive, be vegan and BoycottPalmOil Boycott4Wildlife \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 6
+
+1. **发言者 1**：Iguana Iguana  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 7
 
 父回复关系未提供。
 
@@ -139,78 +159,38 @@ node gsm/tools/engine/collect-gecko-opinions.js
    \[引用结束\]  
    Beautiful, well done
 
-### 讨论 6
-
-1. **发言者 1**：Ricord's Rock Iguana \(Cyclura ricordii\)  
-     
-   Hispaniola is the only island on Earth with two rock iguana species, and Ricord's rock iguana shares it with the rhinoceros iguana, the only place two rock iguanas coexist.  
-     
-   Population: About 3,000-4,000 mature individuals \(IUCN\)  
-     
-   Photo: Yolanda M. Leon, CC BY 3.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 7
-
-1. **发言者 1**：Turquoise Dwarf Gecko \(Lygodactylus williamsi\)  
-     
-   Only dominant males wear the electric turquoise-blue colour, while females and subordinate males stay greenish-bronze, and the whole species lives almost entirely on screwpine trees in a few tiny Tanzanian forests.  
-     
-   Population: About 150,000 adult individuals in Kimboza Forest Reserve \(2009 estimate\)  
-     
-   Photo: Esther Böck; AnimalBase.info, CC BY-SA 3.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
-
 ### 讨论 8
 
-1. **发言者 1**：Grand Cayman Blue Iguana \(Cyclura lewisi\)  
-     
-   One of the longest-living lizards on Earth, it can live up to 69 years, remarkable for an animal that was down to fewer than 15 in the wild in 2003.  
-     
-   Population: 443 mature individuals in the wild \(IUCN Red List\)  
-     
-   Photo: Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons: \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**：An ancient ocean full of giant predators reveals a surprising twist in evolution  
+   Researchers uncovered an incredibly diverse ancient marine ecosystem where giant reptiles, sharks, and other creatures thrived as older evolutionary groups approached extinction and newer ones emerged. They call this previously unrecognized pattern a "Biotic Inflection," suggesting that major transformations in life can occur without massextinctions.   
+   \[链接隐去\]
 
 ### 讨论 9
 
-1. **发言者 1**：I know it's not festive but we went to the zoo for Christmas and I saw this wonderfully flat lil gecko and I have to share 😄  
+1. **发言者 1**：Komodo Dragon \(Varanus komodoensis\)  
+     
+   Komodo dragons have orange, iron-enriched coatings on the serrated edges of their teeth that keep the cutting edges sharp, and their teeth are replaced about every 40 days.  
+     
+   Population: 3,014 individuals in the wild in 2015, down from 3,222 in 2013 \(Wikipedia\)  
+     
+   Photo: James Jolokia, via Wikimedia Commons \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 it's pretty awesome I'd say 😁 I sometimes have my small balcony skinks rest on the outside of my kitchen window 🥲
-
-3. **发言者 3**（回复第 1 条）：发言者 1 Cute.
-
-4. **发言者 4**（回复第 1 条）：发言者 1 Geckos are amazing. I want a tattoo of one.
-
-5. **发言者 1**（回复第 4 条）：发言者 4 this one is modeling 😄
-
-6. **发言者 4**（回复第 5 条）：发言者 1 Do you think it would mind being made up to look like Lygodactylus williamsi?
 
 ### 讨论 10
 
-1. **发言者 1**：Leatherback Sea Turtle \(Dermochelys coriacea\)  
+1. **发言者 1**：Siamese Crocodile \(Crocodylus siamensis\)  
      
-   The leatherback is the only sea turtle with no hard shell, and every adult has a unique pink spot on top of its head, like a fingerprint.  
+   Pure, unhybridised Siamese crocodiles are generally unaggressive to humans, with only four confirmed attacks and none fatal. After hatching, a mother carries her young to the water in her jaws.  
      
-   Population: More than 30,000 nesting females worldwide  
+   Population: Between 500 and 1,000 wild individuals \(Britannica\)  
      
-   Photo: National Oceanic and Atmospheric Administration \(NOAA\), \[链接隐去\]  
+   Photo: Rigelus, via Wikimedia Commons: \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 11
 
-1. **发言者 1**：My Word of the Day today is SQUAMOSE.  
-     
-   Read the definition and see more interesting words paired with beautiful photos at \[链接隐去\]  
+1. **发言者 1**：First reptile? Put your money into heating, lighting and a good thermometer first. The fancy decor can come later. Your gecko won't judge.  
+   \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
-
-### 讨论 12
-
-1. **发言者 1**：Researchers documented synthetic microplastics inside freshly laid olive ridley sea turtle \(Lepidochelys olivacea\) eggs collected directly from nesting females on the Pacific coast of Panama, providing the first direct evidence of pre-oviposition plastic transfer into sea turtle eggs.  
-   \[链接隐去\]
-
-2. **发言者 2**（回复第 1 条）：Luttons massivement contre la pollution plastique de nos mers et océans \!  
-   发言者 1
 
 <!-- samples:end -->
