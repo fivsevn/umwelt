@@ -57,57 +57,30 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2026-12-31 11:53:02（北京时间）
+采集时间：2027-01-01 12:01:37（北京时间）
 
 ### 讨论 1
 
-1. **发言者 1**：Ricord's Rock Iguana \(Cyclura ricordii\)  
-     
-   Hispaniola is the only island on Earth with two rock iguana species, and Ricord's rock iguana shares it with the rhinoceros iguana, the only place two rock iguanas coexist.  
-     
-   Population: About 3,000-4,000 mature individuals \(IUCN\)  
-     
-   Photo: Yolanda M. Leon, CC BY 3.0, via Wikimedia Commons  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**：🐍 Did you know the Black-headed Python uses its glossy, pitch-black head to absorb solar heat faster? Perfect for chilly days\! Check out community encounters on 发言者 1: \[链接隐去\] BlackHeadedPython Reptiles wildlife 发言者 1
 
 ### 讨论 2
 
-1. **发言者 1**：I know it's not festive but we went to the zoo for Christmas and I saw this wonderfully flat lil gecko and I have to share 😄  
+1. **发言者 1**：Pancake Tortoise \(Malacochersus tornieri\)  
+     
+   Instead of withdrawing into a solid shell, this tortoise has a thin, flat, flexible shell that lets it squeeze into narrow rock crevices to escape predators. It is also an unusually fast and agile climber for a tortoise.  
+     
+   Population: Observed and estimated population reductions of about 80% over the past two generations \(30 years\) and predicted for the next 15 years \(IUCN Red List\)  
+     
+   Photo: Dave Pape, via Wikimedia Commons \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
-
-2. **发言者 2**（回复第 1 条）：发言者 1 it's pretty awesome I'd say 😁 I sometimes have my small balcony skinks rest on the outside of my kitchen window 🥲
-
-3. **发言者 3**（回复第 1 条）：发言者 1 Cute.
-
-4. **发言者 4**（回复第 1 条）：发言者 1 Geckos are amazing. I want a tattoo of one.
-
-5. **发言者 1**（回复第 4 条）：发言者 4 this one is modeling 😄
-
-6. **发言者 4**（回复第 5 条）：发言者 1 Do you think it would mind being made up to look like Lygodactylus williamsi?
 
 ### 讨论 3
 
-1. **发言者 1**：Heat lamp basics: fit a guard if your reptile can reach the bulb, leave a cooler end to escape to, and use a thermostat. The right wattage depends on the tank and the room, so test it before anyone moves in.  
-   \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
+1. **发言者 1**：An ancient ocean full of giant predators reveals a surprising twist in evolution  
+   Researchers uncovered an incredibly diverse ancient marine ecosystem where giant reptiles, sharks, and other creatures thrived as older evolutionary groups approached extinction and newer ones emerged. They call this previously unrecognized pattern a "Biotic Inflection," suggesting that major transformations in life can occur without massextinctions.   
+   \[链接隐去\]
 
 ### 讨论 4
-
-1. **发言者 1**：Not sure which bedding to pick for a new reptile? A plain liner or paper towel is a safe start. You can see droppings clearly, and there's no loose stuff to swallow with dinner.  
-   \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 5
-
-1. **发言者 1**：🐸🐍🦎 There's over 10K reptiles species, many remain undiscovered. Our cold-blooded kin are threatened by palmoil and meat deforestation. Help them survive, be vegan and BoycottPalmOil Boycott4Wildlife \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 6
-
-1. **发言者 1**：Iguana Iguana  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 7
 
 父回复关系未提供。
 
@@ -159,38 +132,38 @@ node gsm/tools/engine/collect-gecko-opinions.js
    \[引用结束\]  
    Beautiful, well done
 
+### 讨论 5
+
+1. **发言者 1**：First reptile? Put your money into heating, lighting and a good thermometer first. The fancy decor can come later. Your gecko won't judge.  
+   \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 6
+
+1. **发言者 1**：I have a really small visitor tonight.  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 7
+
+1. **发言者 1**：Running a humidifier or misting by hand? Check the gauge morning and night for a week. You'll spot the dry spells quickly, and a tank that's too dry is a common reason for stuck shed.  
+   Gauges and thermometers:  
+   \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
 ### 讨论 8
 
-1. **发言者 1**：An ancient ocean full of giant predators reveals a surprising twist in evolution  
-   Researchers uncovered an incredibly diverse ancient marine ecosystem where giant reptiles, sharks, and other creatures thrived as older evolutionary groups approached extinction and newer ones emerged. They call this previously unrecognized pattern a "Biotic Inflection," suggesting that major transformations in life can occur without massextinctions.   
-   \[链接隐去\]
+1. **发言者 1**：Iguana Iguana  
+   \[图片或视频省略，未读取画面\]
 
 ### 讨论 9
 
-1. **发言者 1**：Komodo Dragon \(Varanus komodoensis\)  
-     
-   Komodo dragons have orange, iron-enriched coatings on the serrated edges of their teeth that keep the cutting edges sharp, and their teeth are replaced about every 40 days.  
-     
-   Population: 3,014 individuals in the wild in 2015, down from 3,222 in 2013 \(Wikipedia\)  
-     
-   Photo: James Jolokia, via Wikimedia Commons \[链接隐去\]  
+1. **发言者 1**：Not sure which bedding to pick for a new reptile? A plain liner or paper towel is a safe start. You can see droppings clearly, and there's no loose stuff to swallow with dinner.  
+   \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 10
 
-1. **发言者 1**：Siamese Crocodile \(Crocodylus siamensis\)  
-     
-   Pure, unhybridised Siamese crocodiles are generally unaggressive to humans, with only four confirmed attacks and none fatal. After hatching, a mother carries her young to the water in her jaws.  
-     
-   Population: Between 500 and 1,000 wild individuals \(Britannica\)  
-     
-   Photo: Rigelus, via Wikimedia Commons: \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 11
-
-1. **发言者 1**：First reptile? Put your money into heating, lighting and a good thermometer first. The fancy decor can come later. Your gecko won't judge.  
-   \[链接隐去\]  
+1. **发言者 1**：🐸🐍🦎 There's over 10K reptiles species, many remain undiscovered. Our cold-blooded kin are threatened by palmoil and meat deforestation. Help them survive, be vegan and BoycottPalmOil Boycott4Wildlife \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 <!-- samples:end -->
