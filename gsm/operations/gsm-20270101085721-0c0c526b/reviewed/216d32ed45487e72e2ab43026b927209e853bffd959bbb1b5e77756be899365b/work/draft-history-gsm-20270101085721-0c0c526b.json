@@ -1,0 +1,1720 @@
+{
+  "version": 1,
+  "operationId": "gsm-20270101085721-0c0c526b",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着下面两排新开的通气孔，顺着树皮往上看就能看见顶了。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-01T09:00:11.014Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-01T09:00:11.142Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-01T09:00:27.271Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-01T09:00:27.404Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "帮我看看这小飞虫到底在玻璃哪边啊？我都扑空两回了，它还在那儿搓腿。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-01T09:01:22.502Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "我都扑空两回了，它还在那儿搓腿。\n\n帮我看看这小飞虫到底在玻璃哪边啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-01T09:01:22.677Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "我都扑空两回了，它还在那儿搓腿。\n\n帮我看看这小飞虫到底在玻璃哪边啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-a78e6f32b245",
+          "author": "guest-b06bd960dd5f2fb8",
+          "guest": {
+            "name": "一一6616"
+          },
+          "createdAt": "2027-01-01T08:38:35.587Z",
+          "replyTo": null,
+          "text": "刚换地方，地上铺啥好？我推荐先铺几天白色厨房纸。我刚搬来那会儿就挺喜欢，拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。",
+          "likes": 20,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+              "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-01T09:02:05.086Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "我都扑空两回了，它还在那儿搓腿。\n\n帮我看看这小飞虫到底在玻璃哪边啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-a78e6f32b245",
+          "author": "guest-b06bd960dd5f2fb8",
+          "guest": {
+            "name": "一一6616"
+          },
+          "createdAt": "2027-01-01T08:38:35.587Z",
+          "replyTo": null,
+          "text": "刚换地方，地上铺啥好？我喜欢先铺几天这种白厨房纸。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+              "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-01T09:02:05.211Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "我都扑空两回了，它还在那儿搓腿。\n\n帮我看看这小飞虫到底在玻璃哪边啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-a78e6f32b245",
+          "author": "guest-b06bd960dd5f2fb8",
+          "guest": {
+            "name": "一一6616"
+          },
+          "createdAt": "2027-01-01T08:38:35.587Z",
+          "replyTo": null,
+          "text": "刚换地方，地上铺啥好？我喜欢先铺几天这种白厨房纸。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+              "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-05",
+          "author": "guest-b3a73a4cf53d9973",
+          "guest": {
+            "name": "1682一一"
+          },
+          "createdAt": "2026-12-31T17:59:19.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "这也太好看了吧！",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-01T09:02:37.033Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "我都扑空两回了，它还在那儿搓腿。\n\n帮我看看这小飞虫到底在玻璃哪边啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-a78e6f32b245",
+          "author": "guest-b06bd960dd5f2fb8",
+          "guest": {
+            "name": "一一6616"
+          },
+          "createdAt": "2027-01-01T08:38:35.587Z",
+          "replyTo": null,
+          "text": "刚换地方，地上铺啥好？我喜欢先铺几天这种白厨房纸。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+              "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-05",
+          "author": "guest-b3a73a4cf53d9973",
+          "guest": {
+            "name": "1682一一"
+          },
+          "createdAt": "2026-12-31T17:59:19.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "这也太好看了吧！",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-01T09:02:37.167Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "我都扑空两回了，它还在那儿搓腿。\n\n帮我看看这小飞虫到底在玻璃哪边啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-a78e6f32b245",
+          "author": "guest-b06bd960dd5f2fb8",
+          "guest": {
+            "name": "一一6616"
+          },
+          "createdAt": "2027-01-01T08:38:35.587Z",
+          "replyTo": null,
+          "text": "刚换地方，地上铺啥好？我喜欢先铺几天这种白厨房纸。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+              "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-05",
+          "author": "guest-b3a73a4cf53d9973",
+          "guest": {
+            "name": "1682一一"
+          },
+          "createdAt": "2026-12-31T17:59:19.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "这也太好看了吧！",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-06",
+          "author": "guest-771dd32424f96fc5",
+          "guest": {
+            "name": "慢半步5393"
+          },
+          "createdAt": "2026-12-31T18:21:55.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "你家这回布置得好漂亮啊！",
+          "likes": 4,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-01T09:03:00.263Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "我都扑空两回了，它还在那儿搓腿。\n\n帮我看看这小飞虫到底在玻璃哪边啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-a78e6f32b245",
+          "author": "guest-b06bd960dd5f2fb8",
+          "guest": {
+            "name": "一一6616"
+          },
+          "createdAt": "2027-01-01T08:38:35.587Z",
+          "replyTo": null,
+          "text": "刚换地方，地上铺啥好？我喜欢先铺几天这种白厨房纸。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+              "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-05",
+          "author": "guest-b3a73a4cf53d9973",
+          "guest": {
+            "name": "1682一一"
+          },
+          "createdAt": "2026-12-31T17:59:19.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "这也太好看了吧！",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-06",
+          "author": "guest-771dd32424f96fc5",
+          "guest": {
+            "name": "慢半步5393"
+          },
+          "createdAt": "2026-12-31T18:21:55.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "你家这回布置得好漂亮啊！",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-01T09:03:00.377Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "我都扑空两回了，它还在那儿搓腿。\n\n帮我看看这小飞虫到底在玻璃哪边啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-a78e6f32b245",
+          "author": "guest-b06bd960dd5f2fb8",
+          "guest": {
+            "name": "一一6616"
+          },
+          "createdAt": "2027-01-01T08:38:35.587Z",
+          "replyTo": null,
+          "text": "刚换地方，地上铺啥好？我喜欢先铺几天这种白厨房纸。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+              "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-05",
+          "author": "guest-b3a73a4cf53d9973",
+          "guest": {
+            "name": "1682一一"
+          },
+          "createdAt": "2026-12-31T17:59:19.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "这也太好看了吧！",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-06",
+          "author": "guest-771dd32424f96fc5",
+          "guest": {
+            "name": "慢半步5393"
+          },
+          "createdAt": "2026-12-31T18:21:55.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "你家这回布置得好漂亮啊！",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-07",
+          "author": "guest-50634fdbee6db978",
+          "guest": {
+            "name": "toto_1345"
+          },
+          "createdAt": "2027-01-01T06:35:49.928Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "text": "我都缩回去了，怎么还不叫啊？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/cry.webp",
+              "alt": "守宫把头贴在地面趴着，闭着眼流下两道蓝色眼泪，尾巴蜷在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-01T09:03:24.196Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "我都扑空两回了，它还在那儿搓腿。\n\n帮我看看这小飞虫到底在玻璃哪边啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-a78e6f32b245",
+          "author": "guest-b06bd960dd5f2fb8",
+          "guest": {
+            "name": "一一6616"
+          },
+          "createdAt": "2027-01-01T08:38:35.587Z",
+          "replyTo": null,
+          "text": "刚换地方，地上铺啥好？我喜欢先铺几天这种白厨房纸。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+              "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-05",
+          "author": "guest-b3a73a4cf53d9973",
+          "guest": {
+            "name": "1682一一"
+          },
+          "createdAt": "2026-12-31T17:59:19.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "这也太好看了吧！",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-06",
+          "author": "guest-771dd32424f96fc5",
+          "guest": {
+            "name": "慢半步5393"
+          },
+          "createdAt": "2026-12-31T18:21:55.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "你家这回布置得好漂亮啊！",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-07",
+          "author": "guest-50634fdbee6db978",
+          "guest": {
+            "name": "toto_1345"
+          },
+          "createdAt": "2027-01-01T06:35:49.928Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "text": "我都缩回去了，怎么还不叫啊？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/cry.webp",
+              "alt": "守宫把头贴在地面趴着，闭着眼流下两道蓝色眼泪，尾巴蜷在身后。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-01T09:03:24.349Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "我都扑空两回了，它还在那儿搓腿。\n\n帮我看看这小飞虫到底在玻璃哪边啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-a78e6f32b245",
+          "author": "guest-b06bd960dd5f2fb8",
+          "guest": {
+            "name": "一一6616"
+          },
+          "createdAt": "2027-01-01T08:38:35.587Z",
+          "replyTo": null,
+          "text": "刚换地方，地上铺啥好？我喜欢先铺几天这种白厨房纸。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+              "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-05",
+          "author": "guest-b3a73a4cf53d9973",
+          "guest": {
+            "name": "1682一一"
+          },
+          "createdAt": "2026-12-31T17:59:19.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "这也太好看了吧！",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-06",
+          "author": "guest-771dd32424f96fc5",
+          "guest": {
+            "name": "慢半步5393"
+          },
+          "createdAt": "2026-12-31T18:21:55.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "你家这回布置得好漂亮啊！",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-07",
+          "author": "guest-50634fdbee6db978",
+          "guest": {
+            "name": "toto_1345"
+          },
+          "createdAt": "2027-01-01T06:35:49.928Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "text": "我都缩回去了，怎么还不叫啊？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/cry.webp",
+              "alt": "守宫把头贴在地面趴着，闭着眼流下两道蓝色眼泪，尾巴蜷在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-08",
+          "author": "guest-b385a55b891c10e1",
+          "guest": {
+            "name": "1521阿敏"
+          },
+          "createdAt": "2027-01-01T08:25:04.098Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "text": "我最烦它搓腿，一动我就以为它要飞了。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-01T09:03:51.907Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "我都扑空两回了，它还在那儿搓腿。\n\n帮我看看这小飞虫到底在玻璃哪边啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-a78e6f32b245",
+          "author": "guest-b06bd960dd5f2fb8",
+          "guest": {
+            "name": "一一6616"
+          },
+          "createdAt": "2027-01-01T08:38:35.587Z",
+          "replyTo": null,
+          "text": "刚换地方，地上铺啥好？我喜欢先铺几天这种白厨房纸。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+              "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-05",
+          "author": "guest-b3a73a4cf53d9973",
+          "guest": {
+            "name": "1682一一"
+          },
+          "createdAt": "2026-12-31T17:59:19.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "这也太好看了吧！",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-06",
+          "author": "guest-771dd32424f96fc5",
+          "guest": {
+            "name": "慢半步5393"
+          },
+          "createdAt": "2026-12-31T18:21:55.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "你家这回布置得好漂亮啊！",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-07",
+          "author": "guest-50634fdbee6db978",
+          "guest": {
+            "name": "toto_1345"
+          },
+          "createdAt": "2027-01-01T06:35:49.928Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "text": "我都缩回去了，怎么还不叫啊？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/cry.webp",
+              "alt": "守宫把头贴在地面趴着，闭着眼流下两道蓝色眼泪，尾巴蜷在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-08",
+          "author": "guest-b385a55b891c10e1",
+          "guest": {
+            "name": "1521阿敏"
+          },
+          "createdAt": "2027-01-01T08:25:04.098Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "text": "最烦它搓腿了，一动我就以为它要飞。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-01T09:03:52.033Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "扑空两回。它居然还在那儿搓腿。\n\n你们看得出它在玻璃里头还是外头吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-a78e6f32b245",
+          "author": "guest-b06bd960dd5f2fb8",
+          "guest": {
+            "name": "一一6616"
+          },
+          "createdAt": "2027-01-01T08:38:35.587Z",
+          "replyTo": null,
+          "text": "刚换地方，地上铺啥好？我喜欢先铺几天这种白厨房纸。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+              "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-05",
+          "author": "guest-b3a73a4cf53d9973",
+          "guest": {
+            "name": "1682一一"
+          },
+          "createdAt": "2026-12-31T17:59:19.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "这也太好看了吧！",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-06",
+          "author": "guest-771dd32424f96fc5",
+          "guest": {
+            "name": "慢半步5393"
+          },
+          "createdAt": "2026-12-31T18:21:55.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "你家这回布置得好漂亮啊！",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-07",
+          "author": "guest-50634fdbee6db978",
+          "guest": {
+            "name": "toto_1345"
+          },
+          "createdAt": "2027-01-01T06:35:49.928Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "text": "我都缩回去了，怎么还不叫啊？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/cry.webp",
+              "alt": "守宫把头贴在地面趴着，闭着眼流下两道蓝色眼泪，尾巴蜷在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-08",
+          "author": "guest-b385a55b891c10e1",
+          "guest": {
+            "name": "1521阿敏"
+          },
+          "createdAt": "2027-01-01T08:25:04.098Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "text": "最烦它搓腿了，一动我就以为它要飞。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-01T09:03:52.190Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "5aeeac5adeb832132ad0d8d3dfc3382e22c4002d23b66ecd52fefc0a9051c190",
+      "planDigest": "15c2e13525623cd901fc0a7e2cb6bf84c82f802412e5d47eee9af59aedc7cc99",
+      "posts": [
+        {
+          "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "author": "moss9",
+          "createdAt": "2026-12-31T15:35:38.095Z",
+          "replyTo": null,
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。",
+          "likes": 16,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+              "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+              "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。"
+            },
+            {
+              "kind": "image",
+              "src": "posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+              "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "author": "guest-61ab60289cffc90d",
+          "guest": {
+            "name": "uki322"
+          },
+          "createdAt": "2027-01-01T06:34:44.928Z",
+          "replyTo": null,
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "author": "guest-1d02f24395020635",
+          "guest": {
+            "name": "5362n7"
+          },
+          "createdAt": "2027-01-01T08:24:14.098Z",
+          "replyTo": null,
+          "text": "扑空两回。它居然还在那儿搓腿。\n\n你们看得出它在玻璃里头还是外头吗？",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+              "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-a78e6f32b245",
+          "author": "guest-b06bd960dd5f2fb8",
+          "guest": {
+            "name": "一一6616"
+          },
+          "createdAt": "2027-01-01T08:38:35.587Z",
+          "replyTo": null,
+          "text": "刚换地方，地上铺啥好？我刚来那几天，脚底下就是这种白色厨房纸，挺好的。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+              "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-05",
+          "author": "guest-b3a73a4cf53d9973",
+          "guest": {
+            "name": "1682一一"
+          },
+          "createdAt": "2026-12-31T17:59:19.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "这也太好看了吧！",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-06",
+          "author": "guest-771dd32424f96fc5",
+          "guest": {
+            "name": "慢半步5393"
+          },
+          "createdAt": "2026-12-31T18:21:55.095Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809",
+          "text": "你家这回布置得好漂亮啊！",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-07",
+          "author": "guest-50634fdbee6db978",
+          "guest": {
+            "name": "toto_1345"
+          },
+          "createdAt": "2027-01-01T06:35:49.928Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-32775e99e89e",
+          "text": "我都缩回去了，怎么还不叫啊？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/cry.webp",
+              "alt": "守宫把头贴在地面趴着，闭着眼流下两道蓝色眼泪，尾巴蜷在身后。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270101085721-0c0c526b-08",
+          "author": "guest-b385a55b891c10e1",
+          "guest": {
+            "name": "1521阿敏"
+          },
+          "createdAt": "2027-01-01T08:25:04.098Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-063ea1414d98",
+          "text": "最烦它搓腿了，一动我就以为它要飞。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-01T09:04:20.867Z"
+    }
+  ]
+}

@@ -1,5 +1,61 @@
 // Generated from gsm/posts and gsm/users; edit those sources, not this file.
 export const profiles = {
+  "guest-b06bd960dd5f2fb8": {
+    "handle": "guest-b06bd960dd5f2fb8",
+    "name": "一一6616",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-b06bd960dd5f2fb8.webp?v=8ba191455bd7",
+    "color": "sage"
+  },
+  "guest-b385a55b891c10e1": {
+    "handle": "guest-b385a55b891c10e1",
+    "name": "1521阿敏",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-b385a55b891c10e1.webp?v=d880f2ec2809",
+    "color": "rose"
+  },
+  "guest-1d02f24395020635": {
+    "handle": "guest-1d02f24395020635",
+    "name": "5362n7",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-1d02f24395020635.webp?v=c4197b1129be",
+    "color": "sage"
+  },
+  "guest-50634fdbee6db978": {
+    "handle": "guest-50634fdbee6db978",
+    "name": "toto_1345",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-50634fdbee6db978.webp?v=05a84418ff61",
+    "color": "sand"
+  },
+  "guest-61ab60289cffc90d": {
+    "handle": "guest-61ab60289cffc90d",
+    "name": "uki322",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-61ab60289cffc90d.webp?v=05a84418ff61",
+    "color": "sand"
+  },
+  "guest-771dd32424f96fc5": {
+    "handle": "guest-771dd32424f96fc5",
+    "name": "慢半步5393",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-771dd32424f96fc5.webp?v=f8a2a28d808e",
+    "color": "rose"
+  },
+  "guest-b3a73a4cf53d9973": {
+    "handle": "guest-b3a73a4cf53d9973",
+    "name": "1682一一",
+    "bio": "",
+    "avatarImage": "/gsm/assets/avatars/guest-b3a73a4cf53d9973.webp?v=c4197b1129be",
+    "color": "sand"
+  },
+  "moss9": {
+    "handle": "moss9",
+    "name": "阿苔",
+    "bio": "水滴也值得看一会儿。",
+    "avatarImage": "/gsm/assets/avatars/moss9.webp?v=fc1a392905b0",
+    "color": "sand"
+  },
   "guest-d8c227d84e422ad9": {
     "handle": "guest-d8c227d84e422ad9",
     "name": "7789kiwi",
@@ -286,13 +342,6 @@ export const profiles = {
     "bio": "",
     "avatarImage": "/gsm/assets/avatars/guest-39c8bcef04c06594.webp?v=8ba191455bd7",
     "color": "sage"
-  },
-  "moss9": {
-    "handle": "moss9",
-    "name": "阿苔",
-    "bio": "水滴也值得看一会儿。",
-    "avatarImage": "/gsm/assets/avatars/moss9.webp?v=fc1a392905b0",
-    "color": "sand"
   },
   "guest-e58b45fea908e0bc": {
     "handle": "guest-e58b45fea908e0bc",
@@ -1374,6 +1423,355 @@ export const profiles = {
   }
 };
 export const posts = [
+  {
+    "id": "gsm-20270101085721-0c0c526b-a78e6f32b245",
+    "date": "2027-01-01T16:38:35.587+08:00",
+    "createdAt": 1798792715587,
+    "author": "guest-b06bd960dd5f2fb8",
+    "likes": 2,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "刚换地方，地上铺啥好？我刚来那几天，脚底下就是这种白色厨房纸，挺好的。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+          "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。",
+          "width": 922,
+          "height": 1152
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "刚换地方，地上铺啥好？我刚来那几天，脚底下就是这种白色厨房纸，挺好的。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+          "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。",
+          "width": 922,
+          "height": 1152
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "刚换地方，地上铺啥好？我刚来那几天，脚底下就是这种白色厨房纸，挺好的。拉在哪儿一眼就能看见，趴地上逮虫也不会顺嘴吃进一口土。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2027/01/gsm-20270101085721-0c0c526b-a78e6f32b245/media/paper.webp",
+          "alt": "两张带点状压纹的白色厨房纸在地面搭接，左上有陶土躲避屋的入口，右边露出一小截浅青色碟沿。",
+          "width": 922,
+          "height": 1152
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20270101085721-0c0c526b-08",
+    "date": "2027-01-01T16:25:04.098+08:00",
+    "createdAt": 1798791904098,
+    "author": "guest-b385a55b891c10e1",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "最烦它搓腿了，一动我就以为它要飞。"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "最烦它搓腿了，一动我就以为它要飞。"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "最烦它搓腿了，一动我就以为它要飞。"
+        }
+      ]
+    },
+    "replyTo": "gsm-20270101085721-0c0c526b-063ea1414d98"
+  },
+  {
+    "id": "gsm-20270101085721-0c0c526b-063ea1414d98",
+    "date": "2027-01-01T16:24:14.098+08:00",
+    "createdAt": 1798791854098,
+    "author": "guest-1d02f24395020635",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "扑空两回。它居然还在那儿搓腿。\n\n你们看得出它在玻璃里头还是外头吗？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+          "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "扑空两回。它居然还在那儿搓腿。\n\n你们看得出它在玻璃里头还是外头吗？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+          "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。",
+          "width": 1152,
+          "height": 864
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "扑空两回。它居然还在那儿搓腿。\n\n你们看得出它在玻璃里头还是外头吗？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2027/01/gsm-20270101085721-0c0c526b-063ea1414d98/media/fly.webp",
+          "alt": "斜看玻璃，左边深色小飞虫的两条前腿搭在一起，翅膀透亮，背景是虚焦的房间。",
+          "width": 1152,
+          "height": 864
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20270101085721-0c0c526b-07",
+    "date": "2027-01-01T14:35:49.928+08:00",
+    "createdAt": 1798785349928,
+    "author": "guest-50634fdbee6db978",
+    "likes": 3,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我都缩回去了，怎么还不叫啊？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/cry.webp",
+          "alt": "守宫把头贴在地面趴着，闭着眼流下两道蓝色眼泪，尾巴蜷在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我都缩回去了，怎么还不叫啊？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/cry.webp",
+          "alt": "守宫把头贴在地面趴着，闭着眼流下两道蓝色眼泪，尾巴蜷在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我都缩回去了，怎么还不叫啊？"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/assets/emotes/gsm/cry.webp",
+          "alt": "守宫把头贴在地面趴着，闭着眼流下两道蓝色眼泪，尾巴蜷在身后。",
+          "width": 160,
+          "height": 160,
+          "kind": "emote"
+        }
+      ]
+    },
+    "replyTo": "gsm-20270101085721-0c0c526b-32775e99e89e"
+  },
+  {
+    "id": "gsm-20270101085721-0c0c526b-32775e99e89e",
+    "date": "2027-01-01T14:34:44.928+08:00",
+    "createdAt": 1798785284928,
+    "author": "guest-61ab60289cffc90d",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我一探头，蟋蟀就不叫了，这要怎么找啊？"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gsm-20270101085721-0c0c526b-06",
+    "date": "2027-01-01T02:21:55.095+08:00",
+    "createdAt": 1798741315095,
+    "author": "guest-771dd32424f96fc5",
+    "likes": 0,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "你家这回布置得好漂亮啊！"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "你家这回布置得好漂亮啊！"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "你家这回布置得好漂亮啊！"
+        }
+      ]
+    },
+    "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809"
+  },
+  {
+    "id": "gsm-20270101085721-0c0c526b-05",
+    "date": "2027-01-01T01:59:19.095+08:00",
+    "createdAt": 1798739959095,
+    "author": "guest-b3a73a4cf53d9973",
+    "likes": 1,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "这也太好看了吧！"
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "这也太好看了吧！"
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "这也太好看了吧！"
+        }
+      ]
+    },
+    "replyTo": "gsm-20270101085721-0c0c526b-aa306338f809"
+  },
+  {
+    "id": "gsm-20270101085721-0c0c526b-aa306338f809",
+    "date": "2026-12-31T23:35:38.095+08:00",
+    "createdAt": 1798731338095,
+    "author": "moss9",
+    "likes": 16,
+    "blocks": {
+      "zh": [
+        {
+          "type": "text",
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+          "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。",
+          "width": 1152,
+          "height": 864
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+          "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。",
+          "width": 864,
+          "height": 1152
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+          "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。",
+          "width": 1152,
+          "height": 1152
+        }
+      ],
+      "en": [
+        {
+          "type": "text",
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+          "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。",
+          "width": 1152,
+          "height": 864
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+          "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。",
+          "width": 864,
+          "height": 1152
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+          "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。",
+          "width": 1152,
+          "height": 1152
+        }
+      ],
+      "ja": [
+        {
+          "type": "text",
+          "text": "我家刚重新布置过，先发几张，回头再细说。\n\n趴在苔上正对着新开的那两排通气孔，顺着树皮往上看就是网顶。\n\n还有叶子底下那个小芽，怎么卷得这么圆啊。"
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/low.webp",
+          "alt": "贴着苔面看向有两排圆孔的黑色通风条，孔下靠着一片褐色落叶，玻璃上挂着水珠。",
+          "width": 1152,
+          "height": 864
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/stem.webp",
+          "alt": "沿斜伸的粗树皮向上望，绿叶之间透出网顶的亮光，一根细根垂在右边。",
+          "width": 864,
+          "height": 1152
+        },
+        {
+          "type": "image",
+          "src": "/gsm/posts/2026/12/gsm-20270101085721-0c0c526b-aa306338f809/media/moss.webp",
+          "alt": "叶下阴影里，一根细细的绿芽从苔面上伸出来，顶端蜷成了小圈。",
+          "width": 1152,
+          "height": 1152
+        }
+      ]
+    }
+  },
   {
     "id": "gsm-20261231090454-d0df8ee4-06",
     "date": "2026-12-31T14:57:26.490+08:00",
