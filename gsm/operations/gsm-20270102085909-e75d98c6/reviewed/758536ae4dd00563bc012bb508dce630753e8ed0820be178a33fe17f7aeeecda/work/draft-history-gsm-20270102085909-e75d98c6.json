@@ -1,0 +1,1594 @@
+{
+  "version": 1,
+  "operationId": "gsm-20270102085909-e75d98c6",
+  "snapshots": [
+    {
+      "stage": "draft",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "头一回养守宫啊？先把灯弄好，拿那个小黑探头量量灯底下这块石头，我喜欢趴这儿暖肚子。漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-02T09:01:19.167Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-02T09:01:19.295Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指着我伸长脖子冲自己手指头咬了好几下。学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-02T09:01:51.086Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-02T09:01:51.200Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "虽然没啥圣诞气氛，但我在网上看到有人说圣诞去动物园见到了一只超扁的小守宫，忍不住也找了张差不多的给你们看。快看这条扁扁的小尾巴！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-02T09:02:31.039Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "网上有人说圣诞节去动物园，见到一只扁得不得了的小守宫。\n\n虽然跟过节没啥关系，还是忍不住想发一下。我想象的就有这么扁，连尾巴都扁扁的！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-02T09:02:31.185Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "网上有人说圣诞节去动物园，见到一只扁得不得了的小守宫。\n\n虽然跟过节没啥关系，还是忍不住想发一下。我想象的就有这么扁，连尾巴都扁扁的！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-04",
+          "author": "guest-f13151e173af51a9",
+          "guest": {
+            "name": "2170路人甲"
+          },
+          "createdAt": "2027-01-02T08:08:46.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "这也太酷了吧 V(^▽^)V~~ 我家阳台上那几只小石龙子有时候也会趴在窗户外头歇着，我就隔着玻璃看它们 v(;u;)v~",
+          "likes": 12,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-02T09:03:16.635Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "网上有人说圣诞节去动物园，见到一只扁得不得了的小守宫。\n\n虽然跟过节没啥关系，还是忍不住想发一下。我想象的就有这么扁，连尾巴都扁扁的！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-04",
+          "author": "guest-f13151e173af51a9",
+          "guest": {
+            "name": "2170路人甲"
+          },
+          "createdAt": "2027-01-02T08:08:46.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "这也太酷了吧 V(^▽^)V~~ 我这边阳台上的小石龙子有时候也会趴在厨房窗户外头歇着，我就隔着玻璃看它们 v(;u;)v~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-02T09:03:16.813Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "网上有人说圣诞节去动物园，见到一只扁得不得了的小守宫。\n\n虽然跟过节没啥关系，还是忍不住想发一下。我想象的就有这么扁，连尾巴都扁扁的！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-04",
+          "author": "guest-f13151e173af51a9",
+          "guest": {
+            "name": "2170路人甲"
+          },
+          "createdAt": "2027-01-02T08:08:46.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "这也太酷了吧 V(^▽^)V~~ 我这边阳台上的小石龙子有时候也会趴在厨房窗户外头歇着，我就隔着玻璃看它们 v(;u;)v~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-05",
+          "author": "guest-153420e89a8e1954",
+          "guest": {
+            "name": "嗯嗯249"
+          },
+          "createdAt": "2027-01-02T08:10:29.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "可爱。",
+          "likes": 10,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-02T09:03:54.874Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "网上有人说圣诞节去动物园，见到一只扁得不得了的小守宫。\n\n虽然跟过节没啥关系，还是忍不住想发一下。我想象的就有这么扁，连尾巴都扁扁的！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-04",
+          "author": "guest-f13151e173af51a9",
+          "guest": {
+            "name": "2170路人甲"
+          },
+          "createdAt": "2027-01-02T08:08:46.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "这也太酷了吧 V(^▽^)V~~ 我这边阳台上的小石龙子有时候也会趴在厨房窗户外头歇着，我就隔着玻璃看它们 v(;u;)v~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-05",
+          "author": "guest-153420e89a8e1954",
+          "guest": {
+            "name": "嗯嗯249"
+          },
+          "createdAt": "2027-01-02T08:10:29.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "可爱。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        }
+      ],
+      "savedAt": "2027-01-02T09:03:54.979Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "网上有人说圣诞节去动物园，见到一只扁得不得了的小守宫。\n\n虽然跟过节没啥关系，还是忍不住想发一下。我想象的就有这么扁，连尾巴都扁扁的！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-04",
+          "author": "guest-f13151e173af51a9",
+          "guest": {
+            "name": "2170路人甲"
+          },
+          "createdAt": "2027-01-02T08:08:46.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "这也太酷了吧 V(^▽^)V~~ 我这边阳台上的小石龙子有时候也会趴在厨房窗户外头歇着，我就隔着玻璃看它们 v(;u;)v~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-05",
+          "author": "guest-153420e89a8e1954",
+          "guest": {
+            "name": "嗯嗯249"
+          },
+          "createdAt": "2027-01-02T08:10:29.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "可爱。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-06",
+          "author": "guest-df42ddce3db0e882",
+          "guest": {
+            "name": "8768R."
+          },
+          "createdAt": "2027-01-01T09:03:11.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-08",
+          "text": "搓个腿就要飞啊？它起飞前翅膀会先翘一下吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-02T09:04:23.934Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "网上有人说圣诞节去动物园，见到一只扁得不得了的小守宫。\n\n虽然跟过节没啥关系，还是忍不住想发一下。我想象的就有这么扁，连尾巴都扁扁的！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-04",
+          "author": "guest-f13151e173af51a9",
+          "guest": {
+            "name": "2170路人甲"
+          },
+          "createdAt": "2027-01-02T08:08:46.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "这也太酷了吧 V(^▽^)V~~ 我这边阳台上的小石龙子有时候也会趴在厨房窗户外头歇着，我就隔着玻璃看它们 v(;u;)v~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-05",
+          "author": "guest-153420e89a8e1954",
+          "guest": {
+            "name": "嗯嗯249"
+          },
+          "createdAt": "2027-01-02T08:10:29.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "可爱。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-06",
+          "author": "guest-df42ddce3db0e882",
+          "guest": {
+            "name": "8768R."
+          },
+          "createdAt": "2027-01-01T09:03:11.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-08",
+          "text": "搓个腿就要飞啊？它起飞前翅膀会先翘一下吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-02T09:04:24.059Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "网上有人说圣诞节去动物园，见到一只扁得不得了的小守宫。\n\n虽然跟过节没啥关系，还是忍不住想发一下。我想象的就有这么扁，连尾巴都扁扁的！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-04",
+          "author": "guest-f13151e173af51a9",
+          "guest": {
+            "name": "2170路人甲"
+          },
+          "createdAt": "2027-01-02T08:08:46.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "这也太酷了吧 V(^▽^)V~~ 我这边阳台上的小石龙子有时候也会趴在厨房窗户外头歇着，我就隔着玻璃看它们 v(;u;)v~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-05",
+          "author": "guest-153420e89a8e1954",
+          "guest": {
+            "name": "嗯嗯249"
+          },
+          "createdAt": "2027-01-02T08:10:29.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "可爱。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-06",
+          "author": "guest-df42ddce3db0e882",
+          "guest": {
+            "name": "8768R."
+          },
+          "createdAt": "2027-01-01T09:03:11.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-08",
+          "text": "搓个腿就要飞啊？它起飞前翅膀会先翘一下吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-07",
+          "author": "guest-25b14f2641fa8c19",
+          "guest": {
+            "name": "nana69169"
+          },
+          "createdAt": "2027-01-01T09:28:13.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-07",
+          "text": "你缩回去就得叫啊？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-02T09:04:44.093Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "网上有人说圣诞节去动物园，见到一只扁得不得了的小守宫。\n\n虽然跟过节没啥关系，还是忍不住想发一下。我想象的就有这么扁，连尾巴都扁扁的！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-04",
+          "author": "guest-f13151e173af51a9",
+          "guest": {
+            "name": "2170路人甲"
+          },
+          "createdAt": "2027-01-02T08:08:46.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "这也太酷了吧 V(^▽^)V~~ 我这边阳台上的小石龙子有时候也会趴在厨房窗户外头歇着，我就隔着玻璃看它们 v(;u;)v~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-05",
+          "author": "guest-153420e89a8e1954",
+          "guest": {
+            "name": "嗯嗯249"
+          },
+          "createdAt": "2027-01-02T08:10:29.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "可爱。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-06",
+          "author": "guest-df42ddce3db0e882",
+          "guest": {
+            "name": "8768R."
+          },
+          "createdAt": "2027-01-01T09:03:11.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-08",
+          "text": "搓个腿就要飞啊？它起飞前翅膀会先翘一下吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-07",
+          "author": "guest-25b14f2641fa8c19",
+          "guest": {
+            "name": "nana69169"
+          },
+          "createdAt": "2027-01-01T09:28:13.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-07",
+          "text": "还得等你缩回去才准叫呗",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-02T09:04:44.218Z"
+    },
+    {
+      "stage": "draft",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "网上有人说圣诞节去动物园，见到一只扁得不得了的小守宫。\n\n虽然跟过节没啥关系，还是忍不住想发一下。我想象的就有这么扁，连尾巴都扁扁的！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-04",
+          "author": "guest-f13151e173af51a9",
+          "guest": {
+            "name": "2170路人甲"
+          },
+          "createdAt": "2027-01-02T08:08:46.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "这也太酷了吧 V(^▽^)V~~ 我这边阳台上的小石龙子有时候也会趴在厨房窗户外头歇着，我就隔着玻璃看它们 v(;u;)v~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-05",
+          "author": "guest-153420e89a8e1954",
+          "guest": {
+            "name": "嗯嗯249"
+          },
+          "createdAt": "2027-01-02T08:10:29.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "可爱。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-06",
+          "author": "guest-df42ddce3db0e882",
+          "guest": {
+            "name": "8768R."
+          },
+          "createdAt": "2027-01-01T09:03:11.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-08",
+          "text": "搓个腿就要飞啊？它起飞前翅膀会先翘一下吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-07",
+          "author": "guest-25b14f2641fa8c19",
+          "guest": {
+            "name": "nana69169"
+          },
+          "createdAt": "2027-01-01T09:28:13.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-07",
+          "text": "还得等你缩回去才准叫呗",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-08",
+          "author": "guest-c865c77bf0c6afdd",
+          "guest": {
+            "name": "7255毛豆"
+          },
+          "createdAt": "2027-01-01T09:09:35.318Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-06",
+          "text": "我也觉着光看它搓腿不太准，等它翅膀翘起来再扑还来得及吗？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-02T09:05:16.972Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "网上有人说圣诞节去动物园，见到一只扁得不得了的小守宫。\n\n虽然跟过节没啥关系，还是忍不住想发一下。我想象的就有这么扁，连尾巴都扁扁的！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-04",
+          "author": "guest-f13151e173af51a9",
+          "guest": {
+            "name": "2170路人甲"
+          },
+          "createdAt": "2027-01-02T08:08:46.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "这也太酷了吧 V(^▽^)V~~ 我这边阳台上的小石龙子有时候也会趴在厨房窗户外头歇着，我就隔着玻璃看它们 v(;u;)v~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-05",
+          "author": "guest-153420e89a8e1954",
+          "guest": {
+            "name": "嗯嗯249"
+          },
+          "createdAt": "2027-01-02T08:10:29.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "可爱。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-06",
+          "author": "guest-df42ddce3db0e882",
+          "guest": {
+            "name": "8768R."
+          },
+          "createdAt": "2027-01-01T09:03:11.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-08",
+          "text": "搓个腿就要飞啊？它起飞前翅膀会先翘一下吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-07",
+          "author": "guest-25b14f2641fa8c19",
+          "guest": {
+            "name": "nana69169"
+          },
+          "createdAt": "2027-01-01T09:28:13.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-07",
+          "text": "还得等你缩回去才准叫呗",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-08",
+          "author": "guest-c865c77bf0c6afdd",
+          "guest": {
+            "name": "7255毛豆"
+          },
+          "createdAt": "2027-01-01T09:09:35.318Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-06",
+          "text": "我也不信搓腿那个。可等它翅膀翘起来再扑，还来得及吗？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-02T09:05:17.152Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "从躲避屋洞口往外看，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "网上有人说圣诞节去动物园，见到一只扁得不得了的小守宫。\n\n虽然跟过节没啥关系，还是忍不住想发一下。我想象的就有这么扁，连尾巴都扁扁的！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-04",
+          "author": "guest-f13151e173af51a9",
+          "guest": {
+            "name": "2170路人甲"
+          },
+          "createdAt": "2027-01-02T08:08:46.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "这也太酷了吧 V(^▽^)V~~ 我这边阳台上的小石龙子有时候也会趴在厨房窗户外头歇着，我就隔着玻璃看它们 v(;u;)v~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-05",
+          "author": "guest-153420e89a8e1954",
+          "guest": {
+            "name": "嗯嗯249"
+          },
+          "createdAt": "2027-01-02T08:10:29.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "可爱。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-06",
+          "author": "guest-df42ddce3db0e882",
+          "guest": {
+            "name": "8768R."
+          },
+          "createdAt": "2027-01-01T09:03:11.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-08",
+          "text": "搓个腿就要飞啊？它起飞前翅膀会先翘一下吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-07",
+          "author": "guest-25b14f2641fa8c19",
+          "guest": {
+            "name": "nana69169"
+          },
+          "createdAt": "2027-01-01T09:28:13.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-07",
+          "text": "还得听你的，你一缩回去就开叫呗",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-08",
+          "author": "guest-c865c77bf0c6afdd",
+          "guest": {
+            "name": "7255毛豆"
+          },
+          "createdAt": "2027-01-01T09:09:35.318Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-06",
+          "text": "我也不信搓腿那个。可等它翅膀翘起来再扑，还来得及吗？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-02T09:05:17.273Z"
+    },
+    {
+      "stage": "edited",
+      "sourceDigest": "2ddb21b83a0f98779fade4cd0229e1725a3573872eb0aa1909d3b80c45571859",
+      "planDigest": "1f225df530095bb9230b5c897d6b6c34eb119e427a2729bcf4c9b830ebd4adc8",
+      "posts": [
+        {
+          "id": "gsm-20270102085909-e75d98c6-17405277a84c",
+          "author": "guest-84f701035695b9f7",
+          "guest": {
+            "name": "9507阿敏"
+          },
+          "createdAt": "2027-01-02T04:10:19.715Z",
+          "replyTo": null,
+          "text": "我刚来的时候，家里就这么空。灯底下有块石头能趴着暖肚子，后头还挂了个测温的小黑探头。\n\n漂亮摆件以后慢慢添呗，我又不给装修打分。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-17405277a84c/media/warm.webp",
+              "alt": "躲避屋洞口旁，扁石上落着一片暖光，后面的玻璃上吸着黑色测温探头。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-0b98df28990e",
+          "author": "guest-ddf41e749fc3d437",
+          "guest": {
+            "name": "9288没什么"
+          },
+          "createdAt": "2027-01-02T07:41:57.245Z",
+          "replyTo": null,
+          "text": "刚才有个人拿指头在玻璃外头划来划去，我就跟着看了两眼。他又招了个人过来，指了指我，自己伸长脖子对着手指头空咬了好几下。\n\n学我呢？我嘴都没张啊",
+          "likes": 11,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "author": "guest-22d6c42befeede2f",
+          "guest": {
+            "name": "Haku2150"
+          },
+          "createdAt": "2027-01-02T08:05:54.724Z",
+          "replyTo": null,
+          "text": "网上有人说圣诞节去动物园，见到一只扁得不得了的小守宫。\n\n虽然跟过节没啥关系，还是忍不住想发一下。我想象的就有这么扁，连尾巴都扁扁的！V(^▽^)V~~",
+          "likes": 0,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "image",
+              "src": "posts/2027/01/gsm-20270102085909-e75d98c6-d6f2435b0daf/media/flat.webp",
+              "alt": "配图示意：一只灰绿斑驳的小守宫贴在树皮上，下巴挨着树干，扁尾巴向右上方伸去。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-04",
+          "author": "guest-f13151e173af51a9",
+          "guest": {
+            "name": "2170路人甲"
+          },
+          "createdAt": "2027-01-02T08:08:46.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "这也太酷了吧 V(^▽^)V~~ 我这边阳台上的小石龙子有时候也会趴在厨房窗户外头歇着，我就隔着玻璃看它们 v(;u;)v~",
+          "likes": 1,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-05",
+          "author": "guest-153420e89a8e1954",
+          "guest": {
+            "name": "嗯嗯249"
+          },
+          "createdAt": "2027-01-02T08:10:29.724Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-d6f2435b0daf",
+          "text": "可爱。",
+          "likes": 0,
+          "canon": "derivative",
+          "media": []
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-06",
+          "author": "guest-df42ddce3db0e882",
+          "guest": {
+            "name": "8768R."
+          },
+          "createdAt": "2027-01-01T09:03:11.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-08",
+          "text": "搓个腿就要飞啊？它起飞前翅膀会先翘一下吗？",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-07",
+          "author": "guest-25b14f2641fa8c19",
+          "guest": {
+            "name": "nana69169"
+          },
+          "createdAt": "2027-01-01T09:28:13.318Z",
+          "replyTo": "gsm-20270101085721-0c0c526b-07",
+          "text": "还得听你的，你一缩回去就开叫呗",
+          "likes": 2,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/heh.webp",
+              "alt": "守宫坐着闭眼抬起下巴，嘴边吐出一小团气，尾巴盘在身体后面。"
+            }
+          ]
+        },
+        {
+          "id": "gsm-20270102085909-e75d98c6-08",
+          "author": "guest-c865c77bf0c6afdd",
+          "guest": {
+            "name": "7255毛豆"
+          },
+          "createdAt": "2027-01-01T09:09:35.318Z",
+          "replyTo": "gsm-20270102085909-e75d98c6-06",
+          "text": "我也不信搓腿那个。可等它翅膀翘起来再扑，还来得及吗？",
+          "likes": 3,
+          "canon": "derivative",
+          "media": [
+            {
+              "kind": "emote",
+              "src": "assets/emotes/gsm/doubt.webp",
+              "alt": "守宫坐着偏头斜眼看，一只前爪抵着下巴，嘴巴抿起。"
+            }
+          ]
+        }
+      ],
+      "savedAt": "2027-01-02T09:05:57.107Z"
+    }
+  ]
+}

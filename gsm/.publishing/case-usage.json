@@ -1,13 +1,5 @@
 [
   {
-    "fingerprint": "1b86a86f6075aefc533c7812fbcc6425f898e1f871c170aa174506b35eda229e",
-    "usedAt": "2026-12-02T09:32:21.469Z"
-  },
-  {
-    "fingerprint": "1021d0078d7140c8587befebe3bb684aef74ec769c2a24a0dc0e96460ae27fa9",
-    "usedAt": "2026-12-02T09:32:21.469Z"
-  },
-  {
     "fingerprint": "97c63daa684d9a0307722e4b12fa5f8f0e1a3ce96fe2e0e00cfe95ba4b24adc8",
     "usedAt": "2026-12-03T09:14:42.192Z"
   },
@@ -194,5 +186,13 @@
   {
     "fingerprint": "8151c51ef9935b7b861e215f1f4f0c775438f8b02fa73b647f89808bc3d8777c",
     "usedAt": "2027-01-01T09:04:27.116Z"
+  },
+  {
+    "fingerprint": "340b98cdcc892a4eaf1b905b8170f0bffa6683ec1b662af5a2b79828f0e0ce7c",
+    "usedAt": "2027-01-02T09:06:03.144Z"
+  },
+  {
+    "fingerprint": "9567498d35cc36f74175abb13842994382ebfad18b8e7c6cce434fcf71d1ced2",
+    "usedAt": "2027-01-02T09:06:03.144Z"
   }
 ]
