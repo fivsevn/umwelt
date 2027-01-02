@@ -7,6 +7,15 @@ const name=process.env.BROWSER||'chromium';
 const near=(a,b,message)=>assert.ok(Math.abs(a-b)<.06,`${message}: ${a} / ${b}`);
 const contained=(inner,outer,message)=>assert.ok(inner.x>=outer.x-.75&&inner.y>=outer.y-.75&&inner.right<=outer.right+.75&&inner.bottom<=outer.bottom+.75,message);
 const feedReady=page=>page.locator('#posts [data-post-id]').first().waitFor();
+async function assertSiteIcons(page){
+ const icons=await page.locator('link[rel=icon],link[rel=apple-touch-icon]').evaluateAll(links=>
+  links.map(link=>[link.rel,link.sizes.value,link.href.split('?')[0]]));
+ assert.deepEqual(icons,[
+  ['icon','16x16 32x32 48x48',base+'/favicon.ico'],
+  ['icon','192x192',base+'/favicon.png'],
+  ['apple-touch-icon','180x180',base+'/apple-touch-icon.png']
+ ],'browser icons use the site-wide ISOPODA.EXE button');
+}
 (async()=>{
  const {handsetThemes}=await import('../../handsets.mjs');
  const {shells,antennas,charms}=await import('../../device/catalog.mjs');
@@ -92,7 +101,7 @@ const feedReady=page=>page.locator('#posts [data-post-id]').first().waitFor();
   assert.equal(await page.locator('.author-name').first().evaluate(e=>getComputedStyle(e).fontWeight),'400');
   assert.match(await page.locator('.brand-icon img').getAttribute('src'),/assets\/icon\.svg(?:\?|$)/);
   const brandURL=await page.locator('.brand-icon img').evaluate(e=>e.src);
-  assert.equal(brandURL,await page.locator('link[rel=icon]').evaluate(e=>e.href),'header and favicon share the brand symbol');
+  await assertSiteIcons(page);
   assert.equal(await page.locator('.post-portrait').count(),0,'pager messages have no separate portrait column');
   await page.waitForFunction(()=>[...document.querySelectorAll('[data-post-id]')].every(post=>{
    const image=post.querySelector('.post-identity .avatar img[data-pixel-avatar]');
@@ -205,7 +214,7 @@ const feedReady=page=>page.locator('#posts [data-post-id]').first().waitFor();
    assert.equal(await page.locator('html').getAttribute('lang'),lang);
    assert.equal(await page.locator('#settingsButton').getAttribute('aria-current'),'page');
    assert.equal(await page.locator('.brand-icon img').evaluate(e=>e.src),brandURL,'settings uses the same brand symbol');
-   assert.equal(await page.locator('link[rel=icon]').evaluate(e=>e.href),brandURL,'settings favicon matches');
+   await assertSiteIcons(page);
    assert.equal(await page.locator('main button').count(),shells.length+antennas.length+charms.length+1,'settings offers all appearance groups and language');
    for(const [part,items] of [['shell',shells],['antenna',antennas],['charm',charms]]){
     assert.equal(await page.locator(`[data-${part}-choice]`).count(),items.length,'all catalog choices are available');
