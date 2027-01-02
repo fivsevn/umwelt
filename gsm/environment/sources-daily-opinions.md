@@ -57,7 +57,7 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 <!-- samples:start -->
 
-采集时间：2027-01-01 12:01:37（北京时间）
+采集时间：2027-01-02 11:41:41（北京时间）
 
 ### 讨论 1
 
@@ -65,105 +65,75 @@ node gsm/tools/engine/collect-gecko-opinions.js
 
 ### 讨论 2
 
-1. **发言者 1**：Pancake Tortoise \(Malacochersus tornieri\)  
+1. **发言者 1**：Orinoco Crocodile \(Crocodylus intermedius\)  
      
-   Instead of withdrawing into a solid shell, this tortoise has a thin, flat, flexible shell that lets it squeeze into narrow rock crevices to escape predators. It is also an unusually fast and agile climber for a tortoise.  
+   Males were historically reported up to 6.8 m long and over 900 kg, and females are devoted nest guards that help their hatchlings reach the water.  
      
-   Population: Observed and estimated population reductions of about 80% over the past two generations \(30 years\) and predicted for the next 15 years \(IUCN Red List\)  
+   Population: Estimates range between 250 and 1,500 individuals remaining in the wild, with fewer than 500 adults in the largest Venezuelan subpopulation  
      
-   Photo: Dave Pape, via Wikimedia Commons \[链接隐去\]  
+   Photo: Chrislorenz9: \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 3
-
-1. **发言者 1**：An ancient ocean full of giant predators reveals a surprising twist in evolution  
-   Researchers uncovered an incredibly diverse ancient marine ecosystem where giant reptiles, sharks, and other creatures thrived as older evolutionary groups approached extinction and newer ones emerged. They call this previously unrecognized pattern a "Biotic Inflection," suggesting that major transformations in life can occur without massextinctions.   
-   \[链接隐去\]
-
-### 讨论 4
-
-父回复关系未提供。
-
-1. **发言者 1**：I’ll add more details later but here’s my recent panther bioactive build.  It’s a Dubia Enclosure that I modified with lower vents etc.    
-     
-   		  
-   		  
-   	  
-     
-   	  
-   		  
-   \[图片省略，未读取画面\]  
-     
-   \[图片省略，未读取画面\]  
-     
-   	  
-     
-   		  
-   \[图片省略，未读取画面\]  
-     
-   \[图片省略，未读取画面\]  
-     
-   	  
-     
-   		  
-   \[图片省略，未读取画面\]  
-     
-   \[图片省略，未读取画面\]
-
-2. **发言者 2**：That looks amazing\!
-
-3. **发言者 3**：\[引用开始，目标未知\]  
-     
-   	  
-   		  
-   	  
-   	  
-   		  
-   		  
-   			I’ll add more details later but here’s my recent panther bioactive build.  It’s a Dubia Enclosure that I modified with lower vents etc.   
-     
-   View attachment 370934View attachment 370935View attachment 370936  
-   		  
-     
-   		Click to expand...  
-     
-   	  
-     
-   \[引用结束\]  
-   Beautiful, well done
-
-### 讨论 5
-
-1. **发言者 1**：First reptile? Put your money into heating, lighting and a good thermometer first. The fancy decor can come later. Your gecko won't judge.  
-   \[链接隐去\]  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 6
-
-1. **发言者 1**：I have a really small visitor tonight.  
-   \[图片或视频省略，未读取画面\]
-
-### 讨论 7
 
 1. **发言者 1**：Running a humidifier or misting by hand? Check the gauge morning and night for a week. You'll spot the dry spells quickly, and a tank that's too dry is a common reason for stuck shed.  
    Gauges and thermometers:  
    \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
+### 讨论 4
+
+1. **发言者 1**：Before bed, check the lid. Snakes and geckos are better at getting out than you'd think, and a pair of screen clips beats a night spent searching behind the fridge.  
+   \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 5
+
+1. **发言者 1**：Galápagos Pink Land Iguana \(Conolophus marthae\)  
+     
+   It was only recognised as its own species in 2009, even though it was first seen in 1986, and it lives only on the slopes of Wolf Volcano on Isabela Island.  
+     
+   Population: Fewer than 300 adults estimated in the wild \(Galapagos Conservancy\)  
+     
+   Photo: Rimini, CC BY-SA 3.0, \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
+### 讨论 6
+
+1. **发言者 1**：An ancient ocean full of giant predators reveals a surprising twist in evolution  
+   Researchers uncovered an incredibly diverse ancient marine ecosystem where giant reptiles, sharks, and other creatures thrived as older evolutionary groups approached extinction and newer ones emerged. They call this previously unrecognized pattern a "Biotic Inflection," suggesting that major transformations in life can occur without massextinctions.   
+   \[链接隐去\]
+
+### 讨论 7
+
+1. **发言者 1**：Heat lamp basics: fit a guard if your reptile can reach the bulb, leave a cooler end to escape to, and use a thermostat. The right wattage depends on the tank and the room, so test it before anyone moves in.  
+   \[链接隐去\]  
+   \[图片或视频省略，未读取画面\]
+
 ### 讨论 8
 
-1. **发言者 1**：Iguana Iguana  
+1. **发言者 1**：🐸🐍🦎 There's over 10K reptiles species, many remain undiscovered. Our cold-blooded kin are threatened by palmoil and meat deforestation. Help them survive, be vegan and BoycottPalmOil Boycott4Wildlife \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 9
 
-1. **发言者 1**：Not sure which bedding to pick for a new reptile? A plain liner or paper towel is a safe start. You can see droppings clearly, and there's no loose stuff to swallow with dinner.  
+1. **发言者 1**：First reptile? Put your money into heating, lighting and a good thermometer first. The fancy decor can come later. Your gecko won't judge.  
    \[链接隐去\]  
    \[图片或视频省略，未读取画面\]
 
 ### 讨论 10
 
-1. **发言者 1**：🐸🐍🦎 There's over 10K reptiles species, many remain undiscovered. Our cold-blooded kin are threatened by palmoil and meat deforestation. Help them survive, be vegan and BoycottPalmOil Boycott4Wildlife \[链接隐去\]  
+1. **发言者 1**：I know it's not festive but we went to the zoo for Christmas and I saw this wonderfully flat lil gecko and I have to share 😄  
    \[图片或视频省略，未读取画面\]
+
+2. **发言者 2**（回复第 1 条）：发言者 1 it's pretty awesome I'd say 😁 I sometimes have my small balcony skinks rest on the outside of my kitchen window 🥲
+
+3. **发言者 3**（回复第 1 条）：发言者 1 Cute.
+
+4. **发言者 4**（回复第 1 条）：发言者 1 Geckos are amazing. I want a tattoo of one.
+
+5. **发言者 1**（回复第 4 条）：发言者 4 this one is modeling 😄
+
+6. **发言者 4**（回复第 5 条）：发言者 1 Do you think it would mind being made up to look like Lygodactylus williamsi?
 
 <!-- samples:end -->
